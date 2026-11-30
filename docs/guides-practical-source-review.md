@@ -89,3 +89,9 @@
 - 读者可据三语资讯判断用量变化、资格和查询路径。本站把这一轮作为独立事件登记，提交及生产核验见变更日志。
 
 - 同日约 07:57 UTC 在 Chrome 核对 [Tibo 到账确认帖](https://x.com/thsottiaux/status/2125853628250599730)，原文为 “Banked reset is online”。帖子 ID 的时间戳为 07:26:16.082 UTC，Chrome 显示 UTC+8 15:26。报道将此时刻标为发帖确认时间。适用套餐取自先前预告，有效期以账号显示为准。
+
+## 2026-12-01 共享额度与 Business 年底权益
+
+- 12 月 1 日（UTC+8）复核 [OpenAI 共享额度说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)、[OpenAI 支持团队的公开答复](https://community.openai.com/t/feedback-on-the-new-shared-usage-quota-between-chatgpt-and-codex-please-bring-back-separate-limits/1422570)，并在 Chrome 查看 [Tibo 的试点公告](https://x.com/thsottiaux/status/2125284868414394550)。试点帖发布时间为 11 月 24 日 17:46 UTC（UTC+8 为 11 月 25 日 01:46）。帮助中心只给出 12 月起扩大开放，支持答复明确已切换账号的 Thinking 与 Codex 共用额度，尚未切换的账号继续使用各自限额。普通 Instant 对话不计入共享额度。
+- 复核 [Business 模型与用量限制](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)、[Work 与 Codex 的速度选项](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)、[重置规则](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) 和 [Tibo 的 Business 公告](https://x.com/thsottiaux/status/2125299248782778588)。公告发于 11 月 24 日 18:43 UTC（UTC+8 为 11 月 25 日 02:43）。Fast 优惠与符合创建日期的工作区周额度优惠均到 12 月 31 日。说明中心将 Business 储备称为 11 月 24 日活动，其到期时间从账号入账起算七天。该期限与本站已记录的 11 月 26 日 GPT-6.2 补偿分开表述。
+- 原额度查询指南保留首发日期，依据 [官方用量与计费说明](https://learn.chatgpt.com/docs/pricing)、[额外 credits 说明](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans) 及上述资料更新。新增三语新闻互链与用量操作入口，所有入口按官方帮助文档核验，未作账号级切换或兑换实测。

@@ -8,7 +8,6 @@
   "category": "updates",
   "publishedAt": "2026-10-21T20:51:53Z",
   "status": "published",
-  "featuredOrder": 2,
   "cover": "/images/guides-tibo-prompt-cache.webp",
   "seriesId": "tibo-28-days",
   "seriesDay": 16,

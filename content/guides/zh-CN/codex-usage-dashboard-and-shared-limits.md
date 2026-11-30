@@ -3,7 +3,7 @@
   "id": "codex-usage-dashboard-and-shared-limits",
   "slug": "codex-usage-dashboard-and-shared-limits",
   "title": "Codex 额度在哪里看：窗口、共享用量与额外 credits",
-  "summary": "从用量面板和 CLI /status 看自己的限制；分清当前套餐窗口、Work 共享用量，以及 API key 的独立计费路径。",
+  "summary": "在网页或 CLI 查看 Codex 剩余额度和恢复时间，分清共享用量、储备重置、额外 credits 与 API 计费。",
   "locale": "zh-CN",
   "category": "tutorials",
   "publishedAt": "2026-10-21T20:51:53Z",
@@ -24,35 +24,49 @@
     {
       "label": "OpenAI: ChatGPT Pro tiers",
       "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+    },
+    {
+      "label": "OpenAI：ChatGPT 与 Codex 共享额度",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+    },
+    {
+      "label": "OpenAI：Codex 储备重置说明",
+      "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
+    },
+    {
+      "label": "OpenAI：额外 credits 说明",
+      "url": "https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans"
     }
   ],
-  "updatedAt": "2026-10-29T17:16:29.851Z"
+  "updatedAt": "2026-11-30T16:22:06.000Z",
+  "featuredOrder": 2
 }
 ---
 
-想知道 Codex 还能用多少、何时恢复，先打开[账号用量面板](https://chatgpt.com/codex/settings/usage)，或在正在使用的 CLI 会话输入 `/status`。[官方用量说明](https://learn.chatgpt.com/docs/pricing)把它们列为查询当前限制和重置时间的入口。本文按 2026 年 10 月 21 日的文档整理。
+想知道 Codex 还能用多少、何时恢复，可以打开[账号用量面板](https://chatgpt.com/codex/settings/usage)，或在正在使用的 Codex CLI 会话里输入 `/status`。ChatGPT 的 **设置 → 用量** 会显示所选账号或工作区的限额。要查储备重置，桌面端从 **设置 → 用量与账单** 进入。[OpenAI 用量说明](https://learn.chatgpt.com/docs/pricing)
 
 ## 先核对账号、窗口和时区
 
 确认登录的是实际运行任务的账号及工作区，再记录页面显示的窗口名称、剩余量和恢复时间。截图要保留时间与时区，方便前后对照；不要只截一个百分比。
 
-当前官方文档的五小时消息区间用于 **Plus 与 Standard Business**，同时说明 **Pro 当前没有五小时限制**；部分用量仍可能受周限额约束。自己看到的窗口应以当前账号面板为准，不能把某个套餐截图套到所有账号。
+按 OpenAI 用量说明，Plus 和 Business Standard 有五小时窗口，Pro 目前没有五小时限制。如果面板同时显示五小时和每周两个窗口，就分别看剩余量和恢复时间。两个窗口可能在不同时间用完或恢复。
 
 ## 哪些操作可能用同一份额度
 
-官方说明，**ChatGPT Work 与 Codex 共享用量**，本地消息与云端任务也共享套餐用量。任务使用的模型、上下文、推理、工具和缓存都会影响消耗；消息数量相同，实际用量也可能不同。
+ChatGPT Work 和 Codex 原本就共享用量，本地消息与云端任务也计入套餐。自 2026 年 12 月起，OpenAI 分批向 Plus、Pro 和 Business 开放 [ChatGPT 与 Codex 共享额度](/zh-CN/guides/chatgpt-codex-shared-usage-december-2026/)。账号切换后，Thinking 的用量也会影响 Codex 的剩余额度。普通 Instant 对话不扣这份额度。过渡期间，以自己账号的用量面板为准。[OpenAI 共享额度说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
 
-因此，在比较两个任务之前，至少记下模型、速度档位、任务范围，以及这段时间是否还有其他 Work 或 Codex 任务在运行。这个记录方法有助于解释自己的变化，不能据此估算所有人的统一可用次数。
+比较任务消耗前，记下模型、速度档位和任务范围，也看看这段时间是否有别的任务在用同一份额度。推理强度、上下文、工具和缓存都会影响消耗。
 
-## 额度用完后的三种路径
+## 额度用完后的四种路径
 
-| 路径 | 需要看什么 |
+| 路径 | 在哪里查 |
 | --- | --- |
-| 等待套餐窗口恢复 | 账号面板给出的当前限制与恢复时间 |
-| 使用额外 credits | 套餐是否支持、账号或工作区的可用余额与管理设置 |
-| 使用 API key 继续本地任务 | API 项目权限、额度和单独计费；按 API 价格计算 |
+| 等待套餐窗口恢复 | 在**用量**面板找出用完的窗口，查看它的恢复时间。 |
+| 使用储备重置 | 桌面端打开**用量与账单 → 用量限制重置 → 可用**，查看覆盖范围和到期时间。**历史记录**能区分已收到与已使用。 |
+| 使用额外购买的 credits | 核对套餐支持的功能、账号或工作区余额及管理员设置。用完套餐内额度后，符合条件的功能可以继续用 credits。 |
+| 使用 API key 运行本地任务 | 核对 API 项目的权限、限额和账单。使用自己密钥发出的请求按 API 费率单独计费。 |
 
-credits 和 API key 都涉及各自的计费规则。评估之前先确认你准备使用哪条路径；订阅里的剩余百分比不能直接换算成 API 余额。本文提供核对入口，不代替账号购买或修改工作区预算。
+收到的储备会留在账号里，使用时才恢复覆盖的额度。可以先在**可用**列表看有效期，使用后回到用量面板核对更新后的恢复时间。[OpenAI 的储备重置说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
 
 订阅附带的 [API credits](/zh-CN/guides/chatgpt-pro-business-api-credits/) 是另一项权益：不能增加登录状态下的 Codex 限制，也不能用于通过 API key 使用 Codex。Pro 200 用户还可查看[取消降额后的额度说明](/zh-CN/guides/pro-200-grandfathered-allowance-october-2026/)。
 
