@@ -9,6 +9,11 @@
   "publishedAt": "2026-11-30T16:22:06.000Z",
   "status": "published",
   "featuredOrder": 1,
+  "cover": "/images/guides-shared-usage.webp",
+  "bannerCover": "/images/guides-shared-usage-banner.webp",
+  "coverAlt": "對話框和終端機圖示指向同一條用量列。",
+  "coverWidth": 1500,
+  "coverHeight": 600,
   "sources": [
     {
       "label": "OpenAI 說明中心：ChatGPT 與 Codex 共用配額",

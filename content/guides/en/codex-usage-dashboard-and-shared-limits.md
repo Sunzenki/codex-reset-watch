@@ -39,7 +39,12 @@
     }
   ],
   "updatedAt": "2026-11-30T16:22:06.000Z",
-  "featuredOrder": 2
+  "featuredOrder": 2,
+  "cover": "/images/guides-usage-dashboard.webp",
+  "bannerCover": "/images/guides-usage-dashboard-banner.webp",
+  "coverAlt": "A magnifying glass over a usage meter beside a pocket watch.",
+  "coverWidth": 1500,
+  "coverHeight": 600
 }
 ---
 

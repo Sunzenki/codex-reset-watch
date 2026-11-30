@@ -39,7 +39,12 @@
     }
   ],
   "updatedAt": "2026-11-30T16:22:06.000Z",
-  "featuredOrder": 2
+  "featuredOrder": 2,
+  "cover": "/images/guides-usage-dashboard.webp",
+  "bannerCover": "/images/guides-usage-dashboard-banner.webp",
+  "coverAlt": "放大镜下是一条用量条，旁边放着怀表。",
+  "coverWidth": 1500,
+  "coverHeight": 600
 }
 ---
 

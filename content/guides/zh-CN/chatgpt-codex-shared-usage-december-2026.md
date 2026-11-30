@@ -9,6 +9,11 @@
   "publishedAt": "2026-11-30T16:22:06.000Z",
   "status": "published",
   "featuredOrder": 1,
+  "cover": "/images/guides-shared-usage.webp",
+  "bannerCover": "/images/guides-shared-usage-banner.webp",
+  "coverAlt": "对话框和终端图标指向同一条用量条。",
+  "coverWidth": 1500,
+  "coverHeight": 600,
   "sources": [
     {
       "label": "OpenAI 帮助中心：ChatGPT 与 Codex 共享额度",

@@ -9,6 +9,11 @@
   "publishedAt": "2026-11-30T16:22:06.000Z",
   "status": "published",
   "featuredOrder": 1,
+  "cover": "/images/guides-shared-usage.webp",
+  "bannerCover": "/images/guides-shared-usage-banner.webp",
+  "coverAlt": "A speech bubble and a terminal tile point to a single usage meter.",
+  "coverWidth": 1500,
+  "coverHeight": 600,
   "sources": [
     {
       "label": "OpenAI Help Center on shared usage",
