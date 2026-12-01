@@ -1,5 +1,25 @@
 [
   {
+    "id": "reset-2026-12-02-global-announced",
+    "targetAt": "2026-12-02T00:00:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "PST (UTC-8)",
+    "originalTimeText": "tomorrow around 4pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "translation": "明天下午 4 点左右（PST）全局重置。我们回来了！",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postedAt": "2026-12-01T06:13:50.862Z"
+    },
+    "outcome": "unverified",
+    "note": "Filed under the approximate target of 00:00 UTC on December 2. Completion is awaiting confirmation.",
+    "recordedAt": "2026-12-01T06:29:23.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
     "id": "reset-2026-11-26-gpt-6-2-compensation-banked-received",
     "targetAt": "2026-11-26T07:26:16.082Z",
     "precision": "confirmed",

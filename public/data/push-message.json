@@ -1,19 +1,19 @@
 {
-  "eventId": "2026-11-26-gpt-6-2-compensation-banked-received",
+  "eventId": "2026-12-02-global-reset-announced",
   "messages": {
     "en": {
-      "title": "Compensation banked reset is available",
-      "body": "Tibo confirmed the GPT-6.2 compensation banked reset is available. Check your Usage settings for the reset and its expiry.",
+      "title": "Global Codex usage reset announced",
+      "body": "Tibo announced a global Codex reset for around 00:00 UTC on December 2 (4 p.m. PST on December 1).",
       "path": "/"
     },
     "zh-CN": {
-      "title": "补偿储备重置已到账",
-      "body": "Tibo 已确认 GPT-6.2 补偿储备重置到账。可在自己账号的用量设置里查看可用储备及有效期。",
+      "title": "Codex 全局额度重置预告",
+      "body": "Tibo 预告 12 月 2 日早上 8 点左右（UTC+8）进行 Codex 全局额度重置。",
       "path": "/zh-CN/"
     },
     "zh-TW": {
-      "title": "補償儲備重置已到帳",
-      "body": "Tibo 已確認 GPT-6.2 補償儲備重置到帳。可在自己帳戶的用量設定查看可用儲備及有效期限。",
+      "title": "Codex 全域額度重置預告",
+      "body": "Tibo 預告 12 月 2 日早上 8 點左右（UTC+8）進行 Codex 全域額度重置。",
       "path": "/zh-TW/"
     }
   }
