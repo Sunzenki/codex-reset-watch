@@ -10,6 +10,13 @@
 
 ## 未发布
 
+### 2026-12-02 — 更新首页友情链接
+
+- **改动**：在三语首页页脚加入 LogoXD 文字链接，并按用户要求撤下 Startup Fame、Dang.ai 友链及徽章。同步当前徽章和链接配置说明。
+- **依据**：核对目录公开收录页。Startup Fame 标记为 `nofollow`，Dang.ai 使用 302 短链。 [Startup Fame 收录页](https://startupfa.me/s/codex-reset-watch) · [Dang.ai 收录页](https://dang.ai/tool/codex-reset-watch-codex-usage-reset-tracker)
+- **验证**：正式构建通过。170 个静态页面、9 个本地 HTTP 路由及三语首页的桌面和手机布局均已检查。三语首页均显示 4 条友链，DeepLaunch 徽章和链接已核对。
+- **状态**：本地验收通过，按用户授权提交推送。
+
 ### 2026-10-16 — 明确浏览器提醒说明
 
 - **改动**：未开启提醒时显示“通过浏览器接收重置通知。”，繁中为“透過瀏覽器接收重置通知。”，英文为“Get reset notifications in your browser.”；字段改名 reminderHint，避免与来源说明混用。已开启及异常状态文案、订阅逻辑不变。
