@@ -10,13 +10,6 @@
 
 ## 未发布
 
-### 2026-12-02 — 更新首页友情链接
-
-- **改动**：在三语首页页脚加入 LogoXD 文字链接，并按用户要求撤下 Startup Fame、Dang.ai 友链及徽章。同步当前徽章和链接配置说明。
-- **依据**：核对目录公开收录页。Startup Fame 标记为 `nofollow`，Dang.ai 使用 302 短链。 [Startup Fame 收录页](https://startupfa.me/s/codex-reset-watch) · [Dang.ai 收录页](https://dang.ai/tool/codex-reset-watch-codex-usage-reset-tracker)
-- **验证**：正式构建通过。170 个静态页面、9 个本地 HTTP 路由及三语首页的桌面和手机布局均已检查。三语首页均显示 4 条友链，DeepLaunch 徽章和链接已核对。
-- **状态**：本地验收通过，按用户授权提交推送。
-
 ### 2026-10-16 — 明确浏览器提醒说明
 
 - **改动**：未开启提醒时显示“通过浏览器接收重置通知。”，繁中为“透過瀏覽器接收重置通知。”，英文为“Get reset notifications in your browser.”；字段改名 reminderHint，避免与来源说明混用。已开启及异常状态文案、订阅逻辑不变。
@@ -88,6 +81,13 @@
 - **遗留事项**：本地静态预览未运行推送后端，目前显示“重试连接”及正式站入口；已提出将本地固定不可用状态改为更明确提示，该 UI 调整尚未实施。不可在后续交接时写成已完成。
 
 ## 已发布
+
+### 2026-12-02 — 更新首页友情链接
+
+- **改动**：在三语首页页脚加入 LogoXD 文字链接，并按用户要求撤下 Startup Fame、Dang.ai 友链及徽章。同步当前徽章和链接配置说明。
+- **依据**：核对目录公开收录页。Startup Fame 标记为 `nofollow`，Dang.ai 使用 302 短链。 [Startup Fame 收录页](https://startupfa.me/s/codex-reset-watch) · [Dang.ai 收录页](https://dang.ai/tool/codex-reset-watch-codex-usage-reset-tracker)
+- **验证**：正式构建通过。170 个静态页面、9 个本地 HTTP 路由及三语首页的桌面和手机布局均已检查。三语首页均显示 4 条友链，DeepLaunch 徽章和链接已核对。
+- **提交与生产核验**：内容提交 `aecb0f598b8168f7a9287c0b33b4323b5e5cc51e` 对应 Cloudflare 部署 `5b57fb1c-b014-4428-ae85-f49c9cc76685`，于 `2026-12-02T09:53:12Z` 成功。三语首页、历史和资讯入口共 9 页的页脚、三份数据及 JS/CSS、robots/sitemap/llms/ads 与本地构建一致。浏览器确认三语正式站首页显示 DeepLaunch、Twelve Tools、高性价比生活指南和 LogoXD。
 
 ### 2026-12-02 — 确认上一轮全局重置并跟进 EOD 预告
 
