@@ -347,7 +347,7 @@ function CurrentPage({ locale }: { locale: Locale }) {
         </div>
       </div>
     </section>
-    <RecentResets locale={locale} currentUrl={data.announcement?.url} />
+    <RecentResets locale={locale} current={data} />
     <section className="journal-notices" id="source-notes" aria-labelledby="method-title">
       <h2 id="method-title">{copy.methodTitle}</h2>
       <div className="notice-grid">
@@ -368,11 +368,16 @@ function JournalDate({value,locale}: {value:string;locale:Locale}) {
   return <div className="journal-date"><small>{part({year:'numeric'})}</small><strong>{part({day:'2-digit'})}</strong><span>{part({month:'short'}).toUpperCase()}</span><span className="journal-weekday">{part({weekday:'long'},localeConfig[locale].intl)}</span></div>;
 }
 
-function RecentResets({locale,currentUrl}: {locale:Locale;currentUrl?:string}) {
+function RecentResets({locale,current}: {locale:Locale;current:CurrentReset}) {
   const j=journalCopy[locale],copy=ui[locale];
   const [records,setRecords]=useState<HistoryRecord[]>(()=>window.__CRW_BOOTSTRAP__?.history??[]);
   useEffect(()=>{let live=true;fetch('/data/history.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>{if(live)setRecords(d);}).catch(()=>{});return()=>{live=false;};},[]);
-  const recent=[...records].filter(r=>r.announcement.url!==currentUrl&&r.eventType!=='rule_change').sort((a,b)=>Date.parse(b.targetAt)-Date.parse(a.targetAt)).slice(0,3);
+  const recent = records.filter(record => {
+    const matchesCurrentPost = record.announcement.url === current.announcement?.url;
+    // A post can confirm the previous reset and announce the next one.
+    const confirmsPreviousReset = current.kind === 'reset' && record.eventType === 'reset' && record.timeBasis === 'confirmation';
+    return record.eventType !== 'rule_change' && (!matchesCurrentPost || confirmsPreviousReset);
+  }).sort((a, b) => Date.parse(b.targetAt) - Date.parse(a.targetAt)).slice(0, 3);
   return <section className="journal-recent" aria-labelledby="recent-title"><div className="journal-recent-heading"><h2 id="recent-title">{j.recent}</h2></div><div className="journal-recent-list">{recent.length?recent.map(r=>{
     const day=r.id.match(/day(\d+)/)?.[1];
     const completed = r.timeBasis === 'confirmation' || (r.eventType === 'reset' && r.timeBasis === 'observation' && r.outcome === 'as_announced');

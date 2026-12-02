@@ -125,31 +125,36 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Global Codex usage reset announced",
-    "scope": "Tibo announced a global Codex usage reset. The plans and usage windows covered are still unspecified.",
-    "context": "Tibo posted at 10:13 p.m. PST on November 30 and forecast a global reset around 4 p.m. PST on December 1.",
-    "note": "The target is around 00:00 UTC on December 2 (08:00 UTC+8). The countdown uses that estimate. Completion still needs confirmation after it reaches zero."
+    "headline": "Usage reset announced",
+    "scope": "Tibo confirmed the previous global reset is complete and announced another reset by the end of the following day.",
+    "context": "The post was published on the evening of December 1 in Pacific time. Tibo said the previous global reset took longer to propagate and announced another reset by end of day, with the exact time left open.",
+    "note": "Using PST from the quoted announcement, end of day on December 2 is December 3 at 08:00 UTC (16:00 UTC+8). The countdown points to that estimated deadline. Completion still needs confirmation.",
+    "sourceExcerpt": "Tomorrow, we reset again. … by EOD and not a specific time"
   },
   "zh-CN": {
-    "headline": "Codex 全局额度重置预告",
-    "scope": "Tibo 已预告 Codex 全局额度重置，具体覆盖的套餐和用量窗口仍待明确。",
-    "context": "Tibo 于美西时间 11 月 30 日晚上 10:13 发帖，预告 12 月 1 日下午 4 点左右（PST）进行全局重置。",
-    "note": "换算后约为 12 月 2 日早上 8 点（UTC+8）。首页倒计时以这个预估时间为准，归零后仍待落地确认。",
-    "sourceTranslation": "明天下午 4 点左右（PST）全局重置。我们回来了！"
+    "headline": "额度重置已预告",
+    "scope": "Tibo 已确认上一轮全局重置完成，并预告再重置一次。",
+    "context": "Tibo 在美西时间 12 月 1 日晚发帖，确认上一轮全局重置经过较长时间后已完成，并预告次日结束前再重置一次。原帖只给了 EOD，具体时刻和时区未公布。",
+    "note": "沿用前帖的 PST 推算，美西 12 月 2 日结束对应 12 月 3 日 16:00（UTC+8）。倒计时指向推算的截止时间，实际重置可能更早，落地仍待确认。",
+    "sourceExcerpt": "Tomorrow, we reset again. … by EOD and not a specific time",
+    "sourceTranslation": "明天会再重置一次，会在当天结束前，具体时刻先不定。"
   },
   "zh-TW": {
-    "headline": "Codex 全域額度重置預告",
-    "scope": "Tibo 已預告 Codex 全域額度重置，適用方案與涵蓋的用量時段仍待確認。",
-    "context": "Tibo 於美西時間 11 月 30 日晚上 10:13 發文，預告 12 月 1 日下午 4 點左右（PST）進行全域重置。",
-    "note": "換算後約為 12 月 2 日早上 8 點（UTC+8）。首頁倒數依這個預估時間計算，歸零後仍須確認重置是否完成。",
-    "sourceTranslation": "明天下午 4 點左右（PST）全域重置。我們回來了！"
+    "headline": "額度重置已預告",
+    "scope": "Tibo 已確認上一輪全域重置完成，並預告再重置一次。",
+    "context": "Tibo 在美西時間 12 月 1 日晚間發文，確認上一輪全域重置經過較長時間後已完成，並預告隔天結束前再重置一次。原文只提供 EOD，具體時間和時區未公布。",
+    "note": "沿用前一則貼文的 PST 推算，美西 12 月 2 日結束對應 12 月 3 日 16:00（UTC+8）。倒數指向推算的截止時間，實際重置可能更早，完成狀態仍待確認。",
+    "sourceExcerpt": "Tomorrow, we reset again. … by EOD and not a specific time",
+    "sourceTranslation": "明天會再重置一次，會在當天結束前，具體時間先不定。"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
-    'reset-2026-12-02-global-announced': {"context":"Tibo announced a global Codex usage reset for around 4 p.m. PST on December 1.","note":"Filed under the approximate target of 00:00 UTC on December 2. Completion is awaiting confirmation."},
+    'reset-2026-12-03-eod-announced': {"context":"Tibo announced another reset by the end of the following day after confirming the previous global reset.","note":"Using PST from the quoted announcement, the estimated deadline is December 3 at 08:00 UTC. The exact reset time and completion remain unconfirmed."},
+    'reset-2026-12-02-global-confirmed': {"context":"Tibo confirmed the previous global reset was complete after it took longer to propagate.","note":"This entry records when Tibo published the confirmation. The precise execution time was not published."},
+    'reset-2026-12-02-global-announced': {"context":"Tibo announced a global Codex usage reset for around 4 p.m. PST on December 1.","note":"The time shown is the original estimate. Tibo later reported that the reset had fully propagated, with the follow-up recorded separately."},
     'reset-2026-11-26-gpt-6-2-compensation-banked-received': {"context":"Tibo confirmed availability of the GPT-6.2 compensation reset announced earlier for Go, Plus, Pro, and Business.","note":"The archive records the time of Tibo’s confirmation post. Check your account for availability and expiry."},
     'reset-2026-11-26-gpt-6-2-compensation-banked-announced': {"context":"Tibo announced one banked reset each for Go, Plus, Pro, and Business after correcting how GPT-6.2 Astra and Sol count toward plan allowances.","note":"This announcement established the eligible plans and was followed by Tibo’s confirmation at 07:26 UTC on November 26. See the separate confirmation record."},
     'reset-2026-11-13-thursday-banked-observed': {"context":"The site owner has now confirmed receipt. Tibo’s linked Thursday reply is the earlier preview.","note":"The site owner confirmed receipt of the Thursday banked reset. The archive uses the site’s observation-record time, not the backend delivery time or a redemption time."},
@@ -190,7 +195,9 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
-    'reset-2026-12-02-global-announced': {"context":"Tibo 预告在美西时间 12 月 1 日下午 4 点左右进行 Codex 全局重置。","note":"按 12 月 2 日早上 8 点左右（UTC+8）的预估时间归档，实际落地待确认。"},
+    'reset-2026-12-03-eod-announced': {"context":"Tibo 确认上一轮全局重置完成，并预告次日结束前再重置一次。","note":"沿用前帖的 PST 推算，预计截止为 12 月 3 日 16:00（UTC+8）。实际重置时刻和完成状态待确认。"},
+    'reset-2026-12-02-global-confirmed': {"context":"Tibo 表示生效比预估耗时更长，并确认上一轮全局重置已经完成。","note":"本条按 Tibo 的确认帖发布时间归档。实际重置时刻未公布。"},
+    'reset-2026-12-02-global-announced': {"context":"Tibo 预告在美西时间 12 月 1 日下午 4 点左右进行 Codex 全局重置。","note":"本条保留原预估时间。Tibo 后续发帖确认重置已完成，确认时间见同日记录。"},
     'reset-2026-11-26-gpt-6-2-compensation-banked-received': {"context":"Tibo 确认 GPT-6.2 补偿储备已到账。此前公告的范围为 Go、Plus、Pro 和 Business 用户各一次。","note":"本条以 Tibo 的确认帖发布时间归档。可在自己的用量设置里查看可用储备及有效期。"},
     'reset-2026-11-26-gpt-6-2-compensation-banked-announced': {"context":"Tibo 在修正 GPT-6.2 Astra 和 Sol 的套餐用量计算后，宣布向 Go、Plus、Pro 和 Business 用户各发放一次储备重置。","note":"此帖为本轮补偿预告。Tibo 已于 11 月 26 日 15:26（UTC+8）发帖确认到账，详见同日的到账记录。"},
     'reset-2026-11-13-thursday-banked-observed': {"context":"站长现已确认本轮储备重置到账。所附 Tibo 周四回复保留为此前的预告来源。","note":"站长已确认周四预告的储备重置到账。所示日期为本站记录确认的时间，不是后台发放时刻或使用储备的时间。"},
@@ -231,7 +238,9 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
-    'reset-2026-12-02-global-announced': {"context":"Tibo 預告於美西時間 12 月 1 日下午 4 點左右進行 Codex 全域重置。","note":"依 12 月 2 日早上 8 點左右（UTC+8）的預估時間歸檔，實際完成時間仍待確認。"},
+    'reset-2026-12-03-eod-announced': {"context":"Tibo 確認上一輪全域重置完成，並預告隔天結束前再重置一次。","note":"沿用前一則貼文的 PST 推算，預計截止為 12 月 3 日 16:00（UTC+8）。實際重置時間和完成狀態仍待確認。"},
+    'reset-2026-12-02-global-confirmed': {"context":"Tibo 表示生效比預估耗時更久，並確認上一輪全域重置已完成。","note":"本筆依 Tibo 確認文的發文時間歸檔。實際重置時間未公布。"},
+    'reset-2026-12-02-global-announced': {"context":"Tibo 預告於美西時間 12 月 1 日下午 4 點左右進行 Codex 全域重置。","note":"本筆保留原預估時間。Tibo 後續發文確認重置已完成，確認時間見同一天的記錄。"},
     'reset-2026-11-26-gpt-6-2-compensation-banked-received': {"context":"Tibo 確認 GPT-6.2 補償儲備已到帳。先前公告的範圍為 Go、Plus、Pro 和 Business 使用者各一次。","note":"本筆依 Tibo 確認文的發布時間歸檔。可在自己的用量設定查看可用儲備及有效期限。"},
     'reset-2026-11-26-gpt-6-2-compensation-banked-announced': {"context":"Tibo 在修正 GPT-6.2 Astra 和 Sol 的方案用量計算後，宣布向 Go、Plus、Pro 和 Business 使用者各發放一次儲備重置。","note":"這是本次補償的預告。Tibo 已於 11 月 26 日 15:26（UTC+8）發文確認到帳，詳見同日的到帳紀錄。"},
     'reset-2026-11-13-thursday-banked-observed': {"context":"站長現已確認本輪儲備重置到帳。所附 Tibo 週四回覆保留為先前的預告來源。","note":"站長已確認週四預告的儲備重置到帳。所示日期為本站記錄確認的時間，不是後台發放時間或使用儲備的時間。"},

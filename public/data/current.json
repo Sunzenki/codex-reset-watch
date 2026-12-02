@@ -1,18 +1,19 @@
 {
   "kind": "reset",
   "status": "estimated",
-  "headline": "Global Codex usage reset announced",
-  "resetAt": "2026-12-02T00:00:00.000Z",
-  "sourceTimezone": "PST (UTC-8)",
-  "originalTimeText": "tomorrow around 4pm PST",
-  "scope": "Tibo announced a global Codex usage reset. The plans and usage windows covered are still unspecified.",
+  "headline": "Usage reset announced",
+  "resetAt": "2026-12-03T08:00:00.000Z",
+  "sourceTimezone": "Relative date from X post; deadline estimated using PST from the quoted announcement",
+  "deadlineEstimated": true,
+  "originalTimeText": "by EOD",
+  "scope": "Tibo confirmed the previous global reset is complete and announced another reset by the end of the following day.",
   "announcement": {
     "source": "Tibo (@thsottiaux) / X post",
-    "text": "Global reset tomorrow around 4pm PST. We're so back",
-    "translation": "明天下午 4 点左右（PST）全局重置。我们回来了！",
-    "url": "https://x.com/thsottiaux/status/2127647342405054646",
-    "postedAt": "2026-12-01T06:13:50.862Z"
+    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+    "translation": "生效花了稍久一些，不过已经完成。明天再重置一次。为留一些余地，只说会在当天结束前完成，先不定具体时间。",
+    "url": "https://x.com/thsottiaux/status/2127987172976529572",
+    "postedAt": "2026-12-02T04:44:12.784Z"
   },
-  "updatedAt": "2026-12-01T06:29:23.000Z",
-  "note": "The post was published on November 30 in PST (UTC−8). Its 'tomorrow around 4pm PST' points to December 1 around 16:00 PST, or December 2 around 00:00 UTC. This remains an estimate while completion is awaiting confirmation."
+  "updatedAt": "2026-12-02T06:26:46.000Z",
+  "note": "The follow-up was published on December 1 at 20:44 PST and did not specify the time zone for EOD. Following the quoted announcement's PST usage, the end of December 2 in PST is December 3 at 08:00 UTC (16:00 UTC+8). This estimate is a deadline. Completion of the next reset awaits confirmation."
 }

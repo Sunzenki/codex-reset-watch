@@ -1,5 +1,45 @@
 [
   {
+    "id": "reset-2026-12-03-eod-announced",
+    "targetAt": "2026-12-03T08:00:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "Relative date from X post; deadline estimated using PST from the quoted announcement",
+    "originalTimeText": "by EOD",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Tomorrow, we reset again. … by EOD and not a specific time",
+      "translation": "明天会再重置一次，会在当天结束前，具体时刻先不定。",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "postedAt": "2026-12-02T04:44:12.784Z"
+    },
+    "outcome": "unverified",
+    "note": "Using PST from the quoted announcement, the estimated deadline is December 3 at 08:00 UTC. The exact reset time and completion remain unconfirmed.",
+    "recordedAt": "2026-12-02T06:26:46.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-12-02-global-confirmed",
+    "targetAt": "2026-12-02T04:44:12.784Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "all done",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Took a while longer to propagate, but all done.",
+      "translation": "生效花了稍久一些，不过已经完成。",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "postedAt": "2026-12-02T04:44:12.784Z"
+    },
+    "outcome": "as_announced",
+    "note": "This entry records when Tibo published the confirmation. The precise execution time was not published.",
+    "recordedAt": "2026-12-02T06:26:46.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
     "id": "reset-2026-12-02-global-announced",
     "targetAt": "2026-12-02T00:00:00.000Z",
     "precision": "estimated",
@@ -12,8 +52,8 @@
       "url": "https://x.com/thsottiaux/status/2127647342405054646",
       "postedAt": "2026-12-01T06:13:50.862Z"
     },
-    "outcome": "unverified",
-    "note": "Filed under the approximate target of 00:00 UTC on December 2. Completion is awaiting confirmation.",
+    "outcome": "as_announced",
+    "note": "The time shown is the original estimate. Tibo later reported that the reset had fully propagated, with the follow-up recorded separately.",
     "recordedAt": "2026-12-01T06:29:23.000Z",
     "eventType": "announcement",
     "resetType": "reset",
