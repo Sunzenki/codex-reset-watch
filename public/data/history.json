@@ -1,5 +1,25 @@
 [
   {
+    "id": "reset-2026-12-03-global-confirmed",
+    "targetAt": "2026-12-03T07:47:17.115Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "the reset is done",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "My dot just confirmed that the reset is done",
+      "translation": "我的 Dot 刚确认重置完成了。",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postedAt": "2026-12-03T07:47:17.115Z"
+    },
+    "outcome": "as_announced",
+    "note": "This entry records when Tibo published the confirmation. The precise execution time was not published.",
+    "recordedAt": "2026-12-03T08:19:55.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
     "id": "reset-2026-12-03-eod-announced",
     "targetAt": "2026-12-03T08:00:00.000Z",
     "precision": "estimated",
@@ -12,8 +32,8 @@
       "url": "https://x.com/thsottiaux/status/2127987172976529572",
       "postedAt": "2026-12-02T04:44:12.784Z"
     },
-    "outcome": "unverified",
-    "note": "Using PST from the quoted announcement, the estimated deadline is December 3 at 08:00 UTC. The exact reset time and completion remain unconfirmed.",
+    "outcome": "as_announced",
+    "note": "Using PST from the quoted announcement, the estimated deadline was December 3 at 08:00 UTC. Tibo posted the confirmation before that deadline. See the separate confirmation record.",
     "recordedAt": "2026-12-02T06:26:46.000Z",
     "eventType": "announcement",
     "resetType": "reset",

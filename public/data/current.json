@@ -1,19 +1,25 @@
 {
-  "kind": "reset",
-  "status": "estimated",
-  "headline": "Usage reset announced",
-  "resetAt": "2026-12-03T08:00:00.000Z",
-  "sourceTimezone": "Relative date from X post; deadline estimated using PST from the quoted announcement",
-  "deadlineEstimated": true,
-  "originalTimeText": "by EOD",
-  "scope": "Tibo confirmed the previous global reset is complete and announced another reset by the end of the following day.",
+  "kind": "reset_confirmed",
+  "status": "confirmed",
+  "headline": "Global reset confirmed",
+  "resetAt": null,
+  "sourceTimezone": "UTC (X timestamp)",
+  "originalTimeText": "the reset is done",
+  "scope": "Tibo confirmed the reset in a post at 07:47 UTC on December 3.",
   "announcement": {
     "source": "Tibo (@thsottiaux) / X post",
-    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
-    "translation": "生效花了稍久一些，不过已经完成。明天再重置一次。为留一些余地，只说会在当天结束前完成，先不定具体时间。",
+    "text": "My dot just confirmed that the reset is done",
+    "translation": "我的 Dot 刚确认重置完成了。",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "postedAt": "2026-12-03T07:47:17.115Z"
+  },
+  "previousAnnouncement": {
+    "source": "Tibo (@thsottiaux) / X post",
+    "text": "Tomorrow, we reset again. … by EOD and not a specific time",
+    "translation": "明天会再重置一次，会在当天结束前，具体时刻先不定。",
     "url": "https://x.com/thsottiaux/status/2127987172976529572",
     "postedAt": "2026-12-02T04:44:12.784Z"
   },
-  "updatedAt": "2026-12-02T06:26:46.000Z",
-  "note": "The follow-up was published on December 1 at 20:44 PST and did not specify the time zone for EOD. Following the quoted announcement's PST usage, the end of December 2 in PST is December 3 at 08:00 UTC (16:00 UTC+8). This estimate is a deadline. Completion of the next reset awaits confirmation."
+  "updatedAt": "2026-12-03T08:19:55.000Z",
+  "note": "Tibo posted the confirmation before the estimated deadline of 08:00 UTC on December 3. The precise execution time was not published."
 }

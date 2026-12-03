@@ -1,19 +1,19 @@
 {
-  "eventId": "2026-12-03-eod-reset-announced",
+  "eventId": "2026-12-03-global-reset-confirmed",
   "messages": {
     "en": {
-      "title": "Reset complete · another reset announced",
-      "body": "Tibo confirmed the last reset is complete and announced another by EOD. Using PST from the prior post, the estimated deadline is Dec 3 at 08:00 UTC.",
+      "title": "Global usage reset complete",
+      "body": "Tibo confirmed the December 3 global Codex usage reset at 07:47 UTC.",
       "path": "/"
     },
     "zh-CN": {
-      "title": "上一轮重置已完成，再次重置已预告",
-      "body": "Tibo 确认上一轮全局重置已完成。下一轮只给了 EOD，沿用前帖的美西时间推算，预计截止为 12 月 3 日 16:00（UTC+8）。",
+      "title": "Codex 全局重置已完成",
+      "body": "Tibo 于 12 月 3 日 15:47（UTC+8）发帖确认本轮全局重置已完成。",
       "path": "/zh-CN/"
     },
     "zh-TW": {
-      "title": "上一輪重置已完成，再次重置已預告",
-      "body": "Tibo 確認上一輪全域重置已完成。下一輪只提供 EOD，沿用前一則貼文的美西時間推算，預計截止為 12 月 3 日 16:00（UTC+8）。",
+      "title": "Codex 全域重置已完成",
+      "body": "Tibo 於 12 月 3 日 15:47（UTC+8）發文確認這一輪全域重置已完成。",
       "path": "/zh-TW/"
     }
   }
