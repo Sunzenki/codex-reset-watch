@@ -1,19 +1,19 @@
 {
-  "eventId": "2026-12-03-global-reset-confirmed",
+  "eventId": "2026-12-12-global-reset-confirmed",
   "messages": {
     "en": {
-      "title": "Global usage reset complete",
-      "body": "Tibo confirmed the December 3 global Codex usage reset at 07:47 UTC.",
+      "title": "Codex global reset complete",
+      "body": "Tibo confirmed the reset on December 12 at 04:09 UTC. GPT-6.3 Astra is rolling out in Codex.",
       "path": "/"
     },
     "zh-CN": {
       "title": "Codex 全局重置已完成",
-      "body": "Tibo 于 12 月 3 日 15:47（UTC+8）发帖确认本轮全局重置已完成。",
+      "body": "Tibo 于 12 月 12 日 12:09（UTC+8）发帖确认重置完成。GPT-6.3 Astra 已开始在 Codex 分批上线。",
       "path": "/zh-CN/"
     },
     "zh-TW": {
       "title": "Codex 全域重置已完成",
-      "body": "Tibo 於 12 月 3 日 15:47（UTC+8）發文確認這一輪全域重置已完成。",
+      "body": "Tibo 於 12 月 12 日 12:09（UTC+8）發文確認重置完成。GPT-6.3 Astra 已開始在 Codex 分批推出。",
       "path": "/zh-TW/"
     }
   }

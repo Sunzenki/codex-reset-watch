@@ -4,22 +4,22 @@
   "headline": "Global reset confirmed",
   "resetAt": null,
   "sourceTimezone": "UTC (X timestamp)",
-  "originalTimeText": "the reset is done",
-  "scope": "Tibo confirmed the reset in a post at 07:47 UTC on December 3.",
+  "originalTimeText": "Reset landed.",
+  "scope": "GPT-6.3 Astra is rolling out. Tibo confirmed the reset on December 12 at 04:09 UTC.",
   "announcement": {
     "source": "Tibo (@thsottiaux) / X post",
-    "text": "My dot just confirmed that the reset is done",
-    "translation": "我的 Dot 刚确认重置完成了。",
-    "url": "https://x.com/thsottiaux/status/2128395632465576043",
-    "postedAt": "2026-12-03T07:47:17.115Z"
+    "text": "Happy GPT-6.3 Astra day. Reset landed.",
+    "translation": "庆祝 GPT-6.3 Astra 上线！重置已完成。",
+    "url": "https://x.com/thsottiaux/status/2131602423676641488",
+    "postedAt": "2026-12-12T04:09:55.719Z"
   },
   "previousAnnouncement": {
     "source": "Tibo (@thsottiaux) / X post",
-    "text": "Tomorrow, we reset again. … by EOD and not a specific time",
-    "translation": "明天会再重置一次，会在当天结束前，具体时刻先不定。",
-    "url": "https://x.com/thsottiaux/status/2127987172976529572",
-    "postedAt": "2026-12-02T04:44:12.784Z"
+    "text": "Reset lands by 8pm PST. Enjoy.",
+    "translation": "重置会在太平洋标准时间晚上 8 点前完成。用得开心！",
+    "url": "https://x.com/thsottiaux/status/2131494304573215049",
+    "postedAt": "2026-12-11T21:00:18.116Z"
   },
-  "updatedAt": "2026-12-03T08:19:55.000Z",
-  "note": "Tibo posted the confirmation before the estimated deadline of 08:00 UTC on December 3. The precise execution time was not published."
+  "updatedAt": "2026-12-12T05:57:14.000Z",
+  "note": "Tibo gave a deadline of 8 p.m. PST on December 11, or 04:00 UTC on December 12. The confirmation post went live at 04:09 UTC. Tibo did not give an exact reset time or specify which plans or usage windows were covered."
 }

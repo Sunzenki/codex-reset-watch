@@ -1,5 +1,45 @@
 [
   {
+    "id": "reset-2026-12-12-global-confirmed",
+    "targetAt": "2026-12-12T04:09:55.719Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Reset landed.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Happy GPT-6.3 Astra day. Reset landed.",
+      "translation": "庆祝 GPT-6.3 Astra 上线！重置已完成。",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "postedAt": "2026-12-12T04:09:55.719Z"
+    },
+    "outcome": "as_announced",
+    "note": "04:09 UTC is the time of the confirmation post. The exact reset time was not disclosed.",
+    "recordedAt": "2026-12-12T05:57:14.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-12-12-global-announced",
+    "targetAt": "2026-12-12T04:00:00.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "PST (UTC-8)",
+    "originalTimeText": "by 8pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Reset lands by 8pm PST. Enjoy.",
+      "translation": "重置会在太平洋标准时间晚上 8 点前完成。用得开心！",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postedAt": "2026-12-11T21:00:18.116Z"
+    },
+    "outcome": "as_announced",
+    "note": "The announced deadline was 04:00 UTC on December 12. Tibo posted the confirmation at 04:09 UTC.",
+    "recordedAt": "2026-12-12T05:57:14.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "scheduled"
+  },
+  {
     "id": "reset-2026-12-03-global-confirmed",
     "targetAt": "2026-12-03T07:47:17.115Z",
     "precision": "confirmed",
