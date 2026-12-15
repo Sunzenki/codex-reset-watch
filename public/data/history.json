@@ -1,5 +1,25 @@
 [
   {
+    "id": "reset-2026-12-15-chat-work-observed",
+    "targetAt": "2026-12-15T05:32:08.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "Site observation timestamp (UTC)",
+    "originalTimeText": "This week",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "This week, Chat and Work are coming together.",
+      "translation": "本周，Chat 和 Work 将合并。",
+      "url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "postedAt": "2026-12-14T18:16:54.779Z"
+    },
+    "outcome": "unverified",
+    "note": "Some users reported automatic resets during the Chat and Work rollout. Others saw no refill. This timestamp records the reports, not a global completion time.",
+    "recordedAt": "2026-12-15T05:32:08.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "observation"
+  },
+  {
     "id": "reset-2026-12-12-global-confirmed",
     "targetAt": "2026-12-12T04:09:55.719Z",
     "precision": "confirmed",

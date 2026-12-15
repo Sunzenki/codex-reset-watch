@@ -22,14 +22,14 @@ export const ui = {
     deadlineStatus: 'Announced · deadline estimated', deadlineLabel: 'Estimated deadline', deadlineReached: 'Estimated deadline reached · awaiting confirmation',
     status: { monitoring: 'Watching for updates', estimated: 'Approximate time', confirmed: 'Time confirmed', reached: 'Expected time reached', superseded: 'Estimate revised' }, dateConfirmedStatus: 'Tuesday confirmed · time estimated',
     outcome: { unverified: 'Not independently verified', as_announced: 'No later correction found', revised: 'Later revised', cancelled: 'Announcement cancelled' },
-    nextLabel: 'Next rate-limit reset', bankedLabel: 'Banked reset update', bankedLoadingStatus: 'Preview · awaiting follow-up', bankedConfirmedStatus: 'Availability confirmed', bankedObservedStatus: 'Availability verified', latestLabel: 'Latest rate-limit rollout update', confirmedLabel: 'Latest confirmed usage reset', rolloutStatus: 'Rollout observed', resetConfirmedStatus: 'Reset confirmed', scopeSuffix: 'Human-curated and unofficial. Not affiliated with OpenAI.',
+    nextLabel: 'Next rate-limit reset', bankedLabel: 'Banked reset update', bankedLoadingStatus: 'Preview · awaiting follow-up', bankedConfirmedStatus: 'Availability confirmed', bankedObservedStatus: 'Availability verified', latestLabel: 'Latest rate-limit rollout update', confirmedLabel: 'Latest confirmed usage reset', rolloutStatus: 'User reports', resetConfirmedStatus: 'Reset confirmed', scopeSuffix: 'Human-curated and unofficial. Not affiliated with OpenAI.',
     targetZone: 'UTC', localTime: 'Your local time', countdown: 'Time until the expected reset', bankedCountdown: 'Time until the banked reset is expected to become available',
     units: { days: 'days', hours: 'hours', minutes: 'min', seconds: 'sec' },
     railStart: 'Post published', railEnd: 'Expected reset', bankedRailEnd: 'Expected availability', waitingTitle: 'Waiting for the next verified public update',
     waitingBody: 'Until a time is announced, this site does not predict the next reset from past intervals.', reachedTitle: 'The announced time has arrived', reachedBody: 'The countdown reaching zero does not confirm that the reset has landed. CRW is waiting for a public confirmation or a clearly scoped observation.', bankedReachedHeadline: 'Expected banked-reset availability time reached', bankedReachedTitle: 'The approximate delivery time has arrived', bankedReachedBody: 'This does not confirm that the banked-reset button is available. A banked reset is an optional reset opportunity the user may choose to activate; it is not a forced system reset.', bankedPendingTitle: 'Waiting for availability confirmation', bankedPendingBody: "A banked reset can be saved for later use; receiving one does not automatically refresh usage.", untimedStatus: 'Announced · awaiting confirmation', untimedHintTitle: 'Waiting for reset confirmation', untimedHintBody: 'Tibo has announced the reset. Timing and method are still pending; completion has not been confirmed.',
     bankedReportedStatus: 'Users have received it', bankedReportedTitle: 'Users have received it', bankedReportedBody: 'Check your usage page for an available reset.', bankedReportedBasis: 'User account screenshot',
     bankedObservedTitle: 'A banked reset is now available', bankedObservedBody: 'Banked resets are saved for later use. Receiving one does not refresh usage; redeem it before the expiry shown in your account.', bankedObservationBasis: 'Verified in the reset interface',
-    rolloutTimingTitle: 'Fresh resets and the 5-hour window have been observed on some Plus accounts', rolloutTimingBody: 'Tibo gave no exact rollout time, and there is no public confirmation that every Plus account changed at once.',
+    rolloutTimingBody: 'Check Settings → Usage for your remaining allowance and next reset time.',
     ownerResetTitle: 'Verified in practice', ownerResetBody: 'The exact reset time is unknown. This observation does not confirm completion across every account.', resetConfirmedTitle: 'This reset has been publicly confirmed', resetConfirmedBody: 'The timestamp above is the public confirmation time. The exact completion time was not provided.',
     factOriginal: 'Original wording', factZone: 'Source time zone', factAnnouncementPacific: 'Announcement time · Pacific', factTiming: 'Timing basis', factConfirmation: 'Confirmation basis', confirmationPostTime: 'Post published', factObservation: 'Verification basis', factUpdated: 'Site updated',
     sourceLabel: 'Source & context', sourceExcerptLabel: 'Post excerpt', evidenceTitle: 'What this is based on', source: 'Source', viewPost: 'View announcement', viewTimingPost: 'View timing reply', postedAt: 'Posted',
@@ -57,14 +57,14 @@ export const ui = {
     deadlineStatus: '已预告 · 截止时间为推算', deadlineLabel: '预计截止时间', deadlineReached: '预计截止时间已到，待确认',
     status: { monitoring: '持续关注中', estimated: '近似时间', confirmed: '时间已确认', reached: '预告时间已到', superseded: '预告已被修正' }, dateConfirmedStatus: '周二已确认 · 时间为推算',
     outcome: { unverified: '暂未验证', as_announced: '未发现后续修正', revised: '后续已修正', cancelled: '预告已取消' },
-    nextLabel: '下一次额度重置', bankedLabel: '储备重置最新消息', bankedLoadingStatus: '预告 · 待后续确认', bankedConfirmedStatus: '已确认到账', bankedObservedStatus: '已实测到账', latestLabel: '额度规则最新动态', confirmedLabel: '最新确认的额度重置', rolloutStatus: '已观察到落地', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站为人工整理，非 OpenAI 官方信息。',
+    nextLabel: '下一次额度重置', bankedLabel: '储备重置最新消息', bankedLoadingStatus: '预告 · 待后续确认', bankedConfirmedStatus: '已确认到账', bankedObservedStatus: '已实测到账', latestLabel: '额度规则最新动态', confirmedLabel: '最新确认的额度重置', rolloutStatus: '用户反馈', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站为人工整理，非 OpenAI 官方信息。',
     targetZone: '北京时间（UTC+8）', localTime: '你的本地时间', countdown: '距离预告重置时间', bankedCountdown: '距离储备重置机会预计到账',
     units: { days: '天', hours: '时', minutes: '分', seconds: '秒' },
     railStart: '原帖发布', railEnd: '预计重置', bankedRailEnd: '预计到账', waitingTitle: '等待下一条经过核对的公开预告',
     waitingBody: '在时间出现之前，不根据历史记录推测下一次重置。', reachedTitle: '预告时间已到，等待落地确认', reachedBody: '倒计时归零本身不能证明重置已经发生；本站将等待公开确认或范围明确的实际观察。', bankedReachedHeadline: '储备重置机会的预计到账时间已到', bankedReachedTitle: '近似到账时间已到', bankedReachedBody: '这不能证明储备重置按钮已经出现。banked reset 是用户可自行选择点击使用的重置机会，不是系统强制重置额度。', bankedPendingTitle: '等待到账确认', bankedPendingBody: "储备重置可留待使用，到账不会自动恢复用量。", untimedStatus: '已宣布 · 待确认落实', untimedHintTitle: '等待重置落地确认', untimedHintBody: 'Tibo 已宣布重置，具体时间与方式待公布，目前尚未确认落实。',
     bankedReportedStatus: '已有用户收到', bankedReportedTitle: '已有用户收到', bankedReportedBody: '可在额度页面查看是否有可用的重置机会。', bankedReportedBasis: '用户到账截图',
     bankedObservedTitle: '储备重置已可使用', bankedObservedBody: '储备重置可留待使用，到账不会自动恢复用量；请在账号显示的有效期内使用。', bankedObservationBasis: '额度重置页面实测',
-    rolloutTimingTitle: '部分用户的 Plus 账号已观察到新重置和 5 小时窗口', rolloutTimingBody: 'Tibo 未给出具体落地时刻，目前也没有公开信息证明所有 Plus 账号在同一时间完成变更。',
+    rolloutTimingBody: '请在「设置 → 用量」查看剩余额度和下次恢复时间。',
     ownerResetTitle: '已实测验证', ownerResetBody: '具体重置时刻未知；此观察不代表所有账号均已完成。', resetConfirmedTitle: '本轮重置已公开确认', resetConfirmedBody: '上方时间为公开确认帖的发布时间，实际完成时刻未单独公布。',
     factOriginal: '原帖措辞', factZone: '原始时区', factAnnouncementPacific: '公告发布时间 · 太平洋时间', factTiming: '时间依据', factConfirmation: '确认依据', confirmationPostTime: '原帖发布', factObservation: '到账依据', factUpdated: '本站更新',
     sourceLabel: 'Source & context', sourceExcerptLabel: '原帖节选', evidenceTitle: '信息依据', source: '来源', viewPost: '查看公告原帖', viewTimingPost: '查看时间回复', postedAt: '发布于',
@@ -92,14 +92,14 @@ export const ui = {
     deadlineStatus: '已預告 · 截止時間為推算', deadlineLabel: '預計截止時間', deadlineReached: '預計截止時間已到，待確認',
     status: { monitoring: '持續關注中', estimated: '近似時間', confirmed: '時間已確認', reached: '預告時間已到', superseded: '預告已被修正' }, dateConfirmedStatus: '週二已確認 · 時間為推算',
     outcome: { unverified: '暫未驗證', as_announced: '未發現後續修正', revised: '後續已修正', cancelled: '預告已取消' },
-    nextLabel: '下一次額度重置', bankedLabel: '儲備重置最新消息', bankedLoadingStatus: '預告 · 待後續確認', bankedConfirmedStatus: '已確認到帳', bankedObservedStatus: '已實測到帳', latestLabel: '額度規則最新動態', confirmedLabel: '最新確認的額度重置', rolloutStatus: '已觀察到落地', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站為人工整理，並非 OpenAI 官方資訊。',
+    nextLabel: '下一次額度重置', bankedLabel: '儲備重置最新消息', bankedLoadingStatus: '預告 · 待後續確認', bankedConfirmedStatus: '已確認到帳', bankedObservedStatus: '已實測到帳', latestLabel: '額度規則最新動態', confirmedLabel: '最新確認的額度重置', rolloutStatus: '使用者回報', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站為人工整理，並非 OpenAI 官方資訊。',
     targetZone: '台北時間（UTC+8）', localTime: '你的本地時間', countdown: '距離預告重置時間', bankedCountdown: '距離儲備重置機會預計到帳',
     units: { days: '天', hours: '時', minutes: '分', seconds: '秒' },
     railStart: '原帖發佈', railEnd: '預計重置', bankedRailEnd: '預計到帳', waitingTitle: '等待下一則經過核對的公開預告',
     waitingBody: '在時間公佈之前，不根據歷史記錄推測下一次重置。', reachedTitle: '預告時間已到，等待落地確認', reachedBody: '倒數歸零本身不能證明重置已經發生；本站將等待公開確認或範圍明確的實際觀察。', bankedReachedHeadline: '儲備重置機會的預計到帳時間已到', bankedReachedTitle: '近似到帳時間已到', bankedReachedBody: '這不能證明儲備重置按鈕已經出現。banked reset 是使用者可自行選擇點擊使用的重置機會，不是系統強制重置額度。', bankedPendingTitle: '等待到帳確認', bankedPendingBody: "儲備重置可留待使用，到帳不會自動恢復用量。", untimedStatus: '已宣布 · 待確認落實', untimedHintTitle: '等待重置落地確認', untimedHintBody: 'Tibo 已宣布重置，具體時間與方式待公布，目前尚未確認落實。',
     bankedReportedStatus: '已有使用者收到', bankedReportedTitle: '已有使用者收到', bankedReportedBody: '可在額度頁面查看是否有可用的重置機會。', bankedReportedBasis: '使用者到帳截圖',
     bankedObservedTitle: '儲備重置已可使用', bankedObservedBody: '儲備重置可留待使用，到帳不會自動恢復用量；請在帳戶顯示的有效期內使用。', bankedObservationBasis: '額度重置頁面實測',
-    rolloutTimingTitle: '部分使用者的 Plus 帳號已觀察到新重置與 5 小時視窗', rolloutTimingBody: 'Tibo 未提供具體落地時間，目前也沒有公開資訊證明所有 Plus 帳號在同一時間完成變更。',
+    rolloutTimingBody: '請在「設定 → 用量」查看剩餘額度和下次恢復時間。',
     ownerResetTitle: '已實測驗證', ownerResetBody: '具體重置時間未知；此觀察不代表所有帳戶均已完成。', resetConfirmedTitle: '本輪重置已公開確認', resetConfirmedBody: '上方時間為公開確認帖的發佈時間，實際完成時間未單獨公佈。',
     factOriginal: '原帖措辭', factZone: '原始時區', factAnnouncementPacific: '公告發佈時間 · 太平洋時間', factTiming: '時間依據', factConfirmation: '確認依據', confirmationPostTime: '原帖發佈', factObservation: '到帳依據', factUpdated: '本站更新',
     sourceLabel: 'Source & context', sourceExcerptLabel: '原帖節錄', evidenceTitle: '資訊依據', source: '來源', viewPost: '查看公告原帖', viewTimingPost: '查看時間回覆', postedAt: '發佈於',
@@ -125,30 +125,34 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Global reset confirmed",
-    "scope": "GPT-6.3 Astra is rolling out. Tibo confirmed the reset on December 12 at 04:09 UTC.",
-    "context": "Tibo gave a deadline of 8 p.m. PST on December 11, or 04:00 UTC on December 12.",
-    "note": "The confirmation post went live at 04:09 UTC. Tibo did not give an exact reset time or specify which plans or usage windows were covered."
+    "headline": "Some users report resets",
+    "scope": "Chat and Work are merging in stages. Some users saw their Codex allowance refill automatically. Others saw no change after the switch.",
+    "context": "Tibo announced that Chat and Work are coming together, starting with Pro. Plus and Business follow over the next few days.",
+    "note": "A merged interface alone doesn’t confirm a reset. Tibo did not announce a reset for every account or a common reset time.",
+    "sourceExcerpt": "This week, Chat and Work are coming together."
   },
   "zh-CN": {
-    "headline": "全局重置已完成",
-    "scope": "GPT-6.3 Astra 开始分批上线。Tibo 于 12 月 12 日 12:09（UTC+8）发帖确认重置完成。",
-    "context": "Tibo 此前预告重置会在美西时间 12 月 11 日晚 8 点（PST）前完成，换算为北京时间是 12 月 12 日中午 12 点。",
-    "note": "12:09 是确认帖的发布时间。Tibo 未公布实际重置时刻、涉及的套餐或用量窗口。",
-    "sourceTranslation": "庆祝 GPT-6.3 Astra 上线！重置已完成。"
+    "headline": "部分账号额度已重置",
+    "scope": "Chat 和 Work 正在分批合并。部分用户反馈 Codex 额度已自动恢复，也有人合并后用量未变。",
+    "context": "Tibo 宣布本周合并 Chat 和 Work，并在跟帖中说明本轮从 Pro 开始，接下来几天陆续向 Plus 和 Business 开放。",
+    "note": "界面合并不代表额度已重置。Tibo 未承诺每个账号切换时都会重置，也未公布统一重置时间。",
+    "sourceExcerpt": "This week, Chat and Work are coming together.",
+    "sourceTranslation": "本周，Chat 和 Work 将合并。"
   },
   "zh-TW": {
-    "headline": "全域重置已完成",
-    "scope": "GPT-6.3 Astra 開始分批推出。Tibo 於 12 月 12 日 12:09（UTC+8）發文確認重置完成。",
-    "context": "Tibo 先前預告重置會在美西時間 12 月 11 日晚間 8 點（PST）前完成，換算為台北時間是 12 月 12 日中午 12 點。",
-    "note": "12:09 是確認文的發布時間。Tibo 未公布實際重置時間、涵蓋的方案或用量時段。",
-    "sourceTranslation": "慶祝 GPT-6.3 Astra 上線！重置已完成。"
+    "headline": "部分帳號額度已重置",
+    "scope": "Chat 和 Work 正在分批合併。部分使用者回報 Codex 額度已自動恢復，也有人合併後用量沒變。",
+    "context": "Tibo 宣布本週合併 Chat 和 Work，並在回覆中說明這次從 Pro 開始，接下來幾天陸續開放給 Plus 和 Business。",
+    "note": "介面合併不代表額度已重置。Tibo 未承諾每個帳號切換時都會重置，也未公布統一重置時間。",
+    "sourceExcerpt": "This week, Chat and Work are coming together.",
+    "sourceTranslation": "本週，Chat 和 Work 將合併。"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
+    'reset-2026-12-15-chat-work-observed': {"context":"Tibo announced that Chat and Work are coming together, starting with Pro. Plus and Business follow over the next few days.","note":"Some users reported automatic resets during the Chat and Work rollout. Others saw no refill. This timestamp records the reports, not a global completion time."},
     'reset-2026-12-12-global-confirmed': {"context":"Tibo confirmed the global reset on the day GPT-6.3 Astra launched.","note":"04:09 UTC is the time of the confirmation post. The exact reset time was not disclosed."},
     'reset-2026-12-12-global-announced': {"context":"Tibo announced a reset by 8 p.m. PST on December 11.","note":"The announced deadline was 04:00 UTC on December 12. Tibo posted the confirmation at 04:09 UTC."},
     'reset-2026-12-03-global-confirmed': {"context":"Tibo confirmed that the December 3 global Codex usage reset was complete.","note":"This entry records when Tibo published the confirmation. The precise execution time was not published."},
@@ -195,6 +199,7 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
+    'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本周合并 Chat 和 Work，并在跟帖中说明本轮从 Pro 开始，接下来几天陆续向 Plus 和 Business 开放。","note":"Chat 和 Work 合并期间，部分用户反馈额度自动恢复，也有用户未见重置。所列时间为本站记录时间，全量重置尚未获官方确认。"},
     'reset-2026-12-12-global-confirmed': {"context":"GPT-6.3 Astra 上线当天，Tibo 确认全局重置已完成。","note":"12:09（UTC+8）是确认帖发布时间。实际重置时刻未公布。"},
     'reset-2026-12-12-global-announced': {"context":"Tibo 预告重置会在美西时间 12 月 11 日晚 8 点（PST）前完成。","note":"预告截止为 12 月 12 日 12:00（UTC+8）。Tibo 于 12:09 发帖确认完成。"},
     'reset-2026-12-03-global-confirmed': {"context":"Tibo 发帖确认 12 月 3 日的 Codex 全局重置已完成。","note":"本条按确认帖发布时间归档。实际重置时刻未公布。"},
@@ -241,6 +246,7 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
+    'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本週合併 Chat 和 Work，並在回覆中說明這次從 Pro 開始，接下來幾天陸續開放給 Plus 和 Business。","note":"Chat 和 Work 合併期間，部分使用者回報額度自動恢復，也有使用者未見重置。所列時間為本站記錄時間，官方尚未確認所有帳號都已重置。"},
     'reset-2026-12-12-global-confirmed': {"context":"GPT-6.3 Astra 上線當天，Tibo 確認全域重置已完成。","note":"12:09（UTC+8）是確認文的發布時間。實際重置時間未公布。"},
     'reset-2026-12-12-global-announced': {"context":"Tibo 預告重置會在美西時間 12 月 11 日晚間 8 點（PST）前完成。","note":"預告截止時間為 12 月 12 日 12:00（UTC+8）。Tibo 於 12:09 發文確認完成。"},
     'reset-2026-12-03-global-confirmed': {"context":"Tibo 發文確認 12 月 3 日的 Codex 全域重置已完成。","note":"本筆依確認文的發文時間歸檔。實際重置時間未公布。"},

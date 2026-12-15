@@ -1,25 +1,19 @@
 {
-  "kind": "reset_confirmed",
+  "kind": "rollout_observed",
   "status": "confirmed",
-  "headline": "Global reset confirmed",
+  "observationBasis": "user_report",
+  "headline": "Some users report resets",
   "resetAt": null,
   "sourceTimezone": "UTC (X timestamp)",
-  "originalTimeText": "Reset landed.",
-  "scope": "GPT-6.3 Astra is rolling out. Tibo confirmed the reset on December 12 at 04:09 UTC.",
+  "originalTimeText": "This week",
+  "scope": "Chat and Work are merging in stages. Some users saw their Codex allowance refill automatically. Others saw no change after the switch.",
   "announcement": {
     "source": "Tibo (@thsottiaux) / X post",
-    "text": "Happy GPT-6.3 Astra day. Reset landed.",
-    "translation": "庆祝 GPT-6.3 Astra 上线！重置已完成。",
-    "url": "https://x.com/thsottiaux/status/2131602423676641488",
-    "postedAt": "2026-12-12T04:09:55.719Z"
+    "text": "This week, Chat and Work are coming together.",
+    "translation": "本周，Chat 和 Work 将合并。",
+    "url": "https://x.com/thsottiaux/status/2132540349994438860",
+    "postedAt": "2026-12-14T18:16:54.779Z"
   },
-  "previousAnnouncement": {
-    "source": "Tibo (@thsottiaux) / X post",
-    "text": "Reset lands by 8pm PST. Enjoy.",
-    "translation": "重置会在太平洋标准时间晚上 8 点前完成。用得开心！",
-    "url": "https://x.com/thsottiaux/status/2131494304573215049",
-    "postedAt": "2026-12-11T21:00:18.116Z"
-  },
-  "updatedAt": "2026-12-12T05:57:14.000Z",
-  "note": "Tibo gave a deadline of 8 p.m. PST on December 11, or 04:00 UTC on December 12. The confirmation post went live at 04:09 UTC. Tibo did not give an exact reset time or specify which plans or usage windows were covered."
+  "updatedAt": "2026-12-15T05:32:08.000Z",
+  "note": "A merged interface alone doesn’t confirm a reset. Tibo did not announce a reset for every account or a common reset time."
 }
