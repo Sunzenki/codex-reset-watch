@@ -102,3 +102,9 @@
 - 12 月 12 日约 05:49–05:50 UTC 在 Chrome 核对 Tibo 的[重置预告](https://x.com/thsottiaux/status/2131494304573215049)、[完成确认](https://x.com/thsottiaux/status/2131602423676641488)、可见回复和近期帖子。预告发于 12 月 11 日 21:00 UTC，所说的当日 20:00 PST 对应 12 月 12 日 04:00 UTC。确认帖发于 04:09 UTC，精确时间由帖子 ID 换算并与页面显示的分钟核对。两帖均未公布后台执行时间、适用套餐或重置窗口。
 - 同期核对 OpenAI [12 月 11 日发布公告](https://openai.com/index/introducing-gpt-6-3-astra/)、[Work 和 Codex 帮助文档](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)及 [ChatGPT 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)。约三倍适用于同一套餐、Standard 速度下的套餐内用量，比较对象是 GPT-6.2 Astra。另核对 [Codex CLI 发布记录](https://github.com/openai/codex/releases)与[产品更新日志](https://learn.chatgpt.com/docs/changelog)。使用 ChatGPT 登录 CLI 的最低版本取自帮助文档，未做账号用量对比实测。
 - 05:57–05:58 UTC 复查发布公告、帮助中心、ChatGPT 更新日志和[用量面板说明](https://learn.chatgpt.com/docs/pricing)。Standard 速度下，另购 credits 的两款模型每 token 价格相同。分批开放的账号范围与套餐内用量对比的范围分别列出。
+
+## 2026-12-15 Chat 与 Work 合并期间的重置反馈
+
+- 12 月 1 日的共享额度说明介绍了早期试点。本次单独报道合并后的界面变化和不同账号的重置反馈，帮助用户核对自己的额度、窗口和恢复时间。精选顺序不变。
+- Chrome 核对了 [Tibo 主帖](https://x.com/thsottiaux/status/2132540349994438860)、[作者跟帖](https://x.com/thsottiaux/status/2132540379354513494)、[ChatGPT 公告](https://x.com/ChatGPT/status/2132537083780825269)及相关回复。主帖发于 12 月 14 日 18:16 UTC（UTC+8 为 12 月 15 日 02:16），由帖子 ID 换算并与 X 显示核对。Pro 先行，Plus 和 Business 后续分批开放。另查 [ChatGPT 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)、[合并说明](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt)和[重置说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)，未找到每个账号合并时必定重置的承诺。
+- [宝玉](https://x.com/dotey/status/2132594896355705027)和[马里奥](https://x.com/itsMarioJJ/status/2132664682385408081)报告额度恢复，[相宁](https://x.com/xiangning0/status/2132657795518640459)报告界面已合并而用量未重置。只引用账号反馈，不采信由此推断的发放条件、范围或因果关系。未进行账号实测。

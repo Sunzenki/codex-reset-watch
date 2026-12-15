@@ -77,7 +77,7 @@ sources:
 | `preview` | 排除正文与清单 | 包含，显示本地预览提示 |
 | `draft` | 排除正文与清单 | 排除正文与清单 |
 
-旧八个版式示例已从内容源移除，旧地址本地预览返回 404。当前源码有 41 个选题，英文、简中、繁中各 41 篇，共 123 个 `published` 文件。全部列表为六页，每页最多 8 篇。精选顺序为 12 月共享额度、额度查询指南、Tibo 的 28 天目录。目录按原首发日期参与列表排序。Tibo 底稿见 [系列核验](tibo-28-days-source-review.md)，资讯与实用稿的核验见 [采编记录](guides-practical-source-review.md)。
+旧八个版式示例已从内容源移除，旧地址本地预览返回 404。当前源码有 42 个选题，英文、简中、繁中各 42 篇，共 126 个 `published` 文件。全部列表为六页，每页最多 8 篇。精选顺序为 12 月共享额度、额度查询指南、Tibo 的 28 天目录。目录按原首发日期参与列表排序。Tibo 底稿见 [系列核验](tibo-28-days-source-review.md)，资讯与实用稿的核验见 [采编记录](guides-practical-source-review.md)。
 
 共享额度和额度查询指南的精选插画各有桌面与手机版本。资源与生成提示词见 [额度精选配图](design-references/usage-banner-prompts.md)。
 
