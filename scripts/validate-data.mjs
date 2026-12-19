@@ -20,6 +20,9 @@ function validAnnouncement(value, field, nullable = false) {
 if (!allowedStatus.has(current.status)) throw new Error('current.status 值无效');
 if (current.kind && !allowedCurrentKind.has(current.kind)) throw new Error('current.kind 值无效');
 validDate(current.resetAt, 'current.resetAt', true);
+if (current.deadlineConfirmed && (current.deadlineEstimated || current.status !== 'confirmed' || !current.resetAt || current.kind !== 'reset')) {
+  throw new Error('明确截止时间需要 reset、confirmed 和有效的 resetAt，不能同时标为推算时间');
+}
 validDate(current.updatedAt, 'current.updatedAt');
 validAnnouncement(current.announcement, 'current.announcement', true);
 if (current.timingSource) validAnnouncement(current.timingSource, 'current.timingSource');

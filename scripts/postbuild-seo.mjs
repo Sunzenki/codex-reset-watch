@@ -82,6 +82,11 @@ const bankedConfirmedHeadline = {
 
 function currentHeadline(locale) {
   const copy = locales[locale];
+  if (current.deadlineConfirmed) {
+    if (Date.now() >= Date.parse(current.resetAt)) return { en: 'Deadline reached · awaiting confirmation', 'zh-CN': '截止时间已到，待确认', 'zh-TW': '截止時間已到，待確認' }[locale];
+    const deadline = displayDate(current.resetAt, locale);
+    return { en: `Codex reset due by ${deadline}`, 'zh-CN': `Codex 额度重置预告，截止时间为 ${deadline}`, 'zh-TW': `Codex 額度重置預告，截止時間為 ${deadline}` }[locale];
+  }
   if (current.deadlineEstimated) {
     if (Date.now() >= Date.parse(current.resetAt)) return { en: 'Estimated deadline reached · awaiting confirmation', 'zh-CN': '预计截止时间已到，待确认', 'zh-TW': '預計截止時間已到，待確認' }[locale];
     const day = current.announcement?.text.match(/^Day\s+(\d+)\//)?.[1];

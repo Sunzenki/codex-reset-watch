@@ -26,7 +26,7 @@ type Announcement = { source: string; text: string; translation?: string; url: s
 type CurrentReset = {
   confirmationBasis?: 'owner_observed'; observationBasis?: 'owner_account' | 'user_report'; kind?: 'reset' | 'banked_reset' | 'rollout_observed' | 'reset_confirmed'; status: Status; headline?: string; resetAt: string | null; sourceTimezone: string | null;
   originalTimeText: string | null; scope?: string; announcement: Announcement | null;
-  deadlineEstimated?: boolean; dateConfirmed?: boolean; timingSource?: Announcement; updatedAt: string; note?: string;
+  deadlineEstimated?: boolean; deadlineConfirmed?: boolean; dateConfirmed?: boolean; timingSource?: Announcement; updatedAt: string; note?: string;
 };
 type HistoryRecord = HistoryMeta & {
   id: string; targetAt: string; precision: 'estimated' | 'confirmed'; originalTimezone: string;
@@ -282,11 +282,19 @@ function CurrentPage({ locale }: { locale: Locale }) {
 
   const journal = journalCopy[locale];
   const displayAt = isOwnerObserved || (isBankedObserved && !isBankedReported) ? data.updatedAt : data.resetAt ?? data.announcement?.postedAt ?? data.updatedAt;
-  const headline = isResetConfirmed ? content.headline : data.deadlineEstimated ? isReached ? copy.deadlineReached : content.headline : data.dateConfirmed && !isReached ? content.headline : isBankedReset ? isReached ? copy.bankedReachedHeadline : content.headline : isLatestUpdate || isUntimedHint ? content.headline : resetHeadline(effectiveStatus, data.resetAt, locale);
+  const hasDeadline = data.deadlineConfirmed || data.deadlineEstimated;
+  const deadlineReached = data.deadlineConfirmed ? copy.deadlinePassed : copy.deadlineReached;
+  const countdownLabel = data.deadlineConfirmed ? copy.announcedDeadline
+    : data.deadlineEstimated ? copy.deadlineLabel : copy.countdown;
+  const headline = hasDeadline ? (isReached ? deadlineReached : content.headline)
+    : isBankedReset && isReached ? copy.bankedReachedHeadline
+    : isLatestUpdate || isBankedReset || isUntimedHint || (data.dateConfirmed && !isReached) ? content.headline
+    : resetHeadline(effectiveStatus, data.resetAt, locale);
   const titleParts = headline.match(/^((?:Tibo['’]s )?Day\s+\d+(?:\/\d+)?|第\s*\d+\s*天)\s*[|｜]?\s*(.+)$/);
   const bankedStatus = isBankedConfirmed ? copy.bankedConfirmedStatus
     : isBankedReported ? copy.bankedReportedStatus : copy.bankedObservedStatus;
-  const statusLabel = data.deadlineEstimated ? isReached ? copy.deadlineReached : copy.deadlineStatus
+  const statusLabel = data.deadlineConfirmed ? (isReached ? copy.status.reached : copy.deadlineSet)
+    : data.deadlineEstimated ? (isReached ? copy.deadlineReached : copy.deadlineStatus)
     : isResetConfirmed ? isOwnerObserved ? copy.ownerResetTitle : copy.resetConfirmedStatus
     : isRolloutObserved ? copy.rolloutStatus
     : isBankedAvailable ? bankedStatus
@@ -308,9 +316,9 @@ function CurrentPage({ locale }: { locale: Locale }) {
         <h1 id="latest-title">{titleParts ? <><span className={titleParts[1].startsWith('Tibo') ? undefined : 'journal-title-prefix'}>{titleParts[1]}</span>{' '}<span>{titleParts[2]}</span></> : headline}</h1>
         <p className="journal-scope">{content.scope}</p>
         {!isResetConfirmed && !isReached && remaining && data.resetAt ? <div className="journal-countdown">
-          <p className="target-time">{data.deadlineEstimated ? copy.deadlineLabel : copy.countdown} · {postPublishedTime(data.resetAt, locale)}</p>
+          <p className="target-time">{countdownLabel} · {postPublishedTime(data.resetAt, locale)}</p>
           {locale === 'en' && <p className="viewer-time">{copy.localTime}: <strong>{localDateTime(data.resetAt)}</strong></p>}
-          <div className="countdown" role="timer" aria-label={data.deadlineEstimated ? copy.deadlineLabel : copy.countdown}><Time value={remaining.days} label={copy.units.days} /><i>:</i><Time value={remaining.hours} label={copy.units.hours} /><i>:</i><Time value={remaining.minutes} label={copy.units.minutes} /><i>:</i><Time value={remaining.seconds} label={copy.units.seconds} /></div>
+          <div className="countdown" role="timer" aria-label={countdownLabel}><Time value={remaining.days} label={copy.units.days} /><i>:</i><Time value={remaining.hours} label={copy.units.hours} /><i>:</i><Time value={remaining.minutes} label={copy.units.minutes} /><i>:</i><Time value={remaining.seconds} label={copy.units.seconds} /></div>
           {progress !== null && <div className="journal-progress" aria-hidden="true"><span style={{width: `${progress}%`}} /></div>}
         </div> : !isResetConfirmed ? <p className="journal-state-note"><Info size={17} aria-hidden="true" />{body}</p> : null}
         <div className="journal-actions"><PushReminder locale={locale} compact /></div>

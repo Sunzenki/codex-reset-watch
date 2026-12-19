@@ -20,6 +20,7 @@ export const ui = {
     skip: 'Skip to main content', navCurrent: 'Reset updates', navHistory: 'History', navPush: 'Notifications', navMenu: 'Menu', navMenuClose: 'Close menu', language: 'Language',
     titleCurrent: seoMetadata.en.home.title, titleHistory: seoMetadata.en.history.title,
     deadlineStatus: 'Announced · deadline estimated', deadlineLabel: 'Estimated deadline', deadlineReached: 'Estimated deadline reached · awaiting confirmation',
+    announcedDeadline: 'Announced deadline', deadlineSet: 'Deadline announced', deadlinePassed: 'Deadline reached · awaiting confirmation',
     status: { monitoring: 'Watching for updates', estimated: 'Approximate time', confirmed: 'Time confirmed', reached: 'Expected time reached', superseded: 'Estimate revised' }, dateConfirmedStatus: 'Tuesday confirmed · time estimated',
     outcome: { unverified: 'Not independently verified', as_announced: 'No later correction found', revised: 'Later revised', cancelled: 'Announcement cancelled' },
     nextLabel: 'Next rate-limit reset', bankedLabel: 'Banked reset update', bankedLoadingStatus: 'Preview · awaiting follow-up', bankedConfirmedStatus: 'Availability confirmed', bankedObservedStatus: 'Availability verified', latestLabel: 'Latest rate-limit rollout update', confirmedLabel: 'Latest confirmed usage reset', rolloutStatus: 'User reports', resetConfirmedStatus: 'Reset confirmed', scopeSuffix: 'Human-curated and unofficial. Not affiliated with OpenAI.',
@@ -55,6 +56,7 @@ export const ui = {
     skip: '跳到主要内容', navCurrent: '重置动态', navHistory: '历史记录', navPush: '动态通知', navMenu: '菜单', navMenuClose: '关闭菜单', language: '语言',
     titleCurrent: seoMetadata['zh-CN'].home.title, titleHistory: seoMetadata['zh-CN'].history.title,
     deadlineStatus: '已预告 · 截止时间为推算', deadlineLabel: '预计截止时间', deadlineReached: '预计截止时间已到，待确认',
+    announcedDeadline: '预告截止时间', deadlineSet: '已预告 · 截止时间明确', deadlinePassed: '截止时间已到，待确认',
     status: { monitoring: '持续关注中', estimated: '近似时间', confirmed: '时间已确认', reached: '预告时间已到', superseded: '预告已被修正' }, dateConfirmedStatus: '周二已确认 · 时间为推算',
     outcome: { unverified: '暂未验证', as_announced: '未发现后续修正', revised: '后续已修正', cancelled: '预告已取消' },
     nextLabel: '下一次额度重置', bankedLabel: '储备重置最新消息', bankedLoadingStatus: '预告 · 待后续确认', bankedConfirmedStatus: '已确认到账', bankedObservedStatus: '已实测到账', latestLabel: '额度规则最新动态', confirmedLabel: '最新确认的额度重置', rolloutStatus: '用户反馈', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站为人工整理，非 OpenAI 官方信息。',
@@ -90,6 +92,7 @@ export const ui = {
     skip: '跳到主要內容', navCurrent: '重置動態', navHistory: '歷史記錄', navPush: '動態通知', navMenu: '選單', navMenuClose: '關閉選單', language: '語言',
     titleCurrent: seoMetadata['zh-TW'].home.title, titleHistory: seoMetadata['zh-TW'].history.title,
     deadlineStatus: '已預告 · 截止時間為推算', deadlineLabel: '預計截止時間', deadlineReached: '預計截止時間已到，待確認',
+    announcedDeadline: '預告截止時間', deadlineSet: '已預告 · 截止時間明確', deadlinePassed: '截止時間已到，待確認',
     status: { monitoring: '持續關注中', estimated: '近似時間', confirmed: '時間已確認', reached: '預告時間已到', superseded: '預告已被修正' }, dateConfirmedStatus: '週二已確認 · 時間為推算',
     outcome: { unverified: '暫未驗證', as_announced: '未發現後續修正', revised: '後續已修正', cancelled: '預告已取消' },
     nextLabel: '下一次額度重置', bankedLabel: '儲備重置最新消息', bankedLoadingStatus: '預告 · 待後續確認', bankedConfirmedStatus: '已確認到帳', bankedObservedStatus: '已實測到帳', latestLabel: '額度規則最新動態', confirmedLabel: '最新確認的額度重置', rolloutStatus: '使用者回報', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站為人工整理，並非 OpenAI 官方資訊。',
@@ -125,33 +128,31 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Some users report resets",
-    "scope": "Chat and Work are merging in stages. Some users saw their Codex allowance refill automatically. Others saw no change after the switch.",
-    "context": "Tibo announced that Chat and Work are coming together, starting with Pro. Plus and Business follow over the next few days.",
-    "note": "A merged interface alone doesn’t confirm a reset. Tibo did not announce a reset for every account or a common reset time.",
-    "sourceExcerpt": "This week, Chat and Work are coming together."
+    "headline": "Codex reset announced",
+    "scope": "Tibo says the reset will land by 4 p.m. PST on December 19. It could happen earlier.",
+    "context": "Tibo posted at 9:41 p.m. PST on December 18. The deadline is December 19 at 4 p.m. PST, or December 20 at 00:00 UTC.",
+    "note": "The countdown tracks the deadline. Tibo mentioned GPT-6.3 Astra without specifying which plans, models or usage windows the reset covers."
   },
   "zh-CN": {
-    "headline": "部分账号额度已重置",
-    "scope": "Chat 和 Work 正在分批合并。部分用户反馈 Codex 额度已自动恢复，也有人合并后用量未变。",
-    "context": "Tibo 宣布本周合并 Chat 和 Work，并在跟帖中说明本轮从 Pro 开始，接下来几天陆续向 Plus 和 Business 开放。",
-    "note": "界面合并不代表额度已重置。Tibo 未承诺每个账号切换时都会重置，也未公布统一重置时间。",
-    "sourceExcerpt": "This week, Chat and Work are coming together.",
-    "sourceTranslation": "本周，Chat 和 Work 将合并。"
+    "headline": "Codex 额度重置预告",
+    "scope": "Tibo 预告，最晚北京时间 12 月 20 日早上 8 点完成重置，也可能提前。",
+    "context": "Tibo 发帖时是美西时间 12 月 18 日晚 9:41。他说的「明天下午 4 点前」指美西时间 12 月 19 日 16:00（PST）前。",
+    "note": "倒计时指向预告的截止时间。原帖提到了 GPT-6.3 Astra，未说明重置覆盖哪些套餐、模型或用量窗口。",
+    "sourceTranslation": "好吧。最晚明天下午 4 点（PST）重置。祝大家用 GPT-6.3 Astra 愉快！"
   },
   "zh-TW": {
-    "headline": "部分帳號額度已重置",
-    "scope": "Chat 和 Work 正在分批合併。部分使用者回報 Codex 額度已自動恢復，也有人合併後用量沒變。",
-    "context": "Tibo 宣布本週合併 Chat 和 Work，並在回覆中說明這次從 Pro 開始，接下來幾天陸續開放給 Plus 和 Business。",
-    "note": "介面合併不代表額度已重置。Tibo 未承諾每個帳號切換時都會重置，也未公布統一重置時間。",
-    "sourceExcerpt": "This week, Chat and Work are coming together.",
-    "sourceTranslation": "本週，Chat 和 Work 將合併。"
+    "headline": "Codex 額度重置預告",
+    "scope": "Tibo 預告，最晚台北時間 12 月 20 日早上 8 點完成重置，也可能提前。",
+    "context": "Tibo 發文時是美西時間 12 月 18 日晚間 9:41。他說的「明天下午 4 點前」指美西時間 12 月 19 日 16:00（PST）前。",
+    "note": "倒數計時顯示距離預告截止時間還有多久。原文提到了 GPT-6.3 Astra，未說明重置涵蓋哪些方案、模型或用量時段。",
+    "sourceTranslation": "好吧。最晚明天下午 4 點（PST）重置。祝大家用 GPT-6.3 Astra 愉快！"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
+    'reset-2026-12-20-global-announced': {"context":"Tibo announced a Codex reset by 4 p.m. PST on December 19.","note":"00:00 UTC on December 20 is the announced deadline. The reset may happen earlier."},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo announced that Chat and Work are coming together, starting with Pro. Plus and Business follow over the next few days.","note":"Some users reported automatic resets during the Chat and Work rollout. Others saw no refill. This timestamp records the reports, not a global completion time."},
     'reset-2026-12-12-global-confirmed': {"context":"Tibo confirmed the global reset on the day GPT-6.3 Astra launched.","note":"04:09 UTC is the time of the confirmation post. The exact reset time was not disclosed."},
     'reset-2026-12-12-global-announced': {"context":"Tibo announced a reset by 8 p.m. PST on December 11.","note":"The announced deadline was 04:00 UTC on December 12. Tibo posted the confirmation at 04:09 UTC."},
@@ -199,6 +200,7 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
+    'reset-2026-12-20-global-announced': {"context":"Tibo 预告美西时间 12 月 19 日下午 4 点前重置 Codex 额度。","note":"北京时间 12 月 20 日 08:00 是预告截止时间，实际重置可能提前。"},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本周合并 Chat 和 Work，并在跟帖中说明本轮从 Pro 开始，接下来几天陆续向 Plus 和 Business 开放。","note":"Chat 和 Work 合并期间，部分用户反馈额度自动恢复，也有用户未见重置。所列时间为本站记录时间，全量重置尚未获官方确认。"},
     'reset-2026-12-12-global-confirmed': {"context":"GPT-6.3 Astra 上线当天，Tibo 确认全局重置已完成。","note":"12:09（UTC+8）是确认帖发布时间。实际重置时刻未公布。"},
     'reset-2026-12-12-global-announced': {"context":"Tibo 预告重置会在美西时间 12 月 11 日晚 8 点（PST）前完成。","note":"预告截止为 12 月 12 日 12:00（UTC+8）。Tibo 于 12:09 发帖确认完成。"},
@@ -246,6 +248,7 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
+    'reset-2026-12-20-global-announced': {"context":"Tibo 預告美西時間 12 月 19 日下午 4 點前重置 Codex 額度。","note":"台北時間 12 月 20 日 08:00 是預告截止時間，實際重置可能提前。"},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本週合併 Chat 和 Work，並在回覆中說明這次從 Pro 開始，接下來幾天陸續開放給 Plus 和 Business。","note":"Chat 和 Work 合併期間，部分使用者回報額度自動恢復，也有使用者未見重置。所列時間為本站記錄時間，官方尚未確認所有帳號都已重置。"},
     'reset-2026-12-12-global-confirmed': {"context":"GPT-6.3 Astra 上線當天，Tibo 確認全域重置已完成。","note":"12:09（UTC+8）是確認文的發布時間。實際重置時間未公布。"},
     'reset-2026-12-12-global-announced': {"context":"Tibo 預告重置會在美西時間 12 月 11 日晚間 8 點（PST）前完成。","note":"預告截止時間為 12 月 12 日 12:00（UTC+8）。Tibo 於 12:09 發文確認完成。"},

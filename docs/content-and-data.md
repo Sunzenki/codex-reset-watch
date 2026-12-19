@@ -63,6 +63,7 @@ CRW 是非官方、人工整理的信息站。正式记录应尽量指向公开�
 | `resetAt` | UTC 目标时间；没有可信统一时间时为 `null` |
 | `sourceTimezone` | 原文时区或时间来源说明 |
 | `deadlineEstimated` | 可选；为 `true` 时倒计时指向编辑换算的预计截止时间，须配合 `status: "estimated"`，并在备注说明换算假设；归零不确认完成 |
+| `deadlineConfirmed` | 原帖明确给出最晚时间（如 by 4pm PST）时设为 `true`，配合 `kind: "reset"`、`status: "confirmed"` 与 `resetAt`，和 `deadlineEstimated` 互斥。确认的是截止时间，归零后等待完成确认。历史使用 `announcement`、`scheduled`，待核实时保留 `unverified`。 |
 | `originalTimeText` | 原文中的时间措辞 |
 | `scope` | 原帖明确适用范围 |
 | `announcement` | 来源、原文、翻译、URL、发帖时间；无事件时可为 `null` |
