@@ -1,19 +1,25 @@
 {
-  "kind": "reset",
+  "kind": "reset_confirmed",
   "status": "confirmed",
-  "deadlineConfirmed": true,
-  "headline": "Codex reset announced",
-  "resetAt": "2026-12-20T00:00:00.000Z",
-  "sourceTimezone": "PST (UTC-8)",
-  "originalTimeText": "tomorrow by 4pm PST",
-  "scope": "Tibo says the reset will land by 4 p.m. PST on December 19. It could happen earlier.",
+  "headline": "Global reset confirmed",
+  "resetAt": null,
+  "sourceTimezone": "UTC (X timestamp)",
+  "originalTimeText": "Back to 100%.",
+  "scope": "Tibo confirmed on December 19 at 22:21 UTC that Codex usage was back to 100%.",
   "announcement": {
+    "source": "Tibo (@thsottiaux) / X post",
+    "text": "Back to 100%. What will you do this weekend?",
+    "translation": "额度恢复到 100% 了。这个周末你打算做什么？",
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "postedAt": "2026-12-19T22:21:11.938Z"
+  },
+  "previousAnnouncement": {
     "source": "Tibo (@thsottiaux) / X post",
     "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
     "translation": "好吧。最晚明天下午 4 点（PST）重置。祝大家用 GPT-6.3 Astra 愉快！",
     "url": "https://x.com/thsottiaux/status/2134162240869916889",
     "postedAt": "2026-12-19T05:41:43.697Z"
   },
-  "updatedAt": "2026-12-19T06:21:39.000Z",
-  "note": "Tibo posted at 9:41 p.m. PST on December 18. The deadline is December 19 at 4 p.m. PST, or December 20 at 00:00 UTC. The countdown tracks the deadline. Tibo mentioned GPT-6.3 Astra without specifying which plans, models or usage windows the reset covers."
+  "updatedAt": "2026-12-20T04:01:58.000Z",
+  "note": "Tibo quoted the original announcement and confirmed the reset before the December 20 deadline of 00:00 UTC. The timestamp marks the confirmation post. Tibo did not specify the exact reset time, eligible plans or usage windows."
 }

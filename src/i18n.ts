@@ -128,31 +128,32 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Codex reset announced",
-    "scope": "Tibo says the reset will land by 4 p.m. PST on December 19. It could happen earlier.",
-    "context": "Tibo posted at 9:41 p.m. PST on December 18. The deadline is December 19 at 4 p.m. PST, or December 20 at 00:00 UTC.",
-    "note": "The countdown tracks the deadline. Tibo mentioned GPT-6.3 Astra without specifying which plans, models or usage windows the reset covers."
+    "headline": "Global reset confirmed",
+    "scope": "Tibo confirmed on December 19 at 22:21 UTC that Codex usage was back to 100%.",
+    "context": "Tibo quoted the original announcement and confirmed the reset before the December 20 deadline of 00:00 UTC.",
+    "note": "The timestamp marks the confirmation post. Tibo did not specify the exact reset time, eligible plans or usage windows."
   },
   "zh-CN": {
-    "headline": "Codex 额度重置预告",
-    "scope": "Tibo 预告，最晚北京时间 12 月 20 日早上 8 点完成重置，也可能提前。",
-    "context": "Tibo 发帖时是美西时间 12 月 18 日晚 9:41。他说的「明天下午 4 点前」指美西时间 12 月 19 日 16:00（PST）前。",
-    "note": "倒计时指向预告的截止时间。原帖提到了 GPT-6.3 Astra，未说明重置覆盖哪些套餐、模型或用量窗口。",
-    "sourceTranslation": "好吧。最晚明天下午 4 点（PST）重置。祝大家用 GPT-6.3 Astra 愉快！"
+    "headline": "全局重置已完成",
+    "scope": "Tibo 于 12 月 20 日 06:21（北京时间）发帖确认，Codex 额度已恢复到 100%。",
+    "context": "Tibo 引用了此前的预告，在北京时间 12 月 20 日 08:00 的截止时间前确认重置完成。",
+    "note": "06:21 是确认帖的发布时间。Tibo 未公布实际重置时刻，也未说明涉及哪些套餐和用量窗口。",
+    "sourceTranslation": "额度恢复到 100% 了。这个周末你打算做什么？"
   },
   "zh-TW": {
-    "headline": "Codex 額度重置預告",
-    "scope": "Tibo 預告，最晚台北時間 12 月 20 日早上 8 點完成重置，也可能提前。",
-    "context": "Tibo 發文時是美西時間 12 月 18 日晚間 9:41。他說的「明天下午 4 點前」指美西時間 12 月 19 日 16:00（PST）前。",
-    "note": "倒數計時顯示距離預告截止時間還有多久。原文提到了 GPT-6.3 Astra，未說明重置涵蓋哪些方案、模型或用量時段。",
-    "sourceTranslation": "好吧。最晚明天下午 4 點（PST）重置。祝大家用 GPT-6.3 Astra 愉快！"
+    "headline": "全域重置已完成",
+    "scope": "Tibo 於 12 月 20 日 06:21（台北時間）發文確認，Codex 額度已恢復至 100%。",
+    "context": "Tibo 引用先前的預告，在台北時間 12 月 20 日 08:00 的截止時間前確認重置完成。",
+    "note": "06:21 是確認貼文的發布時間。Tibo 未公布實際重置時間，也未說明涵蓋哪些方案和用量時段。",
+    "sourceTranslation": "額度恢復到 100% 了。這個週末你打算做什麼？"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
-    'reset-2026-12-20-global-announced': {"context":"Tibo announced a Codex reset by 4 p.m. PST on December 19.","note":"00:00 UTC on December 20 is the announced deadline. The reset may happen earlier."},
+    'reset-2026-12-20-global-confirmed': {"context":"Tibo confirmed the global Codex reset and said usage was back to 100%.","note":"December 19 at 22:21 UTC is the confirmation time. The exact reset time was not published."},
+    'reset-2026-12-20-global-announced': {"context":"Tibo announced a Codex reset by 4 p.m. PST on December 19.","note":"The deadline was December 20 at 00:00 UTC. Tibo confirmed the reset on December 19 at 22:21 UTC."},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo announced that Chat and Work are coming together, starting with Pro. Plus and Business follow over the next few days.","note":"Some users reported automatic resets during the Chat and Work rollout. Others saw no refill. This timestamp records the reports, not a global completion time."},
     'reset-2026-12-12-global-confirmed': {"context":"Tibo confirmed the global reset on the day GPT-6.3 Astra launched.","note":"04:09 UTC is the time of the confirmation post. The exact reset time was not disclosed."},
     'reset-2026-12-12-global-announced': {"context":"Tibo announced a reset by 8 p.m. PST on December 11.","note":"The announced deadline was 04:00 UTC on December 12. Tibo posted the confirmation at 04:09 UTC."},
@@ -200,7 +201,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
-    'reset-2026-12-20-global-announced': {"context":"Tibo 预告美西时间 12 月 19 日下午 4 点前重置 Codex 额度。","note":"北京时间 12 月 20 日 08:00 是预告截止时间，实际重置可能提前。"},
+    'reset-2026-12-20-global-confirmed': {"context":"Tibo 确认全局重置已完成，Codex 额度已恢复到 100%。","note":"北京时间 06:21 是发帖确认时间，实际重置时刻未公布。"},
+    'reset-2026-12-20-global-announced': {"context":"Tibo 预告美西时间 12 月 19 日下午 4 点前重置 Codex 额度。","note":"预告截止时间为北京时间 12 月 20 日 08:00。Tibo 已于当天 06:21 发帖确认重置完成。"},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本周合并 Chat 和 Work，并在跟帖中说明本轮从 Pro 开始，接下来几天陆续向 Plus 和 Business 开放。","note":"Chat 和 Work 合并期间，部分用户反馈额度自动恢复，也有用户未见重置。所列时间为本站记录时间，全量重置尚未获官方确认。"},
     'reset-2026-12-12-global-confirmed': {"context":"GPT-6.3 Astra 上线当天，Tibo 确认全局重置已完成。","note":"12:09（UTC+8）是确认帖发布时间。实际重置时刻未公布。"},
     'reset-2026-12-12-global-announced': {"context":"Tibo 预告重置会在美西时间 12 月 11 日晚 8 点（PST）前完成。","note":"预告截止为 12 月 12 日 12:00（UTC+8）。Tibo 于 12:09 发帖确认完成。"},
@@ -248,7 +250,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
-    'reset-2026-12-20-global-announced': {"context":"Tibo 預告美西時間 12 月 19 日下午 4 點前重置 Codex 額度。","note":"台北時間 12 月 20 日 08:00 是預告截止時間，實際重置可能提前。"},
+    'reset-2026-12-20-global-confirmed': {"context":"Tibo 確認全域重置已完成，Codex 額度已恢復至 100%。","note":"台北時間 06:21 是發文確認時間，實際重置時間未公布。"},
+    'reset-2026-12-20-global-announced': {"context":"Tibo 預告美西時間 12 月 19 日下午 4 點前重置 Codex 額度。","note":"預告截止時間為台北時間 12 月 20 日 08:00。Tibo 已於當天 06:21 發文確認重置完成。"},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本週合併 Chat 和 Work，並在回覆中說明這次從 Pro 開始，接下來幾天陸續開放給 Plus 和 Business。","note":"Chat 和 Work 合併期間，部分使用者回報額度自動恢復，也有使用者未見重置。所列時間為本站記錄時間，官方尚未確認所有帳號都已重置。"},
     'reset-2026-12-12-global-confirmed': {"context":"GPT-6.3 Astra 上線當天，Tibo 確認全域重置已完成。","note":"12:09（UTC+8）是確認文的發布時間。實際重置時間未公布。"},
     'reset-2026-12-12-global-announced': {"context":"Tibo 預告重置會在美西時間 12 月 11 日晚間 8 點（PST）前完成。","note":"預告截止時間為 12 月 12 日 12:00（UTC+8）。Tibo 於 12:09 發文確認完成。"},
