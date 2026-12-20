@@ -9,7 +9,6 @@
   "publishedAt": "2026-10-21T20:51:53Z",
   "updatedAt": "2026-11-02T01:54:40.461Z",
   "status": "published",
-  "featuredOrder": 3,
   "cover": "/images/guides-tibo-28-day-plan.webp",
   "series": {
     "id": "tibo-28-days",

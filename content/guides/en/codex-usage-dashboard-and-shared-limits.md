@@ -2,8 +2,8 @@
 {
   "id": "codex-usage-dashboard-and-shared-limits",
   "slug": "codex-usage-dashboard-and-shared-limits",
-  "title": "Check Codex limits: windows, shared usage and extra credits",
-  "summary": "Find remaining usage and reset times on the web or in the CLI. Check shared limits, banked resets, extra credits, and API billing for your account.",
+  "title": "How to check Codex limits and trace usage in Analytics",
+  "summary": "Read your remaining allowance, check Top chats, and use the CLI to find a saved reset. Learn why chat totals can differ from the chart.",
   "locale": "en",
   "category": "tutorials",
   "publishedAt": "2026-10-21T20:51:53Z",
@@ -27,7 +27,7 @@
     },
     {
       "label": "OpenAI: shared ChatGPT and Codex usage",
-      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
     },
     {
       "label": "OpenAI: how Codex resets work",
@@ -36,10 +36,13 @@
     {
       "label": "OpenAI: flexible usage credits",
       "url": "https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans"
+    },
+    {
+      "label": "OpenAI guide to Codex usage and analytics",
+      "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
     }
   ],
-  "updatedAt": "2026-11-30T16:22:06.000Z",
-  "featuredOrder": 2,
+  "updatedAt": "2026-12-20T04:32:31.000Z",
   "cover": "/images/guides-usage-dashboard.webp",
   "bannerCover": "/images/guides-usage-dashboard-banner.webp",
   "coverAlt": "A magnifying glass over a usage meter beside a pocket watch.",
@@ -54,11 +57,21 @@ To check remaining Codex usage and reset times, open the [account usage dashboar
 
 Confirm the account and workspace running the task, then record the window label, remaining amount and reset time shown. Include the timestamp and time zone in screenshots so comparisons retain their context.
 
-OpenAI’s pricing guide describes five-hour windows for Plus and Business Standard and says that Pro plans currently have no five-hour limit. If you see both a five-hour and a weekly window, check both. They can reach their limits and reset at different times.
+On Plus and Business Standard, check both the five-hour and weekly limits. One can be empty even when the other has just refilled. Pro 100, 200 and 500 and Business Premium have a weekly shared allowance.
+
+## Find high-usage conversations in Analytics
+
+On a personal plan, open the ChatGPT desktop app and choose **Codex → Settings → Usage & billing → Analytics**. Set the charts to include the day you’re investigating. [OpenAI’s analytics guide](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)
+
+- **Credits history** breaks down credit spending by product over time.
+- **Usage history → By model** covers model usage across your included allowance and credits.
+- If **Top chats** appears, sort by **Credits used**. Expand a chat to see its model, reasoning effort and speed when available.
+
+A chat you started on Monday and reopened on Friday shows its lifetime total, including subagent work, even if the chart covers Friday alone. Top chats only lists recent chats on this device. Adding the rows won’t give you an account-wide daily total.
 
 ## Which work can share the allowance?
 
-ChatGPT Work and Codex already share plan usage, including local messages and cloud tasks. Starting in December 2026, OpenAI is also moving Plus, Pro, and Business accounts to [shared usage for ChatGPT and Codex](/guides/chatgpt-codex-shared-usage-december-2026/). After an account switches, its Thinking activity can affect the usage left for Codex. Ordinary Instant chats do not draw from the shared allowance. Follow the limits displayed for your account during the rollout. [OpenAI’s shared usage explanation](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+ChatGPT Work and Codex already share plan usage, including local messages and cloud tasks. Starting in December 2026, OpenAI is also moving Plus, Pro, and Business accounts to [shared usage for ChatGPT and Codex](/guides/chatgpt-codex-shared-usage-december-2026/). After an account switches, its Thinking activity can affect the usage left for Codex. Ordinary Instant chats do not draw from the shared allowance. Follow the limits displayed for your account during the rollout. [OpenAI’s shared usage explanation](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)
 
 Before comparing two tasks, record the model, speed, scope and other activity drawing from the same allowance. Reasoning, context, tools and caching affect how much each task uses.
 
@@ -71,7 +84,7 @@ Before comparing two tasks, record the model, speed, scope and other activity dr
 | Use purchased credits | Check eligible features, the account or workspace balance, and any administrator limits. These credits cover eligible use after the included allowance runs out. |
 | Use an API key for local work | Check your API project permissions, limits and API billing. Requests with your own key are charged at API rates. |
 
-A received reset stays available until you redeem it or it expires. After redemption, check the dashboard for the updated reset times. [OpenAI’s reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+To redeem a saved reset in Codex CLI, enter `/usage` and select **Redeem reset**. If that option is missing, use the web or desktop app. Check expiry and coverage before confirming, then review your new refresh time. Global resets won’t appear in banked history. See [reset rules and thresholds](/guides/codex-global-and-banked-resets/) and [OpenAI’s instructions](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex).
 
 Subscriber [API credits](/guides/chatgpt-pro-business-api-credits/) are a separate benefit: they do not increase signed-in Codex limits and cannot pay for Codex usage through API keys. Pro 200 users should also check the [canceled allowance reduction](/guides/pro-200-grandfathered-allowance-october-2026/).
 
@@ -79,4 +92,4 @@ Subscriber [API credits](/guides/chatgpt-pro-business-api-credits/) are a separa
 
 Observe comparable small tasks over time. Keep before-and-after usage screenshots, model, speed setting and concurrent work. Avoid expensive repeated runs solely to measure consumption, and do not include API keys or private conversation contents in reports.
 
-For connection failures or service errors, compare components and timestamps with a [specific status incident](/guides/openai-2026-10-21-service-degradation/). Usage records plus the exact error are more useful than a remaining percentage alone.
+For connection failures or service errors, note the time and exact message, then check the affected components in [OpenAI’s status history](https://status.openai.com/history).
