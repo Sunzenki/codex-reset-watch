@@ -19,7 +19,8 @@
       "label": "Tibo：Day 21 重置日",
       "url": "https://x.com/thsottiaux/status/2114588174249071102"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -37,4 +38,4 @@
 
 Day 21 原帖沒有列明適用方案、具體額度視窗或儲備重置方式。單一帳戶實測說明該帳戶已經恢復；自己的額度是否變化，可以開啟[用量面板](https://chatgpt.com/codex/settings/usage)，比較目前顯示的各個視窗，具體方法見[用量查詢指南](/zh-TW/guides/codex-usage-dashboard-and-shared-limits/)。
 
-Tibo 同帖還提到「不知道剩下七天會發生什麼」，沒有公布這七天的具體交付清單。目錄現已整理 **21/28 天**，後續日期仍待有可核實內容時再建立文章入口。
+Tibo 同帖還提到「不知道剩下七天會發生什麼」，沒有公布這七天的具體交付清單。後七天的紀錄已補齊，從 [Day 22 的 Terra](/zh-TW/guides/tibo-day-22-gpt-6-1-terra/) 到 [Day 28 的第二張儲備](/zh-TW/guides/tibo-day-28-banked-reset-finale/)，可在[完整日曆](/zh-TW/guides/tibo-28-day-plan/)逐日查看。

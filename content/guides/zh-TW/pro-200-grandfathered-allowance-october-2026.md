@@ -15,7 +15,7 @@
     },
     {
       "label": "OpenAI: Work and Codex usage",
-      "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
+      "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex"
     },
     {
       "label": "Tibo: Day 25 announcement",
@@ -24,13 +24,21 @@
     {
       "label": "Tibo: Earlier Pro 200 announcement",
       "url": "https://x.com/thsottiaux/status/2104823812042940713"
+    },
+    {
+      "label": "OpenAI 共用配額說明",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
     }
   ],
-  "updatedAt": "2026-10-29T17:16:29.851Z",
+  "updatedAt": "2026-12-20T04:54:37.000Z",
   "corrections": [
     {
       "date": "2026-10-29T17:16:29.851Z",
       "text": "本文先前依照當時官方說明，稱 Pro 200 舊額度將在 10 月 29 日後降至較低水準。OpenAI 隨後取消該調整；現已更新標題、摘要和正文。"
+    },
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "區分 10 月調整時的獨立訊息上限與 12 月的共用每週配額。"
     }
   ]
 }
@@ -46,6 +54,8 @@ OpenAI 先前說明，符合條件的現有訂閱者可保留舊額度至 2026 �
 
 ## 核對自己的額度
 
-在[設定 → 用量](https://chatgpt.com/codex/settings/usage)查看實際使用的帳戶與工作區。Work 和 Codex 共享方案額度；模型、上下文、推理強度與設定會影響消耗。Chat 的 GPT-6 Pro 每週訊息限制另計：Pro 200 原低額度提高到與高額度一致，原高額度維持不變。
+目前 Pro 100、200 和 500 都是 [ChatGPT 與 Codex 共用每週配額](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)，這份配額沒有五小時上限。Instant 文字對話不扣這份配額，較高強度的推理、語音、產生圖片和 Codex 工作都會計入。
+
+開啟[設定 → 用量](https://chatgpt.com/codex/settings/usage)查看剩餘比例與恢復時間。假設本週還有 30%，這份餘額可以繼續用於對話中的推理工作或 Codex 程式開發。模型、上下文和速度都會影響能完成多少工作。
 
 [訂閱 API credits](/zh-TW/guides/chatgpt-pro-business-api-credits/)是獨立權益，不會增加登入狀態下的 Codex 限制，也不能用於透過 API key 使用 Codex。重置只會重新整理適用視窗，本身不會改變方案額度。

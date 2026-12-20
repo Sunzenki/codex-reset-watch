@@ -3,7 +3,7 @@
   "id": "chatgpt-pro-business-api-credits",
   "slug": "chatgpt-pro-business-api-credits",
   "title": "ChatGPT Pro 和 Business 赠送 API credits：资格、金额与使用限制",
-  "summary": "符合条件的 Pro 与 Business 订阅可领取 API 赠额。本文梳理套餐金额、领取资格、到期规则，以及 Codex 不适用的边界。",
+  "summary": "核对 Pro 和 Business 的 API 赠额、到账时间和适用范围。更换接收组织前，先看剩余赠额和续费日。",
   "locale": "zh-CN",
   "category": "updates",
   "publishedAt": "2026-10-29T08:38:44.182Z",
@@ -16,8 +16,19 @@
     {
       "label": "OpenAI Developers: announcement",
       "url": "https://x.com/OpenAIDevs/status/2115583698074755078"
+    },
+    {
+      "label": "OpenAI 赠额到账与更换组织步骤",
+      "url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "原文称更换组织需要联系支持。OpenAI 现已提供自行更换流程，并明确了解绑后的余额损失与等待期。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -33,9 +44,19 @@ Business 赠额由工作区共享，每月每个工作区上限 500 美元。一
 
 ## 谁能领取，入口在哪里
 
-付费订阅须已持续生效至少七天，免费试用和赠送订阅不符合条件。领取人既要拥有 Pro 订阅或 Business 工作区，也要拥有接收赠额的 API 组织；ChatGPT 与 API 账号须使用相同邮箱。Free、Go、Plus 和 Enterprise 不适用这项权益。
+付费订阅须已持续生效至少七天，免费试用和赠送订阅不符合条件。领取人既要拥有 Pro 订阅或 Business 工作区，也要拥有接收赠额的 API 组织；ChatGPT 与 API 账号须使用相同邮箱。Free、Go、Plus 和 Enterprise 不适用这项权益。领取人还要有 API 组织的账单管理权限。刚换过 Pro 档位时，若付款平台建立了新订阅，七天要从新订阅的生效时间算起。开放范围也与地区和账号批次有关。
 
-Pro 可在 ChatGPT **设置 → 账单**查找 API credits 权益；Business 可进入工作区账单设置或 Admin Console。选择并确认接收赠额的 API 组织，也可以从 API Platform 的 Billing 入口开始。选择前请核对组织：之后更换接收组织需要联系支持。使用有效免费赠额不要求预先添加 API 支付方式。
+Pro 用户打开 ChatGPT **设置 → 账单**，Business 所有者进入工作区账单设置或 Admin Console。也可以从 API Platform 的 Billing 开始。找到 **API credits benefit**，核对组织名称、ID 和金额再确认。使用有效赠额无需预先添加 API 付款方式。
+
+领取后，在 API Platform 选中刚才关联的组织，打开 **Billing → Credit grants** 核对到账。比如每月可领 100 美元，首次领取时账单周期已过一半，这期约能拿到 50 美元。权益仍有效、订阅符合条件且关联未变时，续费会自动发放下一期赠额。[领取与核账说明](https://developers.openai.com/api/docs/guides/chatgpt-api-credits)
+
+## 怎样把下期赠额换到另一个组织
+
+**解除关联会立即清除本期未用赠额。** 赠额无法转移，另购的 API credits 不受影响。本期只要已发过赠额，即使用完了，双方也要等本期结束才能重新关联。预付年费的 Business 可能要等到年度续费日。[OpenAI 更换组织说明](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)
+
+1. 先查续费日和旧组织的 Credit grants。若已续费，新一期赠额可能已发给旧组织，此时解绑要等到下一期才能换。
+2. 确认自己拥有新组织并能管理账单。决定换到新组织后，在续费前从账单页的 **API credits benefit** 选择 **Cancel benefit**，保留 ChatGPT 订阅。
+3. 续费后尽快重新领取，选择新组织并核对 ID。新赠额按当期剩余时间折算。
 
 ## API 赠额与 Codex 用量是两回事
 

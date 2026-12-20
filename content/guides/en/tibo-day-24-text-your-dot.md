@@ -2,8 +2,8 @@
 {
   "id": "tibo-day-24",
   "slug": "tibo-day-24-text-your-dot",
-  "title": "Tibo's Day 24 | Text your dot in a US Pro beta",
-  "summary": "Day 24 adds one-to-one texting with a dot through iMessage or Android RCS. The beta is rolling out to ChatGPT Pro users in the United States.",
+  "title": "Tibo's Day 24 | Texting your dot expands to Canada and Mexico",
+  "summary": "The beta is rolling out to ChatGPT Pro users in the US, Canada and Mexico. Set up one-to-one messages with iMessage or RCS on Android.",
   "locale": "en",
   "category": "updates",
   "publishedAt": "2026-10-29T08:38:44.182Z",
@@ -27,11 +27,18 @@
       "label": "ChatGPT: Message your dot",
       "url": "https://learn.chatgpt.com/docs/dots/channels"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Day 24 originally listed the US. The beta now includes Canada and Mexico and is still rolling out."
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
-[Tibo’s Day 24 post](https://x.com/thsottiaux/status/2115622002581188681) introduces texting your dot. [ChatGPT’s documentation](https://learn.chatgpt.com/docs/dots/channels) says this is a beta rolling out to **ChatGPT Pro users in the United States**. The announcement does not make it available to every plan or region.
+[Tibo’s Day 24 post](https://x.com/thsottiaux/status/2115622002581188681) introduced texting your dot, initially in the US. [ChatGPT’s documentation](https://learn.chatgpt.com/docs/dots/channels) now lists **the US, Canada and Mexico** for the ChatGPT Pro beta. Check your dot’s profile for Texting as access rolls out.
 
 ## What texting adds
 

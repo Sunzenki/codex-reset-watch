@@ -3,7 +3,7 @@
   "id": "gpt-5-5-codex-retirement-checklist",
   "slug": "gpt-5-5-codex-retirement-checklist",
   "title": "GPT-5.5 已从 Codex 订阅入口退役，哪些配置需要改",
-  "summary": "10 月 14 日调整针对使用 ChatGPT 登录的 Codex；检查默认模型、自定义代理和定时任务，API key 会话的范围另看。",
+  "summary": "用 ChatGPT 登录 Codex 时，旧任务还在调用 GPT-5.5 怎么办？按套餐检查 GPT-6.2 Sol 或 Luna、客户端版本和持久配置。",
   "locale": "zh-CN",
   "category": "news",
   "publishedAt": "2026-10-21T20:51:53Z",
@@ -16,8 +16,19 @@
     {
       "label": "OpenAI：ChatGPT 与 Codex 更新日志",
       "url": "https://learn.chatgpt.com/docs/changelog"
+    },
+    {
+      "label": "OpenAI 模型与 CLI 版本要求",
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "按官方迁移指南将适用套餐的推荐型号和命令示例从 GPT-6.1 Sol 更新为 GPT-6.2 Sol。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -27,7 +38,7 @@
 
 | 使用路径 | 官方说明与可选方向 |
 | --- | --- |
-| Plus、Pro、Business、Enterprise、Edu 的 ChatGPT 登录 | 在账号与客户端支持时选择 GPT-6.1 Sol，模型标识为 `gpt-6.1-sol` |
+| Plus、Pro、Business、Enterprise、Edu 的 ChatGPT 登录 | 在账号与客户端支持时选择 GPT-6.2 Sol，模型标识为 `gpt-6.2-sol` |
 | Free、Go 的 ChatGPT 登录 | 桌面端支持时选择 GPT-6 Luna，模型标识为 `gpt-6-luna` |
 | OpenAI API 或 Codex 的 API key 会话 | 本次退役不影响这条路径；可用型号按 API 项目权限判断 |
 
@@ -44,13 +55,13 @@ Enterprise 与 Edu 的模型开放还受管理员设置影响。配置里写入�
 例如，CLI 启动参数可以明确使用账号已获准的型号：
 
 ```sh
-codex --model gpt-6.1-sol
+codex --model gpt-6.2-sol
 ```
 
-这个示例只展示型号写法；Free、Go 或尚未开放 Sol 的工作区，应选择自身可用的模型。
+先用 `codex --version` 检查版本。通过 ChatGPT 登录时，GPT-6.2 Sol 需要 **0.166.0 或更高版本**。更新后再用 `/model` 确认账号能否选择它。Free 和 Go 用户可在桌面端查找 Luna。[版本要求](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
 
 ## 怎样确认迁移完成
 
 重新打开受影响的任务，核对实际选中的模型，再用一个小任务检查能否正常启动、调用所需工具并返回结果。若手动对话正常而自动任务仍报旧型号，优先检查自动任务保存的配置，而不是反复修改同一个对话。
 
-这次需要清理的是已失效的订阅模型选择。API key、订阅身份和工作区权限是三个需要分别核对的条件，保留原有登录路径更容易定位问题。本文按 2026 年 10 月 21 日读取的[官方迁移说明与更新记录](https://learn.chatgpt.com/docs/changelog)整理。
+排查时保持原来的登录方式，方便区分模型选择、订阅和工作区权限问题。可对照[模型清单](https://learn.chatgpt.com/docs/models)和[更新记录](https://learn.chatgpt.com/docs/changelog)。

@@ -30,8 +30,19 @@
     {
       "label": "ChatGPT: Meet dots",
       "url": "https://learn.chatgpt.com/docs/dots"
+    },
+    {
+      "label": "OpenAI 共享额度说明",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "区分 10 月调整时的独立消息上限与 12 月的共享周额度。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -53,11 +64,13 @@ OpenAI 说明，现有用户的 Work 和 Codex 额度自动调整，不需要等
 
 Tibo [此前说明](https://x.com/thsottiaux/status/2104823812042940713)，新的 Pro 200 额度计算按 API 美元支出衡量大约是旧方案的一半；帮助中心后来公布了符合条件的老订阅过渡期。OpenAI 现在表示，9 月 29 日邮件中宣布的降额已取消。本站[此前的 Pro 200 文章](/zh-CN/guides/pro-200-grandfathered-allowance-october-2026/)已据此更正。
 
-更新后的官方说明还区分 **Chat** 与 Work、Codex：Pro 100 和 Pro 500 的 Chat 中 GPT-6 Pro 每周消息限制维持原状；Pro 200 的低档 Chat 限制提高到与高档一致。套餐额度提高并不保证完成的任务数量恰好翻倍，实际消耗仍取决于模型、上下文和设置。
+10 月调整时，Chat 里的 GPT-6 Pro 另有每周消息上限。Pro 100 和 500 的该项上限未变，Pro 200 的低档上限提高到高档水平。
+
+现在的 Pro 100、200 和 500 都是 [ChatGPT 与 Codex 共享周额度](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)，这份额度没有五小时上限。Instant 文字聊天不扣这份额度，更高强度的推理、语音、生成图片和 Codex 任务都会计入。
 
 ## dot 额度怎样计算
 
-Tibo 表示 dot 的扩展额度暂时继续，dot 用量仍与默认用量分开，但没有给出新的结束日期。[dot 官方文档](https://learn.chatgpt.com/docs/dots)区分了与 dot 的对话，以及 dot 在 Work 或 Codex 中发起或管理的任务：后者仍计入对应产品的用量限制。不能理解为 dot 发起的所有任务都不消耗套餐额度。
+在 Day 25 发布时，Tibo 表示 dot 的扩展额度暂时继续，dot 用量仍与默认用量分开，但没有给出新的结束日期。[dot 官方文档](https://learn.chatgpt.com/docs/dots)区分了与 dot 的对话，以及 dot 在 Work 或 Codex 中发起或管理的任务：后者仍计入对应产品的用量限制。不能理解为 dot 发起的所有任务都不消耗套餐额度。
 
 请在自己的[用量面板](https://chatgpt.com/codex/settings/usage)核对账号和工作区。这次是套餐额度规则调整，并非预告一次性重置；也不改变独立的[订阅 API 赠额](/zh-CN/guides/chatgpt-pro-business-api-credits/)规则。
 

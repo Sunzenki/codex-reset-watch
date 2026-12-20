@@ -7,7 +7,7 @@
   "locale": "zh-TW",
   "category": "updates",
   "publishedAt": "2026-10-21T20:51:53Z",
-  "updatedAt": "2026-11-02T01:54:40.461Z",
+  "updatedAt": "2026-12-20T04:54:37.000Z",
   "status": "published",
   "cover": "/images/guides-tibo-28-day-plan.webp",
   "series": {
@@ -114,7 +114,13 @@
   "coverAlt": "Codex 28 天計畫示意：七列四行日曆與功能、重置分類。",
   "coverWidth": 1983,
   "coverHeight": 793,
-  "bannerCover": "/images/guides-tibo-28-day-plan-banner.webp"
+  "bannerCover": "/images/guides-tibo-28-day-plan-banner.webp",
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Day 24 首發時僅列美國。依官方文件補上加拿大與墨西哥，測試仍分批開放。"
+    }
+  ]
 }
 ---
 
@@ -134,7 +140,7 @@
 
 [Day 23 額度重置已落地](/zh-TW/guides/tibo-day-23-reset-announced/)，Tibo 於台北時間 10 月 28 日 14:29:38 發帖確認完成；文章保留先前的 PST 午夜預告和時間換算。
 
-[Day 24 支援傳訊息給 dot](/zh-TW/guides/tibo-day-24-text-your-dot/)，透過 iMessage 或 Android RCS 一對一交流，目前逐步向美國 Pro 使用者開放測試。
+[Day 24 支援傳訊息給 dot](/zh-TW/guides/tibo-day-24-text-your-dot/)，透過 iMessage 或 Android RCS 一對一交流，目前逐步向美國、加拿大和墨西哥的 Pro 使用者開放測試。
 
 [Day 25 調整 Pro 用量](/zh-TW/guides/tibo-day-25-pro-usage-allowance/)：Pro 100、500 的 Work 和 Codex 額度翻倍，Pro 200 原定降額取消。
 

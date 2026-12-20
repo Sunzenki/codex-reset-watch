@@ -2,8 +2,8 @@
 {
   "id": "tibo-day-24",
   "slug": "tibo-day-24-text-your-dot",
-  "title": "Tibo's Day 24｜给 dot 发短信：美国 Pro 用户先行测试",
-  "summary": "Day 24 支持通过 iMessage 或安卓 RCS 与 dot 一对一发消息；当前是面向美国 ChatGPT Pro 用户逐步开放的测试。",
+  "title": "Tibo's Day 24｜给 dot 发短信，Pro 测试扩至加拿大和墨西哥",
+  "summary": "美国、加拿大和墨西哥的 ChatGPT Pro 用户正逐步获得测试资格。了解如何用 iMessage 或安卓 RCS 给 dot 发消息。",
   "locale": "zh-CN",
   "category": "updates",
   "publishedAt": "2026-10-29T08:38:44.182Z",
@@ -27,11 +27,18 @@
       "label": "ChatGPT: Message your dot",
       "url": "https://learn.chatgpt.com/docs/dots/channels"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Day 24 首发时仅列美国。按官方文档补入加拿大和墨西哥，测试仍分批开放。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
-[Tibo 的 Day 24 原帖](https://x.com/thsottiaux/status/2115622002581188681)介绍给 dot 发短信。[ChatGPT 官方文档](https://learn.chatgpt.com/docs/dots/channels)说明，这项功能目前作为测试版，逐步向**美国的 ChatGPT Pro 用户**开放；不能据此理解为所有套餐和地区都已可用。
+[Tibo 的 Day 24 原帖](https://x.com/thsottiaux/status/2115622002581188681)介绍了给 dot 发短信的功能，最初在美国测试。按[ChatGPT 官方文档](https://learn.chatgpt.com/docs/dots/channels)，测试范围现已扩至**美国、加拿大和墨西哥**的 ChatGPT Pro 用户。功能分批开放，可在 dot 的个人资料里查看是否有 Texting。
 
 ## 可以发什么，又有什么限制
 

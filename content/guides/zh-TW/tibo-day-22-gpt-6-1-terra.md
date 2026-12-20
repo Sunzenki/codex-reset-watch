@@ -42,8 +42,19 @@
     {
       "label": "GPT-6.1 Sol API 模型與價格",
       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+    },
+    {
+      "label": "OpenAI 模型選擇與合併介面",
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "原文的 Work 入口適用於推出時的介面，現補充合併後的選擇方式。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -57,7 +68,9 @@ GPT-6.1 Terra 已上線 ChatGPT Work、Codex 和 API。[Tibo 的 Day 22 原帖](
 
 ## 在哪裡選擇 Terra
 
-[10 月 26 日 Work 與 Codex 更新日誌](https://developers.openai.com/codex/changelog/)列出的方案包括 **Plus、Pro、Business、Enterprise 和 Edu**。在 ChatGPT 桌面應用程式或網頁版 Work 中，開啟 **Advanced**，再從模型清單選擇 **GPT-6.1 Terra**；行動版 Work 也支援。這裡的可用範圍是 Work 和 Codex，日誌明確說明一般 Chat 中尚不可用。Enterprise 還受工作區開放情況和管理員設定影響，暫不支援 UAE 推論駐留。
+[10 月 26 日 Work 與 Codex 更新日誌](https://developers.openai.com/codex/changelog/)列出的首波方案有 Plus、Pro、Business、Enterprise 和 Edu，當時透過 Work 或 Codex 使用。舊版 Work 可在 Advanced 選 GPT-6.1 Terra，推出時 Enterprise 還受管理員設定與 UAE 推論駐留限制。
+
+如果 [Chat 和 Work 已合併](/zh-TW/guides/chat-work-merge-codex-reset-reports/)，直接點選推理滑桿上方的模型名稱，查看清單中有沒有 GPT-6.1 Terra，無須尋找舊版 Work 分頁。[目前的模型說明](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
 
 [模型選擇文件](https://developers.openai.com/codex/models?surface=app)說明，可見選項隨方案、用戶端、工作區設定和推出進度而異；電腦操作還需要對應工具與存取權限。API 使用模型 ID **gpt-6.1-terra**，[API 模型頁](https://developers.openai.com/api/docs/models/gpt-6.1-terra)註明工具呼叫需要使用 Responses API。
 
@@ -76,4 +89,4 @@ API 方面，[Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra
 
 ## Day 22 歸在美西 10 月 26 日
 
-[OpenAI 發佈帖](https://x.com/OpenAI/status/2114780711664398349)發佈於**台北時間 10 月 27 日 02:06:27**（UTC 10 月 26 日 18:06:27），Tibo 原帖則為 **03:24:11**（UTC 19:24:11）。[系列日曆](/zh-TW/guides/tibo-28-day-plan/)按美西日期將 Day 22 歸到 10 月 26 日，現已整理 **22/28 天**，其中 13 個功能日、11 個重置相關日；先前的 [Day 21 額度重置](/zh-TW/guides/tibo-day-21-reset-landed/)保留為獨立事件。
+[OpenAI 發佈帖](https://x.com/OpenAI/status/2114780711664398349)發佈於**台北時間 10 月 27 日 02:06:27**（UTC 10 月 26 日 18:06:27），Tibo 原帖則為 **03:24:11**（UTC 19:24:11）。[系列日曆](/zh-TW/guides/tibo-28-day-plan/)按美西日期將 Day 22 歸到 10 月 26 日。全系列 28 天現已整理完畢，先前的 [Day 21 額度重置](/zh-TW/guides/tibo-day-21-reset-landed/)保留為獨立事件。

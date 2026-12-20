@@ -15,7 +15,7 @@
     },
     {
       "label": "OpenAI: Work and Codex usage",
-      "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
+      "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex"
     },
     {
       "label": "Tibo: Day 25 announcement",
@@ -24,13 +24,21 @@
     {
       "label": "Tibo: Earlier Pro 200 announcement",
       "url": "https://x.com/thsottiaux/status/2104823812042940713"
+    },
+    {
+      "label": "OpenAI shared usage guide",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
     }
   ],
-  "updatedAt": "2026-10-29T17:16:29.851Z",
+  "updatedAt": "2026-12-20T04:54:37.000Z",
   "corrections": [
     {
       "date": "2026-10-29T17:16:29.851Z",
       "text": "An earlier version said the previous Pro 200 allowance would end after October 29 and move to a lower level. OpenAI has since canceled that reduction; the article now reflects the updated terms."
+    },
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Distinguished the October message limits from December’s shared weekly allowance."
     }
   ]
 }
@@ -46,6 +54,8 @@ For someone already on the higher Work and Codex allowance, the effect is to **k
 
 ## Check the right limit
 
-Use [Settings → Usage](https://chatgpt.com/codex/settings/usage) to check the account and workspace you actually use. Work and Codex share included allowance; task cost varies with the model, context, reasoning and settings. Chat’s weekly GPT-6 Pro message limit is separate: on Pro 200 the lower limit rises to the higher one, while the previously higher limit stays the same.
+Pro 100, 200 and 500 now have a [weekly allowance shared by ChatGPT and Codex](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) with no five-hour cap on it. Instant text chats leave it intact. Higher reasoning, Voice, image generation and Codex tasks draw on it.
+
+Open [Settings → Usage](https://chatgpt.com/codex/settings/usage) to see the remaining percentage and refresh time. If you have 30% left this week, both reasoning in chat and coding in Codex draw from that balance. Model, context and speed affect how far it goes.
 
 The [API credit benefit](/guides/chatgpt-pro-business-api-credits/) is separate: it does not increase signed-in Codex limits or cover Codex usage through API keys. A reset refreshes eligible windows and does not itself change the plan allowance.

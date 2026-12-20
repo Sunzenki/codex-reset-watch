@@ -30,8 +30,19 @@
     {
       "label": "ChatGPT: Meet dots",
       "url": "https://learn.chatgpt.com/docs/dots"
+    },
+    {
+      "label": "OpenAI shared usage guide",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Distinguished the October message limits from December’s shared weekly allowance."
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -53,11 +64,13 @@ OpenAI says existing subscribers receive the updated Work and Codex allowance au
 
 In [his earlier announcement](https://x.com/thsottiaux/status/2104823812042940713), Tibo described a new Pro 200 calculation that would produce roughly half the previous API-dollar-equivalent budget. The help center later described a temporary transition for eligible existing subscribers. OpenAI now says the reduction announced in its September 29 email is canceled. The [earlier CRW Pro 200 article](/guides/pro-200-grandfathered-allowance-october-2026/) has been corrected to reflect this change.
 
-The updated Pro guidance also separates **Chat** from Work and Codex: Pro 100 and Pro 500 retain their current weekly GPT-6 Pro message limits in Chat; the lower Pro 200 Chat limit rises to match the higher one. A higher subscription allowance does not guarantee twice as many completed tasks: model, context and settings affect consumption.
+At the time of the October change, Chat had a separate weekly GPT-6 Pro message limit. It stayed the same for Pro 100 and 500. Pro 200’s lower limit rose to match the higher one.
+
+Pro 100, 200 and 500 now have a [weekly allowance shared by ChatGPT and Codex](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) with no five-hour cap on it. Instant text chats leave it intact. Higher reasoning, Voice, image generation and Codex tasks draw on it.
 
 ## What about dot usage?
 
-Tibo says extended dot limits will continue for now and dot usage remains separate from default usage; he gives no new end date. The [dot documentation](https://learn.chatgpt.com/docs/dots) distinguishes conversations with your dot from tasks it starts or manages in Work or Codex: those delegated tasks count toward the respective Work or Codex limits. Do not assume every task a dot launches is outside your allowance.
+In the Day 25 announcement, Tibo said extended dot limits would continue for the time being and dot usage remained separate from default usage; he gave no new end date. The [dot documentation](https://learn.chatgpt.com/docs/dots) distinguishes conversations with your dot from tasks it starts or manages in Work or Codex: those delegated tasks count toward the respective Work or Codex limits. Do not assume every task a dot launches is outside your allowance.
 
 Check your own [usage dashboard](https://chatgpt.com/codex/settings/usage) and account or workspace. This is a plan-allowance change, not an announced one-time reset; it also does not change the separate [subscription API credit benefit](/guides/chatgpt-pro-business-api-credits/).
 

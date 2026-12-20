@@ -3,7 +3,7 @@
   "id": "tibo-day-26",
   "slug": "tibo-day-26-mobile-accounts-and-banked-resets",
   "title": "Tibo's Day 26 | Mobile account switching and two banked-reset days",
-  "summary": "Mobile account switching is rolling out. Tibo also previews banked resets for Day 27 and Day 28, with delivery details still pending.",
+  "summary": "How to switch between two ChatGPT accounts on mobile. The site owner has confirmed receiving both resets announced for Days 27 and 28.",
   "locale": "en",
   "category": "updates",
   "publishedAt": "2026-10-31T11:25:44.096Z",
@@ -36,13 +36,13 @@
       "url": "https://x.com/thsottiaux/status/2117035794678546764"
     }
   ],
-  "updatedAt": "2026-11-02T01:54:40.461Z"
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
-[Tibo’s Day 26 post](https://x.com/thsottiaux/status/2116405414921384099) says mobile users can switch accounts and previews **banked resets for the next two days**. These are Day 27 and Day 28 in the series; the post does not confirm either grant has arrived.
+[Tibo’s Day 26 post](https://x.com/thsottiaux/status/2116405414921384099) says mobile users can switch accounts and previews **banked resets for the next two days**. These are Day 27 and Day 28 in the series.
 
-Update: [Day 27](/guides/tibo-day-27-banked-reset-received/) and [Day 28](/guides/tibo-day-28-banked-reset-finale/) now record the two received banked resets. The site owner has confirmed receipt; the original post above remains the earlier preview.
+The site owner confirmed receipt of both grants. See the first on [Day 27](/guides/tibo-day-27-banked-reset-received/) and the second on [Day 28](/guides/tibo-day-28-banked-reset-finale/).
 
 ## Switch accounts on mobile
 
@@ -54,10 +54,10 @@ Update: [Day 27](/guides/tibo-day-27-banked-reset-received/) and [Day 28](/guide
 
 If two are already signed in, log out of one before adding another. The option may not have reached your account yet. Conversations, memory, files, billing and subscriptions remain separate; switching accounts does not merge them.
 
-Tibo says the desktop app is coming soon. The official guide already supports the web; web availability does not establish desktop-app availability.
+Tibo also previewed desktop switching. The help page currently lists the web, iOS and Android. On iOS, Switch account may take you straight to the other account if each has one workspace. Verify your email and workspace before checking resets. If the option is missing on Enterprise, ask the workspace owner whether switching is enabled. [Supported platforms and permissions](https://help.openai.com/en/articles/20001068-using-multiple-chatgpt-accounts-on-web-and-mobile)
 
-## The next two days are banked-reset days
+## Which dates did the two grants cover?
 
-The post was published on October 31 at 05:42:26 UTC, still October 30 in Pacific time. In the [series calendar](/guides/tibo-28-day-plan/), the next days are **Day 27, October 31 PT**, and **Day 28, November 1 PT**. Exact delivery times, eligible accounts and expiration are not given, so CRW records the announcement without a countdown.
+The post was published on October 31 at 05:42:26 UTC, still October 30 in Pacific time. In the [series calendar](/guides/tibo-28-day-plan/), the next days are **Day 27, October 31 PT**, and **Day 28, November 1 PT**. The original announcement gave no exact grant times, account criteria or expiry dates.
 
 [OpenAI’s reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) explains that receiving a banked reset saves an opportunity for later use; it does not immediately refresh usage. Once one is available, review its covered allowances and expiry in desktop Usage & billing or web Usage settings before redeeming it. Mobile currently has no reset controls. Account switching is a separate feature.

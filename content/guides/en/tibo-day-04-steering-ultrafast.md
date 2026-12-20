@@ -22,8 +22,13 @@
     {
       "label": "Reader reply: which plans can use Ultrafast?",
       "url": "https://x.com/kimmonismus/status/2108276204759347310"
+    },
+    {
+      "label": "OpenAI Pro tiers and speed options",
+      "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -39,4 +44,6 @@ This differs from [Day 14’s editing of earlier messages](/guides/tibo-day-14-e
 
 The same post quotes @OpenAIDevs: GPT-6.1 Sol Ultrafast began rolling out that day to the API, Codex and ChatGPT Work. The official performance claim is **up to 8× Sol Standard’s speed**. Tools and workload still affect whole-task duration.
 
-A plan-availability question under the post identifies a useful distinction. The announcement names product surfaces, without a complete subscription eligibility table. Check whether your account can select the mode, then consult its applicable usage or billing guidance. Unverified prices in replies are not used here.
+In [OpenAI’s December Pro comparison](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers), only **Pro 500** includes Ultrafast on GPT-6.1 Sol. Pro 200 includes it on GPT-6.2 Sol Work, called GPT-6.2 Sol in Codex. Buying credits won’t unlock Ultrafast on Pro 100.
+
+For GPT-6.1 Sol, Ultrafast spends included usage at eight times the Standard rate and purchased credits at six times their Standard rate. These multipliers measure cost. The launch speed claim measures how quickly the model responds.

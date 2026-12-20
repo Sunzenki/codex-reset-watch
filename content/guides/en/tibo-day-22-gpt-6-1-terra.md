@@ -42,8 +42,19 @@
     {
       "label": "GPT-6.1 Sol API model and pricing",
       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+    },
+    {
+      "label": "Model selection in ChatGPT",
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "The original Work instructions describe the launch interface. Added the current combined-chat path."
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -57,7 +68,9 @@ These are OpenAI’s stated capabilities; CRW has not benchmarked the model. Ope
 
 ## Where to select Terra
 
-The [October 26 Work and Codex changelog](https://developers.openai.com/codex/changelog/) lists **Plus, Pro, Business, Enterprise and Edu**. In the ChatGPT desktop app or Work on the web, open **Advanced** and select **GPT-6.1 Terra** from the model list. Work also supports it on mobile. This availability is for Work and Codex; the changelog says Terra is not available in ordinary Chat. Enterprise access depends on workspace availability and administrator controls, and UAE inference residency is not supported.
+The [October 26 Work and Codex changelog](https://developers.openai.com/codex/changelog/) listed Plus, Pro, Business, Enterprise and Edu for Work and Codex. The original Work interface put Terra under Advanced. At launch, Enterprise access depended on admin settings and excluded UAE inference residency.
+
+In a [combined chat](/guides/chat-work-merge-codex-reset-reports/), select the model name above the reasoning slider and look for GPT-6.1 Terra. You no longer need a separate Work tab. [Current model options](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
 
 The [model selection guide](https://developers.openai.com/codex/models?surface=app) notes that available options depend on the plan, client, workspace settings and rollout. Computer-use tasks also require the corresponding tools and access. API developers use the model ID **gpt-6.1-terra**; tool calling requires the Responses API, as specified in the [API model documentation](https://developers.openai.com/api/docs/models/gpt-6.1-terra).
 
@@ -76,4 +89,4 @@ Cached reads and cache writes have separate prices. Terra’s cache writes cost 
 
 ## Day 22’s series date
 
-[OpenAI’s announcement](https://x.com/OpenAI/status/2114780711664398349) was posted on October 26 at **18:06:27 UTC**, followed by Tibo at **19:24:11 UTC**. The [series calendar](/guides/tibo-28-day-plan/) therefore files Day 22 under October 26 in Pacific time. Coverage now reaches **22/28 days**, including 13 feature days and 11 reset-related days; the previous [Day 21 reset](/guides/tibo-day-21-reset-landed/) remains its own event.
+[OpenAI’s announcement](https://x.com/OpenAI/status/2114780711664398349) was posted on October 26 at **18:06:27 UTC**, followed by Tibo at **19:24:11 UTC**. The [series calendar](/guides/tibo-28-day-plan/) therefore files Day 22 under October 26 in Pacific time. All 28 days are now documented. The previous [Day 21 reset](/guides/tibo-day-21-reset-landed/) remains its own event.

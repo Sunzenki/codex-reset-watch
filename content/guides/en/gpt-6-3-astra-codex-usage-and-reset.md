@@ -3,7 +3,7 @@
   "id": "gpt-6-3-astra-codex-usage-and-reset",
   "slug": "gpt-6-3-astra-codex-usage-and-reset",
   "title": "GPT-6.3 Astra rolls out with about 3× the included usage on eligible plans",
-  "summary": "See which plans get more Astra usage, how purchased credits compare, and where to switch models in Codex and Work. Tibo also confirmed the December 12 global reset.",
+  "summary": "Check who gets about three times the included usage at Standard speed and how to select Astra in combined chats, Work or Codex.",
   "locale": "en",
   "category": "updates",
   "publishedAt": "2026-12-12T05:59:14.000Z",
@@ -15,7 +15,7 @@
     },
     {
       "label": "OpenAI guidance on Work and Codex usage",
-      "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex"
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     },
     {
       "label": "ChatGPT release notes for December 11",
@@ -28,28 +28,36 @@
     {
       "label": "Tibo’s confirmation post",
       "url": "https://x.com/thsottiaux/status/2131602423676641488"
+    },
+    {
+      "label": "Models and reasoning in combined chats",
+      "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
-OpenAI released GPT-6.3 Astra on December 11. **Plus and Pro subscribers, along with Business users whose seats include Work and Codex**, get about **three times as much included usage** with the new model as with GPT-6.2 Astra. Tibo also confirmed that the global reset was complete. [OpenAI’s announcement](https://openai.com/index/introducing-gpt-6-3-astra/) · [Tibo’s confirmation](https://x.com/thsottiaux/status/2131602423676641488)
+OpenAI released GPT-6.3 Astra on December 11. **Plus and Pro users and people with Business Standard or Premium seats**, get about **three times as much included usage** with the new model as with GPT-6.2 Astra. Tibo also confirmed that the global reset was complete. [OpenAI’s announcement](https://openai.com/index/introducing-gpt-6-3-astra/) · [Tibo’s confirmation](https://x.com/thsottiaux/status/2131602423676641488)
 
 ## What does 3× mean for your allowance?
 
-OpenAI compares both models on the same plan at **Standard** speed. For example, if your dashboard shows 100% remaining before you start, switching to GPT-6.3 Astra generally lets you do more work with that same allowance. [OpenAI’s usage guide](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
+OpenAI compares both models on the same plan at **Standard** speed. For example, if your dashboard shows 100% remaining before you start, switching to GPT-6.3 Astra generally lets you do more work with that same allowance. [OpenAI’s usage guide](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
 
 The number of tasks still varies. Editing a line of copy and refactoring several modules can use very different amounts of your allowance. If you switch to purchased credits after using up your included allowance, the two models cost the same per token at Standard speed.
 
 ## Where to switch models
 
-Access is rolling out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. You may see GPT-6.3 Astra in Codex before it appears in Work. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+OpenAI launched GPT-6.3 Astra in stages for eligible Plus, Pro, Business, Enterprise and Edu accounts. The controls depend on whether your chat interface has changed. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
 - **Codex app** — Open the model selector and choose GPT-6.3 Astra.
 - **Codex CLI** — Enter `/model`. If you sign in with ChatGPT, you need version 0.177.1 or later. Run `codex --version` in your terminal to check.
-- **ChatGPT** — If you have separate Chat and Work views, open the model picker in Work. Check the selected model before continuing an existing conversation, which may still use GPT-6.2 Astra.
+- **Combined chat** — In the picker, select the model name above the slider and choose GPT-6.3 Astra. Plus offers Light and Medium. Pro adds a Pro reasoning level. Business options vary by workspace.
+- **Separate Work tab** — Open Work, choose Default and use the model name above the slider. Check which model an existing chat is using before you continue.
 
-If the model lists differ, check that you’re using the same account and workspace in both places. Plan, seat, and admin settings can also affect which models appear. [Work and Codex access requirements](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
+The slider controls reasoning. To change speed, use the lightning bolt in the [model picker](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt). GPT-6.3 Astra offers **Fast** where available and has no Ultrafast option.
+
+If the model lists differ, check that you’re using the same account and workspace in both places. Plan, seat, and admin settings can also affect which models appear. [Work and Codex access requirements](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
 
 Once you switch, you can ask Astra to follow the patterns your project uses to implement and test similar features. If your client supports video and audio analysis, you can also upload a screen recording and ask what changed on screen just before an error tone sounded.
 

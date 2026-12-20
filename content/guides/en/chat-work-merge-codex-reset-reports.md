@@ -36,8 +36,19 @@
     {
       "label": "Usage report from @xiangning0",
       "url": "https://x.com/xiangning0/status/2132657795518640459"
+    },
+    {
+      "label": "OpenAI rollout and tools guide",
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Updated rollout coverage. A change in the interface alone cannot confirm a reset."
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -45,9 +56,11 @@
 
 ## What changes in ChatGPT
 
-[ChatGPT’s announcement](https://x.com/ChatGPT/status/2132537083780825269) and [Tibo’s follow-up](https://x.com/thsottiaux/status/2132540379354513494) put Pro first, with Plus and Business following over the next few days. You can ask a question, build slides and work on the web in one conversation. Select the model name in the message box to adjust reasoning. Tibo also said GPT-6.3 Astra is coming to chat.
+[ChatGPT’s announcement](https://x.com/ChatGPT/status/2132537083780825269) and [Tibo’s follow-up](https://x.com/thsottiaux/status/2132540379354513494) described a rollout starting with Pro. [OpenAI now lists](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) Pro and eligible self-serve Business workspaces as combined. Plus is rolling out on web, mobile and desktop. Eligible Enterprise owners can opt into the beta and select roles.
 
 On accounts with shared usage, Instant text chats don’t draw on your allowance. Say you ask for a summary of a report and then ask ChatGPT to turn it into slides. If ChatGPT switches to higher reasoning for the slides, that step draws on the same allowance as Codex. [How the unified experience works](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt)
+
+After creating the slides, switch the reasoning slider back to **Instant** before your next everyday question. Where available, turn off **Settings → General → Higher Intelligence** to prevent automatic escalation. The tabs stay combined. See [how to select GPT-6.3 Astra](/guides/gpt-6-3-astra-codex-usage-and-reset/).
 
 ## Why some people saw a refill
 

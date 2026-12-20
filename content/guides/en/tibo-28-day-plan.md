@@ -7,7 +7,7 @@
   "locale": "en",
   "category": "updates",
   "publishedAt": "2026-10-21T20:51:53Z",
-  "updatedAt": "2026-11-02T01:54:40.461Z",
+  "updatedAt": "2026-12-20T04:54:37.000Z",
   "status": "published",
   "cover": "/images/guides-tibo-28-day-plan.webp",
   "series": {
@@ -114,7 +114,13 @@
   "coverAlt": "Codex 28-day plan illustration: a seven-column, four-row calendar for features and resets.",
   "coverWidth": 1983,
   "coverHeight": 793,
-  "bannerCover": "/images/guides-tibo-28-day-plan-banner.webp"
+  "bannerCover": "/images/guides-tibo-28-day-plan-banner.webp",
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Day 24 originally listed the US. The beta now includes Canada and Mexico and is still rolling out."
+    }
+  ]
 }
 ---
 
@@ -134,7 +140,7 @@ The [Day 18 usage reset has also landed](/guides/tibo-day-18-reset-announced/). 
 
 [Day 23’s reset has landed](/guides/tibo-day-23-reset-announced/). Tibo confirmed completion on October 28 at 06:29:38 UTC; the article retains the earlier midnight PST estimate.
 
-[Day 24 adds texting your dot](/guides/tibo-day-24-text-your-dot/) through iMessage or Android RCS, rolling out in beta to Pro users in the United States.
+[Day 24 adds texting your dot](/guides/tibo-day-24-text-your-dot/) through iMessage or Android RCS, rolling out in beta to Pro users in the US, Canada and Mexico.
 
 [Day 25 changes Pro usage allowances](/guides/tibo-day-25-pro-usage-allowance/): Pro 100 and 500 get more Work and Codex usage, and the planned Pro 200 reduction is canceled.
 

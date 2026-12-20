@@ -28,7 +28,8 @@
       "label": "OpenAI: How resets work",
       "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -38,8 +39,10 @@
 
 The post does not include a day number. Its timestamp is November 1, 00:43:20 UTC: October 31, 17:43:20 PDT, or November 1, 08:43:20 UTC+8. October 31 is Day 27 in the [Pacific series calendar](/guides/tibo-28-day-plan/). The timestamp is the public post time, not a precise backend grant time.
 
-## Check receipt before redeeming
+## Why the original entry may be missing
 
-[OpenAI’s reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) distinguishes a saved banked reset from an automatic usage refresh. On desktop, open Settings → Usage & billing, then History under Usage limit resets. “Reset received” records a grant; “Reset used” records redemption. Check Available for what remains usable and its expiry.
+On desktop, open **Settings → Usage & billing → Usage limit resets**. **History** lists resets received and used in the past 30 days. An older entry disappearing doesn’t tell you whether the reset expired. Check **Available** for your current balance and individual expiry dates. [OpenAI’s reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+
+Day 27 is outside that history window. For newer entries, **Reset received** means a grant arrived. **Reset used** means it was redeemed. See [how resets work](/guides/codex-global-and-banked-resets/).
 
 The short post does not state eligible plans or expiration. This is an account receipt confirmed by the site owner, without a claim that every account received the offer simultaneously.

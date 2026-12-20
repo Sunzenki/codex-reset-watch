@@ -28,7 +28,8 @@
       "label": "OpenAI：Codex 重置说明",
       "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -38,8 +39,10 @@
 
 这条帖文没有写日号。发帖时间为 UTC 11 月 1 日 00:43:20，即美西 10 月 31 日 17:43:20 PDT、北京时间 11 月 1 日 08:43:20。按[系列日历](/zh-CN/guides/tibo-28-day-plan/)，美西 10 月 31 日是 Day 27。该时间是原帖发布时间，不代表后台精确发放时刻。
 
-## 先查到账记录，再决定是否使用
+## 为什么找不到当时的到账记录
 
-[官方重置说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)区分储备重置与自动恢复用量。在桌面端打开 Settings → Usage & billing，在 Usage limit resets 下查看 History：“Reset received”是收到储备，“Reset used”是已经使用。当前还能使用多少张及各自到期时间，要看 Available。
+桌面端 **设置 → 用量与账单 → 用量限制重置** 里，**History** 只保留最近 30 天的储备到账和使用记录。超过 30 天后，查不到旧记录也无法据此判断储备是否过期。请在 **Available** 查看当前可用储备和各自到期时间。[OpenAI 重置说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+
+Day 27 已超过这个查询期限。较新的记录中，**Reset received** 代表收到，**Reset used** 代表已兑换。具体例子见[重置指南](/zh-CN/guides/codex-global-and-banked-resets/)。
 
 原帖没有列明适用套餐与有效期。本站依据站长确认记录到账，不将单个账号的情况扩大为所有账号同时到账。

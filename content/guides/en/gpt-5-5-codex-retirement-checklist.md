@@ -3,7 +3,7 @@
   "id": "gpt-5-5-codex-retirement-checklist",
   "slug": "gpt-5-5-codex-retirement-checklist",
   "title": "GPT-5.5 retirement in Codex: check saved model settings",
-  "summary": "The October 14 change affects ChatGPT sign-in. Check workspace defaults, custom agents and scheduled tasks; API-key sessions have a different scope.",
+  "summary": "Find GPT-5.5 in saved Codex settings, check your CLI version and choose GPT-6.2 Sol or Luna based on your plan and sign-in method.",
   "locale": "en",
   "category": "news",
   "publishedAt": "2026-10-21T20:51:53Z",
@@ -16,8 +16,19 @@
     {
       "label": "OpenAI: ChatGPT and Codex changelog",
       "url": "https://learn.chatgpt.com/docs/changelog"
+    },
+    {
+      "label": "OpenAI model and CLI requirements",
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Updated the suggested replacement and command from GPT-6.1 Sol to GPT-6.2 Sol for eligible plans per OpenAI’s migration guide."
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -27,7 +38,7 @@
 
 | Access path | Official scope and replacement |
 | --- | --- |
-| ChatGPT sign-in on Plus, Pro, Business, Enterprise or Edu | Choose GPT-6.1 Sol (`gpt-6.1-sol`) when available to your account and client |
+| ChatGPT sign-in on Plus, Pro, Business, Enterprise or Edu | Choose GPT-6.2 Sol (`gpt-6.2-sol`) when available to your account and client |
 | ChatGPT sign-in on Free or Go | Choose GPT-6 Luna (`gpt-6-luna`) in the desktop app when available |
 | OpenAI API or an API-key-authenticated Codex session | This retirement does not affect this path; model access follows the API project |
 
@@ -44,13 +55,13 @@ Use the model control below the desktop composer, or `/model` in an interactive 
 A CLI launch can explicitly select a model your account already supports:
 
 ```sh
-codex --model gpt-6.1-sol
+codex --model gpt-6.2-sol
 ```
 
-This illustrates the identifier. Free, Go and workspaces without Sol access need an available alternative.
+Check `codex --version` first. With ChatGPT sign-in, GPT-6.2 Sol requires **0.166.0 or later**. After updating, use `/model` to verify access. Free and Go users can look for Luna in the desktop app. [CLI requirements](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
 
 ## Verify the saved task too
 
 Reopen the affected task, confirm the selected model, and try a small task that exercises the tools you need. If interactive use succeeds while an automation still reports the retired model, inspect that automation's saved settings first.
 
-Keep sign-in method, subscription access and workspace permissions separate when diagnosing the failure. This guide reflects the [official migration notice and changelog](https://learn.chatgpt.com/docs/changelog) checked on October 21, 2026.
+Keep the original sign-in method while testing so you can isolate model selection from plan and workspace permissions. See the [model list](https://learn.chatgpt.com/docs/models) and [changelog](https://learn.chatgpt.com/docs/changelog).

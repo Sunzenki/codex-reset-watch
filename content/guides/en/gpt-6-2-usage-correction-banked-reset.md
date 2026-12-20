@@ -22,7 +22,7 @@
       "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
     }
   ],
-  "updatedAt": "2026-11-26T07:59:29.000Z"
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -32,10 +32,12 @@ Earlier that day, Tibo said OpenAI had fixed a launch error that made GPT-6.2 As
 
 ## How the fix affects your usage
 
-The same work now draws more from your allowance. Compared with last week, Tibo says users will reach their limits **40% faster on GPT-6.2 Astra** and **25% faster on GPT-6.2 Sol**. Those figures describe how quickly users hit the limit. Tibo expects both models to still go further than their respective predecessors, GPT-6 Astra and GPT-6.1 Sol. He says other models were unaffected and OpenAI will not charge the difference for past usage.
+After the fix, the same work drew more from your allowance. Compared with the week before the announcement, Tibo says users will reach their limits **40% faster on GPT-6.2 Astra** and **25% faster on GPT-6.2 Sol**. Those figures describe how quickly users hit the limit. Tibo expects both models to still go further than their respective predecessors, GPT-6 Astra and GPT-6.1 Sol. He says other models were unaffected and OpenAI will not charge the difference for past usage.
 
 ## Where to find your banked reset
 
-Open **Settings → Usage & billing** in the desktop app or **Usage settings** on the web. Check **Available** for the reset. Review which allowances it covers and when it expires, then choose when to use it. Your usage allowance refreshes when you redeem the reset. [OpenAI’s guide to Codex resets](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+On desktop, open **Settings → Usage & billing → Usage limit resets**. **History** lists resets received and used in the past 30 days. An older entry disappearing doesn’t tell you whether the reset expired. Check **Available** for your current balance and individual expiry dates. [OpenAI’s reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+
+The November 24 Business grant had a seven-day term. The November 26 compensation was a separate offer. Check its own expiry and the [redemption thresholds](/guides/codex-global-and-banked-resets/) before using it.
 
 See the [reset history](/history/#reset-2026-11-26-gpt-6-2-compensation-banked-received) for the confirmation and earlier announcement.

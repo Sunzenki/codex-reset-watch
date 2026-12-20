@@ -22,8 +22,13 @@
     {
       "label": "评论：Ultrafast 可用套餐疑问",
       "url": "https://x.com/kimmonismus/status/2108276204759347310"
+    },
+    {
+      "label": "OpenAI Pro 速度与套餐",
+      "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -39,4 +44,6 @@
 
 同帖引用 @OpenAIDevs 的公告：GPT-6.1 Sol Ultrafast 当日开始向 API、Codex 和 ChatGPT Work 推出。官方给出的速度宣称是最高达到 **Sol Standard 的 8 倍**，完整任务仍会受到工具执行和工作负载影响。
 
-原帖下的套餐疑问值得单独看：公告列出了产品入口，没有提供完整的订阅可用表。需要使用 Ultrafast 时，先确认账号是否能选择该模式，再查看对应的用量或计费说明。这里不采用评论中未经核实的价格。
+12 月再看 [Pro 各档的速度选项](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)，GPT-6.1 Sol 的 Ultrafast 仅列在 **Pro 500** 下。Pro 200 的 Ultrafast 适用于 GPT-6.2 Sol Work（Codex 里叫 GPT-6.2 Sol）。Pro 100 不含 Ultrafast，另购 credits 也不会解锁。
+
+用 GPT-6.1 Sol 时，还要看用量成本。Ultrafast 消耗套餐额度的费率是 Standard 的 8 倍，消耗另购 credits 的费率是 6 倍。这里的倍率说的是用量，和公告里的最高提速是两个指标。

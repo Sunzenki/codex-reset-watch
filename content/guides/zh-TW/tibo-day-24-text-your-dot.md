@@ -2,8 +2,8 @@
 {
   "id": "tibo-day-24",
   "slug": "tibo-day-24-text-your-dot",
-  "title": "Tibo's Day 24｜傳訊息給 dot：美國 Pro 使用者先行測試",
-  "summary": "Day 24 支援透過 iMessage 或 Android RCS 與 dot 一對一傳訊；目前是逐步向美國 ChatGPT Pro 使用者開放的測試。",
+  "title": "Tibo's Day 24｜傳簡訊給 dot，Pro 測試擴至加拿大與墨西哥",
+  "summary": "美國、加拿大與墨西哥的 ChatGPT Pro 使用者正陸續取得測試資格。了解如何用 iMessage 或 Android RCS 傳訊息給 dot。",
   "locale": "zh-TW",
   "category": "updates",
   "publishedAt": "2026-10-29T08:38:44.182Z",
@@ -27,11 +27,18 @@
       "label": "ChatGPT: Message your dot",
       "url": "https://learn.chatgpt.com/docs/dots/channels"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "Day 24 首發時僅列美國。依官方文件補上加拿大與墨西哥，測試仍分批開放。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
-[Tibo 的 Day 24 原帖](https://x.com/thsottiaux/status/2115622002581188681)介紹傳訊息給 dot。[ChatGPT 官方文件](https://learn.chatgpt.com/docs/dots/channels)說明，這項功能目前為測試版，逐步向**美國的 ChatGPT Pro 使用者**開放；不能據此理解為所有方案和地區都已可用。
+[Tibo 的 Day 24 原帖](https://x.com/thsottiaux/status/2115622002581188681)介紹了傳簡訊給 dot 的功能，最初在美國測試。依[ChatGPT 官方文件](https://learn.chatgpt.com/docs/dots/channels)，測試範圍已擴及**美國、加拿大和墨西哥**的 ChatGPT Pro 使用者。功能分批開放，可在 dot 的個人資料查看是否有 Texting。
 
 ## 能傳什麼，有哪些限制
 

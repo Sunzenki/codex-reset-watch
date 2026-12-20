@@ -28,7 +28,8 @@
       "label": "OpenAI: How resets work",
       "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -42,4 +43,6 @@ The [directory](/guides/tibo-28-day-plan/) now covers 28/28 days, with 16 featur
 
 ## Two grants do not guarantee a balance of two
 
-“2/2” completes the two-part announcement. A reset already used or expired will not remain available. [Check Available and each expiry](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) before redeeming; received history alone does not establish the current balance. Receiving a grant does not itself restore usage. The posts give no common expiry or guarantee for every plan.
+“2/2” completes the two announcements. Receiving a grant alone does not refill usage. The posts give no common expiry or guarantee for every plan.
+
+On desktop, open **Settings → Usage & billing → Usage limit resets**. **History** lists resets received and used in the past 30 days. An older entry disappearing doesn’t tell you whether the reset expired. Check **Available** for your current balance and individual expiry dates. [OpenAI’s reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)

@@ -22,13 +22,15 @@
       "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
     }
   ],
-  "updatedAt": "2026-11-13T10:57:25.352Z"
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
 ## Receipt update
 
 On November 13, the site owner confirmed that this banked reset had arrived. CRW has updated the homepage and history on that basis. The recorded update time identifies when the confirmation was logged; the exact backend delivery time is unknown.
+
+The November 13 grant is now outside the history window. On desktop, open **Settings → Usage & billing → Usage limit resets**. **History** lists resets received and used in the past 30 days. An older entry disappearing doesn’t tell you whether the reset expired. Check **Available** for your current balance and individual expiry dates. [OpenAI’s reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
 
 The following is the earlier November 11 preview.
 

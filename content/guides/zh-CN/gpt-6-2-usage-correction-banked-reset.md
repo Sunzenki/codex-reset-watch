@@ -22,7 +22,7 @@
       "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
     }
   ],
-  "updatedAt": "2026-11-26T07:59:29.000Z"
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -32,10 +32,12 @@
 
 ## 修正后，用量上限会更快触达
 
-现在做同样的任务会消耗更多套餐用量。按 Tibo 的说法，与上周相比，使用 **GPT-6.2 Astra 触达用量上限的速度快 40%**，使用 **GPT-6.2 Sol 快 25%**。这两个数字说的是触达上限的速度。Tibo 预计，两款模型仍比各自的前代 GPT-6 Astra 和 GPT-6.1 Sol 更耐用。其他模型未受这次错误影响，过去少计的用量也不会补收差额。
+计量修正后，同样的任务会消耗更多套餐用量。按 Tibo 的说法，与发帖前一周相比，使用 **GPT-6.2 Astra 触达用量上限的速度快 40%**，使用 **GPT-6.2 Sol 快 25%**。这两个数字说的是触达上限的速度。Tibo 预计，两款模型仍比各自的前代 GPT-6 Astra 和 GPT-6.1 Sol 更耐用。其他模型未受这次错误影响，过去少计的用量也不会补收差额。
 
 ## 在哪里查看可用储备
 
-打开桌面端的 **设置 → 用量与账单**，或在网页版打开**用量设置**，查看可用储备。可以先确认这次储备覆盖哪些用量窗口、何时到期，再决定什么时候使用。用量额度会在使用储备时刷新。[OpenAI 的 Codex 重置说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+桌面端 **设置 → 用量与账单 → 用量限制重置** 里，**History** 只保留最近 30 天的储备到账和使用记录。超过 30 天后，查不到旧记录也无法据此判断储备是否过期。请在 **Available** 查看当前可用储备和各自到期时间。[OpenAI 重置说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+
+11 月 24 日 Business 专属储备有七天期限。11 月 26 日的补偿是另一轮发放，不能用前一轮的规则推算到期日。兑换前可查看[覆盖范围和剩余额度门槛](/zh-CN/guides/codex-global-and-banked-resets/)。
 
 本轮确认与此前预告见[重置历史](/zh-CN/history/#reset-2026-11-26-gpt-6-2-compensation-banked-received)。

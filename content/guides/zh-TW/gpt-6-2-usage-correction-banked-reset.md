@@ -22,7 +22,7 @@
       "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
     }
   ],
-  "updatedAt": "2026-11-26T07:59:29.000Z"
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -32,10 +32,12 @@
 
 ## 修正後，會更快達到用量上限
 
-現在執行同樣的任務會消耗更多方案用量。依 Tibo 的說法，與上週相比，使用 **GPT-6.2 Astra 達到用量上限的速度快 40%**，使用 **GPT-6.2 Sol 快 25%**。這兩個數字指的是達到上限的速度。Tibo 預期，兩款模型仍比各自的前代 GPT-6 Astra 和 GPT-6.1 Sol 更省用量。其他模型未受這次錯誤影響，先前少計的用量也不會補收差額。
+修正用量計算後，同樣的工作會消耗更多方案用量。依 Tibo 的說法，與發文前一週相比，使用 **GPT-6.2 Astra 達到用量上限的速度快 40%**，使用 **GPT-6.2 Sol 快 25%**。這兩個數字指的是達到上限的速度。Tibo 預期，兩款模型仍比各自的前代 GPT-6 Astra 和 GPT-6.1 Sol 更省用量。其他模型未受這次錯誤影響，先前少計的用量也不會補收差額。
 
 ## 在哪裡查看可用儲備
 
-開啟桌面版的 **設定 → 用量與帳單**，或在網頁版開啟**用量設定**，查看可用儲備。可以先確認這次儲備涵蓋哪些用量週期、何時到期，再決定何時使用。用量額度會在使用儲備時更新。[OpenAI 的 Codex 重置說明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+桌面版 **設定 → 用量與帳單 → 用量限制重置** 中，**History** 只顯示最近 30 天收到與使用儲備的紀錄。超過 30 天後，無法從紀錄消失判斷儲備是否到期。請到 **Available** 查看目前可用的儲備與各自的到期時間。[OpenAI 重置說明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+
+11 月 24 日 Business 專屬儲備的期限為七天。11 月 26 日的補償是另一次發放，無法沿用前一次的規則推算到期日。兌換前可查看[涵蓋範圍與剩餘配額門檻](/zh-TW/guides/codex-global-and-banked-resets/)。
 
 這次確認與先前預告見[重置歷史](/zh-TW/history/#reset-2026-11-26-gpt-6-2-compensation-banked-received)。

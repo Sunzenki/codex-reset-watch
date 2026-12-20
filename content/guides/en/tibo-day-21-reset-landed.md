@@ -19,7 +19,8 @@
       "label": "Tibo: Day 21 reset day",
       "url": "https://x.com/thsottiaux/status/2114588174249071102"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -37,4 +38,4 @@ The post does not give a future deadline. The history entry uses the time CRW re
 
 The Day 21 post does not list eligible plans, usage windows or a banked-reset option. One account observation confirms that account’s result. To check your own allowance, open the [usage dashboard](https://chatgpt.com/codex/settings/usage) and compare the displayed windows; the [usage guide](/guides/codex-usage-dashboard-and-shared-limits/) explains what to look at.
 
-Tibo also wonders what will happen during the remaining seven days. He does not name their releases in this post. The index now covers **21 of 28 days**, while later days remain unlinked until there is verified material.
+Tibo also wonders what will happen during the remaining seven days. He does not name their releases in this post. The [complete calendar](/guides/tibo-28-day-plan/) now covers the final week, from [Terra on Day 22](/guides/tibo-day-22-gpt-6-1-terra/) to [the second banked reset on Day 28](/guides/tibo-day-28-banked-reset-finale/).

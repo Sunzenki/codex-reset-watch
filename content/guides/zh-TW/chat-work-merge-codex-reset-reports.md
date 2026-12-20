@@ -36,8 +36,19 @@
     {
       "label": "相寧的用量回報",
       "url": "https://x.com/xiangning0/status/2132657795518640459"
+    },
+    {
+      "label": "OpenAI 合併範圍與工具說明",
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "依最新說明文件更新各方案的合併進度。單憑介面變動無法判定帳號已重置。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -45,9 +56,11 @@
 
 ## 這次合併改了什麼
 
-依照 [ChatGPT 公告](https://x.com/ChatGPT/status/2132537083780825269)和 [Tibo 的回覆](https://x.com/thsottiaux/status/2132540379354513494)，這次先向 Pro 開放，接下來幾天陸續開放給 Plus 和 Business。切換後可以在同一段對話裡先提問，再請 ChatGPT 製作簡報或操作網頁。點選輸入框裡的模型名稱，就能調整推理強度。Tibo 也提到，GPT-6.3 Astra 將加入聊天介面。
+[ChatGPT 公告](https://x.com/ChatGPT/status/2132537083780825269)和[Tibo 的回覆](https://x.com/thsottiaux/status/2132540379354513494)當時宣布從 Pro 開始分批合併。依[最新適用範圍](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)，Pro 和符合資格的自助訂購 Business 工作區已合併。Plus 正在網頁、手機與桌面版逐步開放。符合資格的 Enterprise 工作區可由擁有者選擇加入測試並分配權限。
 
 在已啟用共用額度的帳號裡，Instant 文字聊天不會扣這份額度。例如，你先請 ChatGPT 摘要一份報告，再請它做成簡報。如果第二步自動切換到較高的推理強度，這一步就會和 Codex 一起消耗共用額度。[OpenAI 合併說明](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt)
+
+做完簡報想繼續一般問答，可在下則訊息前把推理滑桿調回 **Instant**。若有 **設定 → 一般 → Higher Intelligence**，關閉後可避免自動切換至較高推理強度，Chat 和 Work 仍維持合併。選擇模型的步驟請見 [GPT-6.3 Astra 指南](/zh-TW/guides/gpt-6-3-astra-codex-usage-and-reset/)。
 
 ## 有人重置了，為什麼我還沒有
 

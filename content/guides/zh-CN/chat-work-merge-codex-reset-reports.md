@@ -36,8 +36,19 @@
     {
       "label": "相宁的用量反馈",
       "url": "https://x.com/xiangning0/status/2132657795518640459"
+    },
+    {
+      "label": "OpenAI 合并范围及工具说明",
+      "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20T04:54:37.000Z",
+      "text": "已按最新帮助文档更新各套餐的合并进度。界面变化不能单独证明账号发生了重置。"
+    }
+  ],
+  "updatedAt": "2026-12-20T04:54:37.000Z"
 }
 ---
 
@@ -45,9 +56,11 @@
 
 ## 这次合并改了什么
 
-按 [ChatGPT 公告](https://x.com/ChatGPT/status/2132537083780825269)和 [Tibo 的跟帖](https://x.com/thsottiaux/status/2132540379354513494)，本轮先向 Pro 开放，接下来几天陆续覆盖 Plus 和 Business。切换后可以在同一段对话里先提问，再让 ChatGPT 制作幻灯片或操作网页。点输入框里的模型名，可以调整推理强度。Tibo 也提到，GPT-6.3 Astra 将进入聊天界面。
+[ChatGPT 公告](https://x.com/ChatGPT/status/2132537083780825269)和[Tibo 的跟帖](https://x.com/thsottiaux/status/2132540379354513494)当时宣布从 Pro 开始分批合并。按[最新适用范围](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)，Pro 和符合条件的自助购买型 Business 工作区已合并。Plus 正在网页、手机和桌面端逐步开放。符合条件的 Enterprise 工作区可由所有者选择加入测试并分配权限。
 
 在已启用共享额度的账号里，Instant 文字聊天不扣这份额度。比如，你先请 ChatGPT 概括一份报告，再请它做成幻灯片。如果第二步自动切换到更高推理强度，这一步就会和 Codex 一起消耗共享额度。[OpenAI 合并说明](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt)
+
+做完幻灯片想继续普通问答，可以在下一条消息前把推理滑块调回 **Instant**。若有 **设置 → 通用 → Higher Intelligence**，关闭它可阻止自动切换到更高推理强度，Chat 和 Work 仍保持合并。选模型的具体步骤见 [GPT-6.3 Astra 指南](/zh-CN/guides/gpt-6-3-astra-codex-usage-and-reset/)。
 
 ## 有人重置了，为什么我还没有
 
