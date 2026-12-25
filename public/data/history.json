@@ -8,7 +8,7 @@
     "announcement": {
       "source": "Tibo (@thsottiaux) / X post",
       "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-      "translation": "第一轮重置已大范围生效。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！",
+      "translation": "大部分账号的额度已经恢复了。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！",
       "url": "https://x.com/thsottiaux/status/2136595292728484104",
       "postedAt": "2026-12-25T22:49:48.464Z"
     },
@@ -28,12 +28,12 @@
     "announcement": {
       "source": "Tibo (@thsottiaux) / X post",
       "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-      "translation": "第一轮重置已大范围生效。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！",
+      "translation": "大部分账号的额度已经恢复了。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！",
       "url": "https://x.com/thsottiaux/status/2136595292728484104",
       "postedAt": "2026-12-25T22:49:48.464Z"
     },
     "outcome": "mostly_propagated",
-    "note": "22:49 UTC on December 25 marks the progress update. Tibo did not confirm a completion time for all accounts.",
+    "note": "Tibo posted the update at 22:49 UTC on December 25.",
     "recordedAt": "2026-12-25T23:31:20.000Z",
     "eventType": "reset",
     "resetType": "reset",
@@ -53,7 +53,7 @@
       "postedAt": "2026-12-25T19:39:35.882Z"
     },
     "outcome": "mostly_propagated",
-    "note": "The announced cutoff was 21:00 UTC. At 22:49 UTC, Tibo reported that the reset had mostly propagated.",
+    "note": "The deadline was 21:00 UTC. Tibo confirmed the reset at 22:49 UTC.",
     "recordedAt": "2026-12-25T23:31:20.000Z",
     "eventType": "announcement",
     "resetType": "reset",

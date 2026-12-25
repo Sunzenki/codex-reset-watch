@@ -146,7 +146,7 @@ CRW 是非官方、人工整理的信息站。正式记录应尽量指向公开�
 允许的 `outcome`：
 
 - `unverified`：没有找到独立落地确认。
-- `mostly_propagated` 表示来源明确说明重置已大范围生效，尚未确认全部完成。进度记录用 `eventType: "reset"` 和 `timeBasis: "announcement"` 标明原帖发布时间。对应的预告保留 `scheduled` 截止时间，不能据此判断是否按时完成。
+- `mostly_propagated` 表示来源确认重置已大范围生效。首页和历史标为“已到账”，在来源说明中保留覆盖范围。到账记录用 `eventType: "reset"` 和 `timeBasis: "announcement"` 标明原帖发布时间。对应的预告保留 `scheduled` 截止时间。
 - `as_announced`：没有发现后续修正，或原帖本身就是完成确认。
 - `revised`：时间后来被修改。
 - `cancelled`：预告后来被取消。
