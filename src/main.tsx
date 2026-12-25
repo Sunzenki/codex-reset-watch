@@ -21,7 +21,7 @@ import './forest.css';
 import './guides.css';
 
 type Status = 'monitoring' | 'estimated' | 'confirmed' | 'reached' | 'superseded';
-type Outcome = 'unverified' | 'as_announced' | 'revised' | 'cancelled';
+type Outcome = 'unverified' | 'mostly_propagated' | 'as_announced' | 'revised' | 'cancelled';
 type Announcement = { source: string; text: string; translation?: string; url: string; postedAt: string };
 type CurrentReset = {
   confirmationBasis?: 'owner_observed'; observationBasis?: 'owner_account' | 'user_report'; kind?: 'reset' | 'banked_reset' | 'rollout_observed' | 'reset_confirmed'; status: Status; headline?: string; resetAt: string | null; sourceTimezone: string | null;
@@ -382,9 +382,10 @@ function RecentResets({locale,current}: {locale:Locale;current:CurrentReset}) {
   useEffect(()=>{let live=true;fetch('/data/history.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>{if(live)setRecords(d);}).catch(()=>{});return()=>{live=false;};},[]);
   const recent = records.filter(record => {
     const matchesCurrentPost = record.announcement.url === current.announcement?.url;
-    // A post can confirm the previous reset and announce the next one.
-    const confirmsPreviousReset = current.kind === 'reset' && record.eventType === 'reset' && record.timeBasis === 'confirmation';
-    return record.eventType !== 'rule_change' && (!matchesCurrentPost || confirmsPreviousReset);
+    // A single post can report on one reset and announce the next.
+    const reportsPreviousReset = current.kind === 'reset' && record.eventType === 'reset'
+      && (record.timeBasis === 'confirmation' || record.outcome === 'mostly_propagated');
+    return record.eventType !== 'rule_change' && (!matchesCurrentPost || reportsPreviousReset);
   }).sort((a, b) => Date.parse(b.targetAt) - Date.parse(a.targetAt)).slice(0, 3);
   return <section className="journal-recent" aria-labelledby="recent-title"><div className="journal-recent-heading"><h2 id="recent-title">{j.recent}</h2></div><div className="journal-recent-list">{recent.length?recent.map(r=>{
     const day=r.id.match(/day(\d+)/)?.[1];

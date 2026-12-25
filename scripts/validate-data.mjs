@@ -5,7 +5,7 @@ const history = JSON.parse(readFileSync(new URL('../public/data/history.json', i
 const seoMetadata = JSON.parse(readFileSync(new URL('../src/seo-metadata.json', import.meta.url), 'utf8'));
 const allowedStatus = new Set(['monitoring', 'estimated', 'confirmed', 'reached', 'superseded']);
 const allowedCurrentKind = new Set(['reset', 'banked_reset', 'rollout_observed', 'reset_confirmed']);
-const allowedOutcome = new Set(['unverified', 'as_announced', 'revised', 'cancelled']);
+const allowedOutcome = new Set(['unverified', 'mostly_propagated', 'as_announced', 'revised', 'cancelled']);
 
 function validDate(value, field, nullable = false) {
   if (nullable && value === null) return;

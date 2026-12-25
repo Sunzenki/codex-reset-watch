@@ -22,7 +22,7 @@ export const ui = {
     deadlineStatus: 'Announced · deadline estimated', deadlineLabel: 'Estimated deadline', deadlineReached: 'Estimated deadline reached · awaiting confirmation',
     announcedDeadline: 'Announced deadline', deadlineSet: 'Deadline announced', deadlinePassed: 'Deadline reached · awaiting confirmation',
     status: { monitoring: 'Watching for updates', estimated: 'Approximate time', confirmed: 'Time confirmed', reached: 'Expected time reached', superseded: 'Estimate revised' }, dateConfirmedStatus: 'Tuesday confirmed · time estimated',
-    outcome: { unverified: 'Not independently verified', as_announced: 'No later correction found', revised: 'Later revised', cancelled: 'Announcement cancelled' },
+    outcome: { unverified: 'Not independently verified', mostly_propagated: 'Mostly rolled out', as_announced: 'No later correction found', revised: 'Later revised', cancelled: 'Announcement cancelled' },
     nextLabel: 'Next rate-limit reset', bankedLabel: 'Banked reset update', bankedLoadingStatus: 'Preview · awaiting follow-up', bankedConfirmedStatus: 'Availability confirmed', bankedObservedStatus: 'Availability verified', latestLabel: 'Latest rate-limit rollout update', confirmedLabel: 'Latest confirmed usage reset', rolloutStatus: 'User reports', resetConfirmedStatus: 'Reset confirmed', scopeSuffix: 'Human-curated and unofficial. Not affiliated with OpenAI.',
     targetZone: 'UTC', localTime: 'Your local time', countdown: 'Time until the expected reset', bankedCountdown: 'Time until the banked reset is expected to become available',
     units: { days: 'days', hours: 'hours', minutes: 'min', seconds: 'sec' },
@@ -58,7 +58,7 @@ export const ui = {
     deadlineStatus: '已预告 · 截止时间为推算', deadlineLabel: '预计截止时间', deadlineReached: '预计截止时间已到，待确认',
     announcedDeadline: '预告截止时间', deadlineSet: '已预告 · 截止时间明确', deadlinePassed: '截止时间已到，待确认',
     status: { monitoring: '持续关注中', estimated: '近似时间', confirmed: '时间已确认', reached: '预告时间已到', superseded: '预告已被修正' }, dateConfirmedStatus: '周二已确认 · 时间为推算',
-    outcome: { unverified: '暂未验证', as_announced: '未发现后续修正', revised: '后续已修正', cancelled: '预告已取消' },
+    outcome: { unverified: '暂未验证', mostly_propagated: '已大范围生效', as_announced: '未发现后续修正', revised: '后续已修正', cancelled: '预告已取消' },
     nextLabel: '下一次额度重置', bankedLabel: '储备重置最新消息', bankedLoadingStatus: '预告 · 待后续确认', bankedConfirmedStatus: '已确认到账', bankedObservedStatus: '已实测到账', latestLabel: '额度规则最新动态', confirmedLabel: '最新确认的额度重置', rolloutStatus: '用户反馈', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站为人工整理，非 OpenAI 官方信息。',
     targetZone: '北京时间（UTC+8）', localTime: '你的本地时间', countdown: '距离预告重置时间', bankedCountdown: '距离储备重置机会预计到账',
     units: { days: '天', hours: '时', minutes: '分', seconds: '秒' },
@@ -94,7 +94,7 @@ export const ui = {
     deadlineStatus: '已預告 · 截止時間為推算', deadlineLabel: '預計截止時間', deadlineReached: '預計截止時間已到，待確認',
     announcedDeadline: '預告截止時間', deadlineSet: '已預告 · 截止時間明確', deadlinePassed: '截止時間已到，待確認',
     status: { monitoring: '持續關注中', estimated: '近似時間', confirmed: '時間已確認', reached: '預告時間已到', superseded: '預告已被修正' }, dateConfirmedStatus: '週二已確認 · 時間為推算',
-    outcome: { unverified: '暫未驗證', as_announced: '未發現後續修正', revised: '後續已修正', cancelled: '預告已取消' },
+    outcome: { unverified: '暫未驗證', mostly_propagated: '已大範圍生效', as_announced: '未發現後續修正', revised: '後續已修正', cancelled: '預告已取消' },
     nextLabel: '下一次額度重置', bankedLabel: '儲備重置最新消息', bankedLoadingStatus: '預告 · 待後續確認', bankedConfirmedStatus: '已確認到帳', bankedObservedStatus: '已實測到帳', latestLabel: '額度規則最新動態', confirmedLabel: '最新確認的額度重置', rolloutStatus: '使用者回報', resetConfirmedStatus: '重置已完成', scopeSuffix: '本站為人工整理，並非 OpenAI 官方資訊。',
     targetZone: '台北時間（UTC+8）', localTime: '你的本地時間', countdown: '距離預告重置時間', bankedCountdown: '距離儲備重置機會預計到帳',
     units: { days: '天', hours: '時', minutes: '分', seconds: '秒' },
@@ -128,30 +128,33 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Global reset confirmed",
-    "scope": "Tibo confirmed on December 19 at 22:21 UTC that Codex usage was back to 100%.",
-    "context": "Tibo quoted the original announcement and confirmed the reset before the December 20 deadline of 00:00 UTC.",
-    "note": "The timestamp marks the confirmation post. Tibo did not specify the exact reset time, eligible plans or usage windows."
+    "headline": "Second Codex reset announced",
+    "scope": "Tibo says the first reset has reached most accounts. The second is due by 00:00 UTC on December 27.",
+    "context": "Tibo posted the update at 2:49 p.m. PST on December 25. The second reset is due by 4 p.m. PST on December 26.",
+    "note": "The countdown tracks the second deadline. The reset could happen earlier. Tibo has yet to confirm that the first reset reached everyone."
   },
   "zh-CN": {
-    "headline": "全局重置已完成",
-    "scope": "Tibo 于 12 月 20 日 06:21（北京时间）发帖确认，Codex 额度已恢复到 100%。",
-    "context": "Tibo 引用了此前的预告，在北京时间 12 月 20 日 08:00 的截止时间前确认重置完成。",
-    "note": "06:21 是确认帖的发布时间。Tibo 未公布实际重置时刻，也未说明涉及哪些套餐和用量窗口。",
-    "sourceTranslation": "额度恢复到 100% 了。这个周末你打算做什么？"
+    "headline": "第二轮额度重置预告",
+    "scope": "Tibo 表示，第一轮重置已大范围生效，第二轮最晚于北京时间 12 月 27 日 08:00 生效。",
+    "context": "Tibo 发帖时是美西时间 12 月 25 日 14:49。他说的「明天下午 4 点」指美西时间 12 月 26 日 16:00（PST）。",
+    "note": "倒计时指向第二轮的预告截止时间，重置可能提前。第一轮是否已覆盖全部账号，仍待确认。",
+    "sourceTranslation": "第一轮重置已大范围生效。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！"
   },
   "zh-TW": {
-    "headline": "全域重置已完成",
-    "scope": "Tibo 於 12 月 20 日 06:21（台北時間）發文確認，Codex 額度已恢復至 100%。",
-    "context": "Tibo 引用先前的預告，在台北時間 12 月 20 日 08:00 的截止時間前確認重置完成。",
-    "note": "06:21 是確認貼文的發布時間。Tibo 未公布實際重置時間，也未說明涵蓋哪些方案和用量時段。",
-    "sourceTranslation": "額度恢復到 100% 了。這個週末你打算做什麼？"
+    "headline": "第二輪額度重置預告",
+    "scope": "Tibo 表示，第一輪重置已大範圍生效，第二輪最晚於台北時間 12 月 27 日 08:00 生效。",
+    "context": "Tibo 發文時是美西時間 12 月 25 日 14:49。他說的「明天下午 4 點」指美西時間 12 月 26 日 16:00（PST）。",
+    "note": "倒數計時以第二輪的預告截止時間為準，重置可能提前。第一輪是否已涵蓋所有帳號，仍待確認。",
+    "sourceTranslation": "第一輪重置已大範圍生效。第二輪最晚明天下午 4 點（PST）生效。祝大家假期愉快！"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
+    'reset-2026-12-27-global-announced': {"context":"Tibo announced a second reset by 4 p.m. PST on December 26.","note":"The deadline is December 27 at 00:00 UTC. Completion is still unconfirmed."},
+    'reset-2026-12-26-global-progress': {"context":"Tibo reported that the first reset had reached most accounts.","note":"22:49 UTC on December 25 marks the progress update. Tibo did not confirm a completion time for all accounts."},
+    'reset-2026-12-26-global-announced': {"context":"Tibo said the first reset would land before 1 p.m. PST on December 25.","note":"The announced cutoff was 21:00 UTC. At 22:49 UTC, Tibo reported that the reset had mostly propagated."},
     'reset-2026-12-20-global-confirmed': {"context":"Tibo confirmed the global Codex reset and said usage was back to 100%.","note":"December 19 at 22:21 UTC is the confirmation time. The exact reset time was not published."},
     'reset-2026-12-20-global-announced': {"context":"Tibo announced a Codex reset by 4 p.m. PST on December 19.","note":"The deadline was December 20 at 00:00 UTC. Tibo confirmed the reset on December 19 at 22:21 UTC."},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo announced that Chat and Work are coming together, starting with Pro. Plus and Business follow over the next few days.","note":"Some users reported automatic resets during the Chat and Work rollout. Others saw no refill. This timestamp records the reports, not a global completion time."},
@@ -201,6 +204,9 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
+    'reset-2026-12-27-global-announced': {"context":"Tibo 预告第二轮重置最晚于美西时间 12 月 26 日 16:00（PST）生效。","note":"北京时间 12 月 27 日 08:00 是预告截止时间，第二轮是否完成仍待确认。"},
+    'reset-2026-12-26-global-progress': {"context":"Tibo 表示，第一轮重置已大范围生效。","note":"北京时间 12 月 26 日 06:49 是进度帖的发布时间。Tibo 尚未确认全部账号都已到账。"},
+    'reset-2026-12-26-global-announced': {"context":"Tibo 最初预告，第一轮重置将在美西时间 12 月 25 日 13:00（PST）前生效。","note":"预告截止时间为北京时间 12 月 26 日 05:00。当天 06:49，Tibo 发帖称重置已大范围生效。"},
     'reset-2026-12-20-global-confirmed': {"context":"Tibo 确认全局重置已完成，Codex 额度已恢复到 100%。","note":"北京时间 06:21 是发帖确认时间，实际重置时刻未公布。"},
     'reset-2026-12-20-global-announced': {"context":"Tibo 预告美西时间 12 月 19 日下午 4 点前重置 Codex 额度。","note":"预告截止时间为北京时间 12 月 20 日 08:00。Tibo 已于当天 06:21 发帖确认重置完成。"},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本周合并 Chat 和 Work，并在跟帖中说明本轮从 Pro 开始，接下来几天陆续向 Plus 和 Business 开放。","note":"Chat 和 Work 合并期间，部分用户反馈额度自动恢复，也有用户未见重置。所列时间为本站记录时间，全量重置尚未获官方确认。"},
@@ -250,6 +256,9 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
+    'reset-2026-12-27-global-announced': {"context":"Tibo 預告第二輪重置最晚於美西時間 12 月 26 日 16:00（PST）生效。","note":"台北時間 12 月 27 日 08:00 是預告截止時間，第二輪是否完成仍待確認。"},
+    'reset-2026-12-26-global-progress': {"context":"Tibo 表示，第一輪重置已大範圍生效。","note":"台北時間 12 月 26 日 06:49 是進度貼文的發布時間。Tibo 尚未確認所有帳號的額度都已重置。"},
+    'reset-2026-12-26-global-announced': {"context":"Tibo 最初預告，第一輪重置將在美西時間 12 月 25 日 13:00（PST）前生效。","note":"預告截止時間為台北時間 12 月 26 日 05:00。當天 06:49，Tibo 發文表示重置已大範圍生效。"},
     'reset-2026-12-20-global-confirmed': {"context":"Tibo 確認全域重置已完成，Codex 額度已恢復至 100%。","note":"台北時間 06:21 是發文確認時間，實際重置時間未公布。"},
     'reset-2026-12-20-global-announced': {"context":"Tibo 預告美西時間 12 月 19 日下午 4 點前重置 Codex 額度。","note":"預告截止時間為台北時間 12 月 20 日 08:00。Tibo 已於當天 06:21 發文確認重置完成。"},
     'reset-2026-12-15-chat-work-observed': {"context":"Tibo 宣布本週合併 Chat 和 Work，並在回覆中說明這次從 Pro 開始，接下來幾天陸續開放給 Plus 和 Business。","note":"Chat 和 Work 合併期間，部分使用者回報額度自動恢復，也有使用者未見重置。所列時間為本站記錄時間，官方尚未確認所有帳號都已重置。"},

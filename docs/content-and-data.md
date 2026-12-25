@@ -97,7 +97,7 @@ CRW 是非官方、人工整理的信息站。正式记录应尽量指向公开�
 
 切换下一轮预告时保留上一轮历史。最近记录中，`eventType: "reset"`、`timeBasis: "observation"`、`outcome: "as_announced"` 的实测落地记录显示“已完成”，具体依据仍由详情说明。预计截止时间及带日号的落地静态标题从本轮消息读取 Day；完成帖未写日号时，从保留的 `previousAnnouncement` 读取，与运行时标题保持一致，不沿用旧事件的固定日号。
 
-同一帖子可以确认上一轮重置完成并预告下一轮。首页最近记录按原帖筛选时，保留上一轮的已确认全局重置。
+同一帖子可以报告上一轮重置进度并预告下一轮。首页最近记录按原帖筛选时，保留上一轮已大范围生效或已确认完成的全局重置。
 
 储备到账由站长确认时，继续使用 `kind: "banked_reset"`，设置 `status: "confirmed"`、`observationBasis: "owner_account"` 和 `resetAt: null`。首页日期栏采用本次观察记录时间 `updatedAt`，原帖发布时间另列。账号收到储备不等于使用或自动恢复用量；公开发帖时间与实际到账时刻分开。每张储备可独立归档为 `eventType: "banked"`，以确认帖时间作 `targetAt` 时使用 `timeBasis: "confirmation"`，备注说明其并非后台发放时间。
 
@@ -146,6 +146,7 @@ CRW 是非官方、人工整理的信息站。正式记录应尽量指向公开�
 允许的 `outcome`：
 
 - `unverified`：没有找到独立落地确认。
+- `mostly_propagated` 表示来源明确说明重置已大范围生效，尚未确认全部完成。进度记录用 `eventType: "reset"` 和 `timeBasis: "announcement"` 标明原帖发布时间。对应的预告保留 `scheduled` 截止时间，不能据此判断是否按时完成。
 - `as_announced`：没有发现后续修正，或原帖本身就是完成确认。
 - `revised`：时间后来被修改。
 - `cancelled`：预告后来被取消。

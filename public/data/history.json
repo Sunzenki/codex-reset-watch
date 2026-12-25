@@ -1,5 +1,65 @@
 [
   {
+    "id": "reset-2026-12-27-global-announced",
+    "targetAt": "2026-12-27T00:00:00.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "PST (UTC-8)",
+    "originalTimeText": "tomorrow by 4pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "translation": "第一轮重置已大范围生效。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postedAt": "2026-12-25T22:49:48.464Z"
+    },
+    "outcome": "unverified",
+    "note": "The deadline is December 27 at 00:00 UTC. Completion is still unconfirmed.",
+    "recordedAt": "2026-12-25T23:31:20.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "scheduled"
+  },
+  {
+    "id": "reset-2026-12-26-global-progress",
+    "targetAt": "2026-12-25T22:49:48.464Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Mostly propagated.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "translation": "第一轮重置已大范围生效。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postedAt": "2026-12-25T22:49:48.464Z"
+    },
+    "outcome": "mostly_propagated",
+    "note": "22:49 UTC on December 25 marks the progress update. Tibo did not confirm a completion time for all accounts.",
+    "recordedAt": "2026-12-25T23:31:20.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-12-26-global-announced",
+    "targetAt": "2026-12-25T21:00:00.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "PST (UTC-8)",
+    "originalTimeText": "before 1pm PST today",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "translation": "今天下午 1 点（PST）前重置。祝大家今天过得愉快！",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postedAt": "2026-12-25T19:39:35.882Z"
+    },
+    "outcome": "mostly_propagated",
+    "note": "The announced cutoff was 21:00 UTC. At 22:49 UTC, Tibo reported that the reset had mostly propagated.",
+    "recordedAt": "2026-12-25T23:31:20.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "scheduled"
+  },
+  {
     "id": "reset-2026-12-20-global-confirmed",
     "targetAt": "2026-12-19T22:21:11.938Z",
     "precision": "confirmed",

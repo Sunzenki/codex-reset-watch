@@ -1,19 +1,19 @@
 {
-  "eventId": "2026-12-20-global-reset-confirmed",
+  "eventId": "2026-12-27-global-reset-announced",
   "messages": {
     "en": {
-      "title": "Codex global reset complete",
-      "body": "Tibo confirmed on December 19 at 22:21 UTC that Codex usage was back to 100%.",
+      "title": "Second Codex reset announced",
+      "body": "Tibo says the first reset has reached most accounts. The second is due by 00:00 UTC on December 27.",
       "path": "/"
     },
     "zh-CN": {
-      "title": "Codex 全局重置已完成",
-      "body": "Tibo 于 12 月 20 日 06:21（北京时间）发帖确认，Codex 额度已恢复到 100%。",
+      "title": "第二轮额度重置预告",
+      "body": "Tibo 表示，第一轮重置已大范围生效，第二轮最晚于北京时间 12 月 27 日 08:00 生效。",
       "path": "/zh-CN/"
     },
     "zh-TW": {
-      "title": "Codex 全域重置已完成",
-      "body": "Tibo 於 12 月 20 日 06:21（台北時間）發文確認，Codex 額度已恢復至 100%。",
+      "title": "第二輪額度重置預告",
+      "body": "Tibo 表示，第一輪重置已大範圍生效，第二輪最晚於台北時間 12 月 27 日 08:00 生效。",
       "path": "/zh-TW/"
     }
   }
