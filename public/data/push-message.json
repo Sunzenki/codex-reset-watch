@@ -1,19 +1,19 @@
 {
-  "eventId": "2026-12-27-global-reset-announced",
+  "eventId": "2026-12-27-global-reset-observed",
   "messages": {
     "en": {
-      "title": "Second Codex reset announced",
-      "body": "The first reset has landed. The second is due by 00:00 UTC on December 27.",
+      "title": "Second Codex reset has landed",
+      "body": "Check Settings → Usage to see your remaining allowance.",
       "path": "/"
     },
     "zh-CN": {
-      "title": "第二轮额度重置预告",
-      "body": "第一轮重置已到账。第二轮最晚于北京时间 12 月 27 日 08:00 生效。",
+      "title": "第二轮 Codex 重置已到账",
+      "body": "打开「设置 → 用量」，查看你的剩余额度。",
       "path": "/zh-CN/"
     },
     "zh-TW": {
-      "title": "第二輪額度重置預告",
-      "body": "第一輪重置已到帳。第二輪最晚於台北時間 12 月 27 日 08:00 生效。",
+      "title": "第二輪 Codex 重置已到帳",
+      "body": "開啟「設定 → 用量」，查看你的剩餘額度。",
       "path": "/zh-TW/"
     }
   }

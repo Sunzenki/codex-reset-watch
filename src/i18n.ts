@@ -128,31 +128,32 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Second Codex reset announced",
-    "scope": "The first reset has landed. The second is due by 00:00 UTC on December 27.",
-    "context": "Tibo posted the update at 2:49 p.m. PST on December 25. The second reset is due by 4 p.m. PST on December 26.",
-    "note": "The countdown tracks the second deadline. The reset could happen earlier."
+    "headline": "Second reset has landed",
+    "scope": "We’ve seen our Codex allowance refresh. Check Settings → Usage to see your remaining allowance.",
+    "context": "Tibo posted on December 26 at 22:21 UTC and suggested allowing about 15 minutes for the reset to take effect.",
+    "note": "Both holiday resets have now landed."
   },
   "zh-CN": {
-    "headline": "第二轮额度重置预告",
-    "scope": "第一轮重置已到账。第二轮最晚于北京时间 12 月 27 日 08:00 生效。",
-    "context": "Tibo 发帖时是美西时间 12 月 25 日 14:49。他说的「明天下午 4 点」指美西时间 12 月 26 日 16:00（PST）。",
-    "note": "倒计时指向第二轮的预告截止时间，重置可能提前。",
-    "sourceTranslation": "大部分账号的额度已经恢复了。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！"
+    "headline": "第二轮重置已到账",
+    "scope": "本站已确认 Codex 额度恢复。你可以在「设置 → 用量」查看剩余额度。",
+    "context": "北京时间 12 月 27 日 06:21，Tibo 发帖宣布重置开始，随后回复说大约需要等 15 分钟。",
+    "note": "12 月 26 日和 27 日的两轮假期重置均已到账。",
+    "sourceTranslation": "是时候了。"
   },
   "zh-TW": {
-    "headline": "第二輪額度重置預告",
-    "scope": "第一輪重置已到帳。第二輪最晚於台北時間 12 月 27 日 08:00 生效。",
-    "context": "Tibo 發文時是美西時間 12 月 25 日 14:49。他說的「明天下午 4 點」指美西時間 12 月 26 日 16:00（PST）。",
-    "note": "倒數計時以第二輪的預告截止時間為準，重置可能提前。",
-    "sourceTranslation": "大部分帳號的額度已經恢復了。第二輪最晚明天下午 4 點（PST）生效。祝大家假期愉快！"
+    "headline": "第二輪重置已到帳",
+    "scope": "本站已確認 Codex 額度恢復。你可以在「設定 → 用量」查看剩餘額度。",
+    "context": "台北時間 12 月 27 日 06:21，Tibo 發文宣布開始重置，隨後回覆說大約要等 15 分鐘。",
+    "note": "12 月 26 日和 27 日的兩輪假期重置均已到帳。",
+    "sourceTranslation": "是時候了。"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
-    'reset-2026-12-27-global-announced': {"context":"Tibo announced a second reset by 4 p.m. PST on December 26.","note":"The deadline is December 27 at 00:00 UTC. Completion is still unconfirmed."},
+    'reset-2026-12-27-global-observed': {"context":"The site owner verified the second Codex reset.","note":"The time shown is when we recorded the reset. Tibo posted at 22:21 UTC on December 26 and suggested waiting about 15 minutes."},
+    'reset-2026-12-27-global-announced': {"context":"Tibo announced a second reset by 4 p.m. PST on December 26.","note":"The announced deadline was December 27 at 00:00 UTC. The site owner has since verified the reset."},
     'reset-2026-12-26-global-progress': {"context":"Tibo confirmed the first reset had landed for most accounts.","note":"Tibo posted the update at 22:49 UTC on December 25."},
     'reset-2026-12-26-global-announced': {"context":"Tibo said the first reset would land before 1 p.m. PST on December 25.","note":"The deadline was 21:00 UTC. Tibo confirmed the reset at 22:49 UTC."},
     'reset-2026-12-20-global-confirmed': {"context":"Tibo confirmed the global Codex reset and said usage was back to 100%.","note":"December 19 at 22:21 UTC is the confirmation time. The exact reset time was not published."},
@@ -204,7 +205,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
-    'reset-2026-12-27-global-announced': {"context":"Tibo 预告第二轮重置最晚于美西时间 12 月 26 日 16:00（PST）生效。","note":"北京时间 12 月 27 日 08:00 是预告截止时间，第二轮是否完成仍待确认。"},
+    'reset-2026-12-27-global-observed': {"context":"站长已确认第二轮 Codex 重置到账。","note":"上方时间为本站记录时间。Tibo 于北京时间 12 月 27 日 06:21 发帖，随后建议等约 15 分钟。"},
+    'reset-2026-12-27-global-announced': {"context":"Tibo 预告第二轮重置最晚于美西时间 12 月 26 日 16:00（PST）生效。","note":"预告截止时间为北京时间 12 月 27 日 08:00。本站已确认第二轮重置到账。"},
     'reset-2026-12-26-global-progress': {"context":"Tibo 在引用第一轮预告时说，大部分账号的额度已经恢复。","note":"北京时间 12 月 26 日 06:49，Tibo 发帖确认第一轮重置已到账。"},
     'reset-2026-12-26-global-announced': {"context":"Tibo 最初预告，第一轮重置将在美西时间 12 月 25 日 13:00（PST）前生效。","note":"预告截止时间为北京时间 12 月 26 日 05:00。当天 06:49，Tibo 确认第一轮已到账。"},
     'reset-2026-12-20-global-confirmed': {"context":"Tibo 确认全局重置已完成，Codex 额度已恢复到 100%。","note":"北京时间 06:21 是发帖确认时间，实际重置时刻未公布。"},
@@ -256,7 +258,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
-    'reset-2026-12-27-global-announced': {"context":"Tibo 預告第二輪重置最晚於美西時間 12 月 26 日 16:00（PST）生效。","note":"台北時間 12 月 27 日 08:00 是預告截止時間，第二輪是否完成仍待確認。"},
+    'reset-2026-12-27-global-observed': {"context":"站長已確認第二輪 Codex 重置到帳。","note":"上方時間為本站記錄時間。Tibo 於台北時間 12 月 27 日 06:21 發文，隨後建議等約 15 分鐘。"},
+    'reset-2026-12-27-global-announced': {"context":"Tibo 預告第二輪重置最晚於美西時間 12 月 26 日 16:00（PST）生效。","note":"預告截止時間為台北時間 12 月 27 日 08:00。本站已確認第二輪重置到帳。"},
     'reset-2026-12-26-global-progress': {"context":"Tibo 引用第一輪預告時表示，大部分帳號的額度已經恢復。","note":"台北時間 12 月 26 日 06:49，Tibo 發文確認第一輪重置已到帳。"},
     'reset-2026-12-26-global-announced': {"context":"Tibo 最初預告，第一輪重置將在美西時間 12 月 25 日 13:00（PST）前生效。","note":"預告截止時間為台北時間 12 月 26 日 05:00。當天 06:49，Tibo 確認第一輪已到帳。"},
     'reset-2026-12-20-global-confirmed': {"context":"Tibo 確認全域重置已完成，Codex 額度已恢復至 100%。","note":"台北時間 06:21 是發文確認時間，實際重置時間未公布。"},
