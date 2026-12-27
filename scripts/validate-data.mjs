@@ -14,6 +14,9 @@ function validDate(value, field, nullable = false) {
 function validAnnouncement(value, field, nullable = false) {
   if (nullable && value === null) return;
   if (!value || typeof value.source !== 'string' || typeof value.text !== 'string' || typeof value.url !== 'string') throw new Error(`${field} 缺少 source、text 或 url`);
+  if (value.sourceExcerpt !== undefined && (typeof value.sourceExcerpt !== 'string' || !value.sourceExcerpt.trim() || !value.text.includes(value.sourceExcerpt))) {
+    throw new Error(`${field}.sourceExcerpt 必须是原帖的连续原文`);
+  }
   validDate(value.postedAt, `${field}.postedAt`);
 }
 

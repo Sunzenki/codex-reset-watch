@@ -1,33 +1,20 @@
 {
-  "kind": "reset_confirmed",
+  "kind": "reset",
   "status": "confirmed",
-  "confirmationBasis": "owner_observed",
-  "headline": "Second reset has landed",
-  "resetAt": null,
-  "sourceTimezone": "UTC (X timestamp)",
-  "originalTimeText": "It is time",
-  "scope": "We’ve seen our Codex allowance refresh. Check Settings → Usage to see your remaining allowance.",
+  "deadlineConfirmed": true,
+  "headline": "Third holiday reset announced",
+  "resetAt": "2026-12-28T00:00:00.000Z",
+  "sourceTimezone": "PST (UTC-8)",
+  "originalTimeText": "Lands by 4pm PST.",
+  "scope": "Tibo says the third reset is due by 00:00 UTC on December 28.",
   "announcement": {
     "source": "Tibo (@thsottiaux) / X post",
-    "text": "It is time",
-    "translation": "是时候了。",
-    "url": "https://x.com/thsottiaux/status/2136950463580999714",
-    "postedAt": "2026-12-26T22:21:07.794Z"
+    "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+    "sourceExcerpt": "Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+    "translation": "Plus 的重置耽搁了一会儿，现在已经完成了。庆祝假期，明天再重置一次，最晚下午 4 点（PST）生效。",
+    "url": "https://x.com/thsottiaux/status/2136995950824673692",
+    "postedAt": "2026-12-27T01:21:52.798Z"
   },
-  "timingSource": {
-    "source": "Tibo (@thsottiaux) / X reply",
-    "text": "Give it 15 mins, should be all set",
-    "translation": "再等 15 分钟，应该就好了。",
-    "url": "https://x.com/thsottiaux/status/2136950577896870018",
-    "postedAt": "2026-12-26T22:21:35.049Z"
-  },
-  "previousAnnouncement": {
-    "source": "Tibo (@thsottiaux) / X post",
-    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-    "translation": "大部分账号的额度已经恢复了。第二轮最晚明天下午 4 点（PST）生效。祝大家假期愉快！",
-    "url": "https://x.com/thsottiaux/status/2136595292728484104",
-    "postedAt": "2026-12-25T22:49:48.464Z"
-  },
-  "updatedAt": "2026-12-27T01:01:15.000Z",
-  "note": "The site owner confirmed that their allowance refreshed. Tibo posted on December 26 at 22:21 UTC and suggested allowing about 15 minutes for the reset to take effect. Both holiday resets have now landed."
+  "updatedAt": "2026-12-27T01:29:21.000Z",
+  "note": "Tibo announced a reset by 4 p.m. PST on December 27. It may happen earlier."
 }

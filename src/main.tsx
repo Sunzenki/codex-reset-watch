@@ -22,7 +22,7 @@ import './guides.css';
 
 type Status = 'monitoring' | 'estimated' | 'confirmed' | 'reached' | 'superseded';
 type Outcome = 'unverified' | 'mostly_propagated' | 'as_announced' | 'revised' | 'cancelled';
-type Announcement = { source: string; text: string; translation?: string; url: string; postedAt: string };
+type Announcement = { source: string; text: string; sourceExcerpt?: string; translation?: string; url: string; postedAt: string };
 type CurrentReset = {
   confirmationBasis?: 'owner_observed'; observationBasis?: 'owner_account' | 'user_report'; kind?: 'reset' | 'banked_reset' | 'rollout_observed' | 'reset_confirmed'; status: Status; headline?: string; resetAt: string | null; sourceTimezone: string | null;
   originalTimeText: string | null; scope?: string; announcement: Announcement | null;
@@ -238,6 +238,8 @@ function CurrentPage({ locale }: { locale: Locale }) {
   const copy = ui[locale];
   const content = currentCopy[locale];
   const [data, setData] = useState<CurrentReset | null>(() => window.__CRW_BOOTSTRAP__?.current ?? null);
+  const sourceExcerpt = data?.announcement?.sourceExcerpt || content.sourceExcerpt;
+  const sourceTranslation = content.sourceTranslation || (!sourceExcerpt && data?.announcement?.translation);
   const [error, setError] = useState(false);
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
@@ -327,9 +329,9 @@ function CurrentPage({ locale }: { locale: Locale }) {
         {data.announcement ? <>
           <div className="journal-source-note">
             <Quotes size={29} weight="fill" aria-hidden="true" />
-            <p className="journal-author">{data.announcement.source.replace(' / X post', '').replace(' / X reply', '')}{content.sourceExcerpt && <> · {copy.sourceExcerptLabel}</>}</p>
-            <blockquote lang="en">{content.sourceExcerpt || data.announcement.text}</blockquote>
-            {locale !== 'en' && (content.sourceTranslation || data.announcement.translation) && <p className="journal-translation" lang={content.sourceTranslation ? localeConfig[locale].htmlLang : 'zh-CN'}>{content.sourceTranslation || data.announcement.translation}</p>}
+            <p className="journal-author">{data.announcement.source.replace(' / X post', '').replace(' / X reply', '')}{sourceExcerpt && <> · {copy.sourceExcerptLabel}</>}</p>
+            <blockquote lang="en">{sourceExcerpt || data.announcement.text}</blockquote>
+            {locale !== 'en' && sourceTranslation && <p className="journal-translation" lang={content.sourceTranslation ? localeConfig[locale].htmlLang : 'zh-CN'}>{sourceTranslation}</p>}
             <a className="journal-text-link journal-quote-link" href={data.announcement.url} target="_blank" rel="noreferrer">{journal.source}<ArrowUpRight size={17} aria-hidden="true" /></a>
           </div>
 
@@ -575,8 +577,8 @@ function HistoryItem({ record, locale }: { record: HistoryRecord; locale: Locale
       <div className="record-top"><span className={`precision ${record.precision}`}>{record.precision === 'confirmed' ? copy.precise : copy.approximate}</span><span>{result}</span></div>
       <h3>{dateTime(record.targetAt, locale, true)}</h3>
       <p className="original-time">{copy.original}: {record.originalTimeText} · {localizedSourceTimezone(record.originalTimezone, locale)}</p>
-      <p className="source-byline"><span>{copy.source}</span><strong>{record.announcement.source}</strong></p>
-      <blockquote lang="en">“{record.announcement.text}”</blockquote>
+      <p className="source-byline"><span>{record.announcement.sourceExcerpt ? copy.sourceExcerptLabel : copy.source}</span><strong>{record.announcement.source}</strong></p>
+      <blockquote lang="en">“{record.announcement.sourceExcerpt || record.announcement.text}”</blockquote>
       {localized?.context && <p>{localized.context}</p>}
       <p>{localized?.note ?? record.note}</p>
       <a href={record.announcement.url} target="_blank" rel="noreferrer">{copy.viewPost}<ArrowUpRight size={16} /></a>
