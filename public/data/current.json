@@ -1,13 +1,19 @@
 {
   "kind": "reset_confirmed",
   "status": "confirmed",
-  "confirmationBasis": "owner_observed",
   "headline": "Third reset has landed",
   "resetAt": null,
   "sourceTimezone": "PST (UTC-8)",
-  "originalTimeText": "Lands by 4pm PST.",
-  "scope": "Our Codex allowance has refreshed. Check Settings → Usage to see your remaining allowance.",
+  "originalTimeText": "At 4pm PST today",
+  "scope": "Check Settings → Usage to see your remaining allowance.",
   "announcement": {
+    "source": "Tibo (@thsottiaux) / X post",
+    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+    "translation": "今天下午 4 点（PST），有人按下了某个按钮。再过 10 到 15 分钟，全世界就会注意到。",
+    "url": "https://x.com/thsottiaux/status/2137338978378641753",
+    "postedAt": "2026-12-28T00:04:56.940Z"
+  },
+  "previousAnnouncement": {
     "source": "Tibo (@thsottiaux) / X post",
     "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
     "sourceExcerpt": "Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
@@ -15,6 +21,6 @@
     "url": "https://x.com/thsottiaux/status/2136995950824673692",
     "postedAt": "2026-12-27T01:21:52.798Z"
   },
-  "updatedAt": "2026-12-28T03:42:28.000Z",
-  "note": "The site owner verified the third Codex reset. The original post gave a deadline, not the exact reset time."
+  "updatedAt": "2026-12-28T03:50:22.000Z",
+  "note": "The third holiday reset started at 00:00 UTC on December 28. Tibo posted at 00:04 UTC and said the change would take 10 to 15 minutes to show up."
 }
