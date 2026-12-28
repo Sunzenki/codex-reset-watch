@@ -1,12 +1,12 @@
 {
-  "kind": "reset",
+  "kind": "reset_confirmed",
   "status": "confirmed",
-  "deadlineConfirmed": true,
-  "headline": "Third holiday reset announced",
-  "resetAt": "2026-12-28T00:00:00.000Z",
+  "confirmationBasis": "owner_observed",
+  "headline": "Third reset has landed",
+  "resetAt": null,
   "sourceTimezone": "PST (UTC-8)",
   "originalTimeText": "Lands by 4pm PST.",
-  "scope": "Tibo says the third reset is due by 00:00 UTC on December 28.",
+  "scope": "Our Codex allowance has refreshed. Check Settings → Usage to see your remaining allowance.",
   "announcement": {
     "source": "Tibo (@thsottiaux) / X post",
     "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
@@ -15,6 +15,6 @@
     "url": "https://x.com/thsottiaux/status/2136995950824673692",
     "postedAt": "2026-12-27T01:21:52.798Z"
   },
-  "updatedAt": "2026-12-27T01:29:21.000Z",
-  "note": "Tibo announced a reset by 4 p.m. PST on December 27. It may happen earlier."
+  "updatedAt": "2026-12-28T03:42:28.000Z",
+  "note": "The site owner verified the third Codex reset. The original post gave a deadline, not the exact reset time."
 }

@@ -1,19 +1,19 @@
 {
-  "eventId": "2026-12-28-global-reset-announced",
+  "eventId": "2026-12-28-global-reset-observed",
   "messages": {
     "en": {
-      "title": "Third holiday Codex reset announced",
-      "body": "Tibo announced another reset by 00:00 UTC on December 28 (4 p.m. PST on December 27).",
+      "title": "Third Codex reset has landed",
+      "body": "Check Settings → Usage to see your remaining allowance.",
       "path": "/"
     },
     "zh-CN": {
-      "title": "假期第三轮 Codex 重置预告",
-      "body": "Tibo 预告，最晚于北京时间 12 月 28 日 08:00 再次重置额度。",
+      "title": "第三轮 Codex 重置已到账",
+      "body": "打开「设置 → 用量」，查看你的剩余额度。",
       "path": "/zh-CN/"
     },
     "zh-TW": {
-      "title": "假期第三輪 Codex 重置預告",
-      "body": "Tibo 預告，最晚於台北時間 12 月 28 日 08:00 再次重置額度。",
+      "title": "第三輪 Codex 重置已到帳",
+      "body": "開啟「設定 → 用量」，查看你的剩餘額度。",
       "path": "/zh-TW/"
     }
   }
