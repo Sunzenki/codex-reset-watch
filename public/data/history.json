@@ -1,5 +1,46 @@
 [
   {
+    "id": "reset-2026-12-29-global-observed",
+    "targetAt": "2026-12-29T03:58:09.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "Site observation timestamp (UTC)",
+    "originalTimeText": "by 4pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "sourceExcerpt": "we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "translation": "我们本来想发布点间谍软件，不过还是按原计划来，最晚在下午 4 点（PST）重置额度。用得开心！",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "postedAt": "2026-12-28T23:03:48.171Z"
+    },
+    "outcome": "as_announced",
+    "note": "The fourth reset was observed on an account. The post announced a deadline of 00:00 UTC on December 29. The timestamp records the observation, not the exact reset time.",
+    "recordedAt": "2026-12-29T03:58:09.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "observation"
+  },
+  {
+    "id": "reset-2026-12-29-fifth-announced",
+    "targetAt": "2026-12-29T00:58:05.862Z",
+    "precision": "confirmed",
+    "originalTimezone": "Relative date from X post",
+    "originalTimeText": "tomorrow",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "translation": "@mgeorgi 我们明天还会再重置一次。",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "postedAt": "2026-12-29T00:58:05.862Z"
+    },
+    "outcome": "unverified",
+    "note": "Tibo replied at 4:58 PM PST on December 28. His “tomorrow” means December 29 in Pacific time. No time was specified.",
+    "recordedAt": "2026-12-29T03:58:09.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "announcement"
+  },
+  {
     "id": "reset-2026-12-28-global-observed",
     "targetAt": "2026-12-28T00:04:56.940Z",
     "precision": "confirmed",

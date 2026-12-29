@@ -27,7 +27,7 @@ export const ui = {
     targetZone: 'UTC', localTime: 'Your local time', countdown: 'Time until the expected reset', bankedCountdown: 'Time until the banked reset is expected to become available',
     units: { days: 'days', hours: 'hours', minutes: 'min', seconds: 'sec' },
     railStart: 'Post published', railEnd: 'Expected reset', bankedRailEnd: 'Expected availability', waitingTitle: 'Waiting for the next verified public update',
-    waitingBody: 'Until a time is announced, this site does not predict the next reset from past intervals.', reachedTitle: 'The announced time has arrived', reachedBody: 'The countdown reaching zero does not confirm that the reset has landed. CRW is waiting for a public confirmation or a clearly scoped observation.', bankedReachedHeadline: 'Expected banked-reset availability time reached', bankedReachedTitle: 'The approximate delivery time has arrived', bankedReachedBody: 'This does not confirm that the banked-reset button is available. A banked reset is an optional reset opportunity the user may choose to activate; it is not a forced system reset.', bankedPendingTitle: 'Waiting for availability confirmation', bankedPendingBody: "A banked reset can be saved for later use; receiving one does not automatically refresh usage.", untimedStatus: 'Announced · awaiting confirmation', untimedHintTitle: 'Waiting for reset confirmation', untimedHintBody: 'Tibo has announced the reset. Timing and method are still pending; completion has not been confirmed.',
+    waitingBody: 'Until a time is announced, this site does not predict the next reset from past intervals.', reachedTitle: 'The announced time has arrived', reachedBody: 'The countdown reaching zero does not confirm that the reset has landed. CRW is waiting for a public confirmation or a clearly scoped observation.', bankedReachedHeadline: 'Expected banked-reset availability time reached', bankedReachedTitle: 'The approximate delivery time has arrived', bankedReachedBody: 'This does not confirm that the banked-reset button is available. A banked reset is an optional reset opportunity the user may choose to activate; it is not a forced system reset.', bankedPendingTitle: 'Waiting for availability confirmation', bankedPendingBody: "A banked reset can be saved for later use; receiving one does not automatically refresh usage.", untimedStatus: 'Announced', untimedHintTitle: 'Waiting for reset confirmation', untimedHintBody: 'No exact time has been announced.',
     bankedReportedStatus: 'Users have received it', bankedReportedTitle: 'Users have received it', bankedReportedBody: 'Check your usage page for an available reset.', bankedReportedBasis: 'User account screenshot',
     bankedObservedTitle: 'A banked reset is now available', bankedObservedBody: 'Banked resets are saved for later use. Receiving one does not refresh usage; redeem it before the expiry shown in your account.', bankedObservationBasis: 'Verified in the reset interface',
     rolloutTimingBody: 'Check Settings → Usage for your remaining allowance and next reset time.',
@@ -63,7 +63,7 @@ export const ui = {
     targetZone: '北京时间（UTC+8）', localTime: '你的本地时间', countdown: '距离预告重置时间', bankedCountdown: '距离储备重置机会预计到账',
     units: { days: '天', hours: '时', minutes: '分', seconds: '秒' },
     railStart: '原帖发布', railEnd: '预计重置', bankedRailEnd: '预计到账', waitingTitle: '等待下一条经过核对的公开预告',
-    waitingBody: '在时间出现之前，不根据历史记录推测下一次重置。', reachedTitle: '预告时间已到，等待落地确认', reachedBody: '倒计时归零本身不能证明重置已经发生；本站将等待公开确认或范围明确的实际观察。', bankedReachedHeadline: '储备重置机会的预计到账时间已到', bankedReachedTitle: '近似到账时间已到', bankedReachedBody: '这不能证明储备重置按钮已经出现。banked reset 是用户可自行选择点击使用的重置机会，不是系统强制重置额度。', bankedPendingTitle: '等待到账确认', bankedPendingBody: "储备重置可留待使用，到账不会自动恢复用量。", untimedStatus: '已宣布 · 待确认落实', untimedHintTitle: '等待重置落地确认', untimedHintBody: 'Tibo 已宣布重置，具体时间与方式待公布，目前尚未确认落实。',
+    waitingBody: '在时间出现之前，不根据历史记录推测下一次重置。', reachedTitle: '预告时间已到，等待落地确认', reachedBody: '倒计时归零本身不能证明重置已经发生；本站将等待公开确认或范围明确的实际观察。', bankedReachedHeadline: '储备重置机会的预计到账时间已到', bankedReachedTitle: '近似到账时间已到', bankedReachedBody: '这不能证明储备重置按钮已经出现。banked reset 是用户可自行选择点击使用的重置机会，不是系统强制重置额度。', bankedPendingTitle: '等待到账确认', bankedPendingBody: "储备重置可留待使用，到账不会自动恢复用量。", untimedStatus: '已预告', untimedHintTitle: '等待重置落地确认', untimedHintBody: '具体时间尚未公布。',
     bankedReportedStatus: '已有用户收到', bankedReportedTitle: '已有用户收到', bankedReportedBody: '可在额度页面查看是否有可用的重置机会。', bankedReportedBasis: '用户到账截图',
     bankedObservedTitle: '储备重置已可使用', bankedObservedBody: '储备重置可留待使用，到账不会自动恢复用量；请在账号显示的有效期内使用。', bankedObservationBasis: '额度重置页面实测',
     rolloutTimingBody: '请在「设置 → 用量」查看剩余额度和下次恢复时间。',
@@ -99,7 +99,7 @@ export const ui = {
     targetZone: '台北時間（UTC+8）', localTime: '你的本地時間', countdown: '距離預告重置時間', bankedCountdown: '距離儲備重置機會預計到帳',
     units: { days: '天', hours: '時', minutes: '分', seconds: '秒' },
     railStart: '原帖發佈', railEnd: '預計重置', bankedRailEnd: '預計到帳', waitingTitle: '等待下一則經過核對的公開預告',
-    waitingBody: '在時間公佈之前，不根據歷史記錄推測下一次重置。', reachedTitle: '預告時間已到，等待落地確認', reachedBody: '倒數歸零本身不能證明重置已經發生；本站將等待公開確認或範圍明確的實際觀察。', bankedReachedHeadline: '儲備重置機會的預計到帳時間已到', bankedReachedTitle: '近似到帳時間已到', bankedReachedBody: '這不能證明儲備重置按鈕已經出現。banked reset 是使用者可自行選擇點擊使用的重置機會，不是系統強制重置額度。', bankedPendingTitle: '等待到帳確認', bankedPendingBody: "儲備重置可留待使用，到帳不會自動恢復用量。", untimedStatus: '已宣布 · 待確認落實', untimedHintTitle: '等待重置落地確認', untimedHintBody: 'Tibo 已宣布重置，具體時間與方式待公布，目前尚未確認落實。',
+    waitingBody: '在時間公佈之前，不根據歷史記錄推測下一次重置。', reachedTitle: '預告時間已到，等待落地確認', reachedBody: '倒數歸零本身不能證明重置已經發生；本站將等待公開確認或範圍明確的實際觀察。', bankedReachedHeadline: '儲備重置機會的預計到帳時間已到', bankedReachedTitle: '近似到帳時間已到', bankedReachedBody: '這不能證明儲備重置按鈕已經出現。banked reset 是使用者可自行選擇點擊使用的重置機會，不是系統強制重置額度。', bankedPendingTitle: '等待到帳確認', bankedPendingBody: "儲備重置可留待使用，到帳不會自動恢復用量。", untimedStatus: '已預告', untimedHintTitle: '等待重置落地確認', untimedHintBody: '具體時間尚未公布。',
     bankedReportedStatus: '已有使用者收到', bankedReportedTitle: '已有使用者收到', bankedReportedBody: '可在額度頁面查看是否有可用的重置機會。', bankedReportedBasis: '使用者到帳截圖',
     bankedObservedTitle: '儲備重置已可使用', bankedObservedBody: '儲備重置可留待使用，到帳不會自動恢復用量；請在帳戶顯示的有效期內使用。', bankedObservationBasis: '額度重置頁面實測',
     rolloutTimingBody: '請在「設定 → 用量」查看剩餘額度和下次恢復時間。',
@@ -128,30 +128,32 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Third reset has landed",
-    "scope": "Check Settings → Usage to see your remaining allowance.",
-    "context": "The third holiday reset started at 00:00 UTC on December 28.",
-    "note": "Tibo posted at 00:04 UTC and said the change would take 10 to 15 minutes to show up."
+    "headline": "Fifth holiday reset announced",
+    "scope": "The fourth reset has landed. Tibo says another is coming on December 29, Pacific time.",
+    "context": "Tibo replied at 4:58 PM PST on December 28. His “tomorrow” means December 29 in Pacific time.",
+    "note": "The 4 PM deadline applied to the fourth reset only."
   },
   "zh-CN": {
-    "headline": "第三轮重置已到账",
-    "scope": "打开「设置 → 用量」，查看你的剩余额度。",
-    "context": "第三轮假期重置于北京时间 12 月 28 日 08:00 开始。",
-    "note": "Tibo 在 08:04 发帖说，约需 10 到 15 分钟才能看到额度变化。",
-    "sourceTranslation": "今天下午 4 点（PST），有人按下了某个按钮。再过 10 到 15 分钟，全世界就会注意到。"
+    "headline": "假期第五轮重置预告",
+    "scope": "第四轮已到账。Tibo 预告将再次重置，预计在北京时间 12 月 29 日下午至 30 日下午之间。",
+    "context": "北京时间 12 月 29 日 08:58，Tibo 在回复中说“明天还会再重置一次”。",
+    "note": "按发帖时的美西日期换算，“明天”对应北京时间 12 月 29 日 16:00 至 30 日 16:00。Tibo 没有说明具体几点重置。",
+    "sourceTranslation": "@mgeorgi 我们明天还会再重置一次。"
   },
   "zh-TW": {
-    "headline": "第三輪重置已到帳",
-    "scope": "開啟「設定 → 用量」，查看你的剩餘額度。",
-    "context": "第三輪假期重置於台北時間 12 月 28 日 08:00 開始。",
-    "note": "Tibo 在 08:04 發文說，約需 10 到 15 分鐘才能看到額度變化。",
-    "sourceTranslation": "今天下午 4 點（PST），有人按下了某個按鈕。再過 10 到 15 分鐘，全世界就會注意到。"
+    "headline": "假期第五輪重置預告",
+    "scope": "第四輪已到帳。Tibo 預告將再次重置，預計在台北時間 12 月 29 日下午至 30 日下午之間。",
+    "context": "台北時間 12 月 29 日 08:58，Tibo 在回覆中說「明天還會再重置一次」。",
+    "note": "按發文時的美西日期換算，「明天」對應台北時間 12 月 29 日 16:00 至 30 日 16:00。Tibo 沒有說明具體幾點重置。",
+    "sourceTranslation": "@mgeorgi 我們明天還會再重置一次。"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
+    'reset-2026-12-29-global-observed': {"context":"The fourth holiday reset has landed. Tibo had announced it for 00:00 UTC on December 29 at the latest.","note":"The time shown is when the fourth reset was recorded. The exact reset time is unknown."},
+    'reset-2026-12-29-fifth-announced': {"context":"Tibo announced a fifth holiday reset in a reply.","note":"His “tomorrow” means December 29, Pacific time. No hour was given."},
     'reset-2026-12-28-global-observed': {"context":"The third holiday reset started at 00:00 UTC on December 28.","note":"Tibo posted at 00:04 UTC and said the change would take 10 to 15 minutes to show up."},
     'reset-2026-12-28-global-announced': {"context":"Tibo announced a reset by 4 p.m. PST on December 27.","note":"The deadline was 00:00 UTC on December 28. Tibo posted an update at 00:04 UTC."},
     'reset-2026-12-27-global-observed': {"context":"The site owner verified the second Codex reset.","note":"The time shown is when we recorded the reset. Tibo posted at 22:21 UTC on December 26 and suggested waiting about 15 minutes."},
@@ -207,6 +209,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
+    'reset-2026-12-29-global-observed': {"context":"Tibo 预告第四轮最晚于北京时间 12 月 29 日 08:00 生效。","note":"第四轮已到账。上方时间为记录时间，实际到账时刻未知。"},
+    'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回复中预告了第五轮重置。","note":"第五轮预计在北京时间 12 月 29 日下午至 30 日下午之间，具体时间尚未公布。"},
     'reset-2026-12-28-global-observed': {"context":"第三轮假期重置于北京时间 12 月 28 日 08:00 开始。","note":"Tibo 在 08:04 发帖说，约需 10 到 15 分钟才能看到额度变化。"},
     'reset-2026-12-28-global-announced': {"context":"Tibo 预告，美西时间 12 月 27 日下午 4 点（PST）前再重置一次。","note":"预告截止时间为北京时间 12 月 28 日 08:00。Tibo 于 08:04 发帖说明了重置进度。"},
     'reset-2026-12-27-global-observed': {"context":"站长已确认第二轮 Codex 重置到账。","note":"上方时间为本站记录时间。Tibo 于北京时间 12 月 27 日 06:21 发帖，随后建议等约 15 分钟。"},
@@ -262,6 +266,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
+    'reset-2026-12-29-global-observed': {"context":"Tibo 預告第四輪最晚於台北時間 12 月 29 日 08:00 生效。","note":"第四輪已到帳。上方時間為記錄時間，實際到帳時刻未知。"},
+    'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回覆中預告了第五輪重置。","note":"第五輪預計在台北時間 12 月 29 日下午至 30 日下午之間，具體時間尚未公布。"},
     'reset-2026-12-28-global-observed': {"context":"第三輪假期重置於台北時間 12 月 28 日 08:00 開始。","note":"Tibo 在 08:04 發文說，約需 10 到 15 分鐘才能看到額度變化。"},
     'reset-2026-12-28-global-announced': {"context":"Tibo 預告，美西時間 12 月 27 日下午 4 點（PST）前再重置一次。","note":"預告截止時間為台北時間 12 月 28 日 08:00。Tibo 於 08:04 發文說明了重置進度。"},
     'reset-2026-12-27-global-observed': {"context":"站長已確認第二輪 Codex 重置到帳。","note":"上方時間為本站記錄時間。Tibo 於台北時間 12 月 27 日 06:21 發文，隨後建議等約 15 分鐘。"},
