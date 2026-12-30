@@ -1,19 +1,19 @@
 {
-  "eventId": "2026-12-29-fifth-reset-announced",
+  "eventId": "2026-12-30-fifth-reset-observed",
   "messages": {
     "en": {
-      "title": "Fifth Codex reset announced",
-      "body": "Tibo says another reset is coming on December 29, Pacific time. No hour was given.",
+      "title": "Fifth Codex reset has landed",
+      "body": "Check Settings → Usage to see your remaining allowance.",
       "path": "/"
     },
     "zh-CN": {
-      "title": "第五轮 Codex 重置预告",
-      "body": "预计在北京时间 12 月 29 日下午至 30 日下午之间重置，具体时间尚未公布。",
+      "title": "第五轮 Codex 重置已到账",
+      "body": "打开「设置 → 用量」，查看你的剩余额度。",
       "path": "/zh-CN/"
     },
     "zh-TW": {
-      "title": "第五輪 Codex 重置預告",
-      "body": "預計在台北時間 12 月 29 日下午至 30 日下午之間重置，具體時間尚未公布。",
+      "title": "第五輪 Codex 重置已到帳",
+      "body": "開啟「設定 → 用量」，查看你的剩餘額度。",
       "path": "/zh-TW/"
     }
   }

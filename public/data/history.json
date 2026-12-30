@@ -1,5 +1,25 @@
 [
   {
+    "id": "reset-2026-12-30-fifth-observed",
+    "targetAt": "2026-12-30T03:51:33.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "Site observation timestamp (UTC)",
+    "originalTimeText": "by 6pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "translation": "好，重置开始了，预计下午 6 点（PST）前生效。这是近期最后一次了，好好利用这次机会。祝大家假期愉快！",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "postedAt": "2026-12-30T01:37:03.827Z"
+    },
+    "outcome": "as_announced",
+    "note": "At 01:37 UTC on December 30, Tibo said the reset was underway and expected it to reach users by 02:00 UTC. The reset was observed on an account. The exact time it took effect is unknown.",
+    "recordedAt": "2026-12-30T03:51:33.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "observation"
+  },
+  {
     "id": "reset-2026-12-29-global-observed",
     "targetAt": "2026-12-29T03:58:09.000Z",
     "precision": "confirmed",
@@ -33,8 +53,8 @@
       "url": "https://x.com/thsottiaux/status/2137714741552595054",
       "postedAt": "2026-12-29T00:58:05.862Z"
     },
-    "outcome": "unverified",
-    "note": "Tibo replied at 4:58 PM PST on December 28. His “tomorrow” means December 29 in Pacific time. No time was specified.",
+    "outcome": "as_announced",
+    "note": "The fifth reset has since landed. Tibo posted the rollout update on December 30 at 01:37 UTC.",
     "recordedAt": "2026-12-29T03:58:09.000Z",
     "eventType": "announcement",
     "resetType": "reset",

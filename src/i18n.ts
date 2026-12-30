@@ -128,32 +128,33 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Fifth holiday reset announced",
-    "scope": "The fourth reset has landed. Tibo says another is coming on December 29, Pacific time.",
-    "context": "Tibo replied at 4:58 PM PST on December 28. His “tomorrow” means December 29 in Pacific time.",
-    "note": "The 4 PM deadline applied to the fourth reset only."
+    "headline": "Fifth holiday reset has landed",
+    "scope": "Tibo says this is the last reset for a while.",
+    "context": "At 01:37 UTC on December 30, Tibo said the reset was underway and expected it to reach users by 02:00 UTC.",
+    "note": "Check Settings → Usage to see your remaining allowance."
   },
   "zh-CN": {
-    "headline": "假期第五轮重置预告",
-    "scope": "第四轮已到账。Tibo 预告将再次重置，预计在北京时间 12 月 29 日下午至 30 日下午之间。",
-    "context": "北京时间 12 月 29 日 08:58，Tibo 在回复中说“明天还会再重置一次”。",
-    "note": "按发帖时的美西日期换算，“明天”对应北京时间 12 月 29 日 16:00 至 30 日 16:00。Tibo 没有说明具体几点重置。",
-    "sourceTranslation": "@mgeorgi 我们明天还会再重置一次。"
+    "headline": "第五轮重置已到账",
+    "scope": "Tibo 说，这是近期最后一次重置。",
+    "context": "北京时间 12 月 30 日 09:37，Tibo 发帖说重置已经开始，预计 10:00 前生效。",
+    "note": "打开「设置 → 用量」，查看你的剩余额度。",
+    "sourceTranslation": "好，重置开始了，预计下午 6 点（PST）前生效。这是近期最后一次了，好好利用这次机会。祝大家假期愉快！"
   },
   "zh-TW": {
-    "headline": "假期第五輪重置預告",
-    "scope": "第四輪已到帳。Tibo 預告將再次重置，預計在台北時間 12 月 29 日下午至 30 日下午之間。",
-    "context": "台北時間 12 月 29 日 08:58，Tibo 在回覆中說「明天還會再重置一次」。",
-    "note": "按發文時的美西日期換算，「明天」對應台北時間 12 月 29 日 16:00 至 30 日 16:00。Tibo 沒有說明具體幾點重置。",
-    "sourceTranslation": "@mgeorgi 我們明天還會再重置一次。"
+    "headline": "第五輪重置已到帳",
+    "scope": "Tibo 說，這是近期最後一次重置。",
+    "context": "台北時間 12 月 30 日 09:37，Tibo 發文說重置已經開始，預計 10:00 前生效。",
+    "note": "開啟「設定 → 用量」，查看你的剩餘額度。",
+    "sourceTranslation": "好，重置開始了，預計下午 6 點（PST）前生效。這是近期最後一次了，好好把握這次機會。祝大家假期愉快！"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
+    'reset-2026-12-30-fifth-observed': {"context":"At 01:37 UTC on December 30, Tibo said the reset was underway and expected it to reach users by 02:00 UTC.","note":"The fifth reset has landed. The time shown is when we recorded it."},
     'reset-2026-12-29-global-observed': {"context":"The fourth holiday reset has landed. Tibo had announced it for 00:00 UTC on December 29 at the latest.","note":"The time shown is when the fourth reset was recorded. The exact reset time is unknown."},
-    'reset-2026-12-29-fifth-announced': {"context":"Tibo announced a fifth holiday reset in a reply.","note":"His “tomorrow” means December 29, Pacific time. No hour was given."},
+    'reset-2026-12-29-fifth-announced': {"context":"Tibo announced a fifth holiday reset in a reply.","note":"The fifth reset has since landed. Tibo posted the rollout update on December 30 at 01:37 UTC."},
     'reset-2026-12-28-global-observed': {"context":"The third holiday reset started at 00:00 UTC on December 28.","note":"Tibo posted at 00:04 UTC and said the change would take 10 to 15 minutes to show up."},
     'reset-2026-12-28-global-announced': {"context":"Tibo announced a reset by 4 p.m. PST on December 27.","note":"The deadline was 00:00 UTC on December 28. Tibo posted an update at 00:04 UTC."},
     'reset-2026-12-27-global-observed': {"context":"The site owner verified the second Codex reset.","note":"The time shown is when we recorded the reset. Tibo posted at 22:21 UTC on December 26 and suggested waiting about 15 minutes."},
@@ -209,8 +210,9 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
+    'reset-2026-12-30-fifth-observed': {"context":"北京时间 12 月 30 日 09:37，Tibo 发帖说重置已经开始，预计 10:00 前生效。","note":"第五轮已到账。上方时间为本站记录时间。"},
     'reset-2026-12-29-global-observed': {"context":"Tibo 预告第四轮最晚于北京时间 12 月 29 日 08:00 生效。","note":"第四轮已到账。上方时间为记录时间，实际到账时刻未知。"},
-    'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回复中预告了第五轮重置。","note":"第五轮预计在北京时间 12 月 29 日下午至 30 日下午之间，具体时间尚未公布。"},
+    'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回复中预告了第五轮重置。","note":"第五轮已到账。Tibo 于北京时间 12 月 30 日 09:37 发帖说明重置进度。"},
     'reset-2026-12-28-global-observed': {"context":"第三轮假期重置于北京时间 12 月 28 日 08:00 开始。","note":"Tibo 在 08:04 发帖说，约需 10 到 15 分钟才能看到额度变化。"},
     'reset-2026-12-28-global-announced': {"context":"Tibo 预告，美西时间 12 月 27 日下午 4 点（PST）前再重置一次。","note":"预告截止时间为北京时间 12 月 28 日 08:00。Tibo 于 08:04 发帖说明了重置进度。"},
     'reset-2026-12-27-global-observed': {"context":"站长已确认第二轮 Codex 重置到账。","note":"上方时间为本站记录时间。Tibo 于北京时间 12 月 27 日 06:21 发帖，随后建议等约 15 分钟。"},
@@ -266,8 +268,9 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
+    'reset-2026-12-30-fifth-observed': {"context":"台北時間 12 月 30 日 09:37，Tibo 發文說重置已經開始，預計 10:00 前生效。","note":"第五輪已到帳。上方時間為本站記錄時間。"},
     'reset-2026-12-29-global-observed': {"context":"Tibo 預告第四輪最晚於台北時間 12 月 29 日 08:00 生效。","note":"第四輪已到帳。上方時間為記錄時間，實際到帳時刻未知。"},
-    'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回覆中預告了第五輪重置。","note":"第五輪預計在台北時間 12 月 29 日下午至 30 日下午之間，具體時間尚未公布。"},
+    'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回覆中預告了第五輪重置。","note":"第五輪已到帳。Tibo 於台北時間 12 月 30 日 09:37 發文說明重置進度。"},
     'reset-2026-12-28-global-observed': {"context":"第三輪假期重置於台北時間 12 月 28 日 08:00 開始。","note":"Tibo 在 08:04 發文說，約需 10 到 15 分鐘才能看到額度變化。"},
     'reset-2026-12-28-global-announced': {"context":"Tibo 預告，美西時間 12 月 27 日下午 4 點（PST）前再重置一次。","note":"預告截止時間為台北時間 12 月 28 日 08:00。Tibo 於 08:04 發文說明了重置進度。"},
     'reset-2026-12-27-global-observed': {"context":"站長已確認第二輪 Codex 重置到帳。","note":"上方時間為本站記錄時間。Tibo 於台北時間 12 月 27 日 06:21 發文，隨後建議等約 15 分鐘。"},
