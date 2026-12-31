@@ -1,26 +1,26 @@
 {
-  "kind": "reset_confirmed",
-  "status": "confirmed",
-  "confirmationBasis": "owner_observed",
-  "headline": "Fifth holiday reset has landed",
+  "kind": "reset",
+  "status": "monitoring",
+  "headline": "Sixth holiday reset announced",
   "resetAt": null,
-  "sourceTimezone": "PST (UTC-8)",
-  "originalTimeText": "by 6pm PST",
-  "scope": "Tibo says this is the last reset for a while.",
+  "sourceTimezone": "Relative date from X post",
+  "originalTimeText": "Tomorrow = Reset",
+  "scope": "Tibo has scheduled another Codex reset for December 31, Pacific time.",
   "announcement": {
     "source": "Tibo (@thsottiaux) / X post",
-    "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
-    "translation": "好，重置开始了，预计下午 6 点（PST）前生效。这是近期最后一次了，好好利用这次机会。祝大家假期愉快！",
-    "url": "https://x.com/thsottiaux/status/2138086935554113935",
-    "postedAt": "2026-12-30T01:37:03.827Z"
+    "text": "at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+    "sourceExcerpt": "I had already scheduled another one. See you tomorrow.",
+    "translation": "宣布今年最后一次重置时，我就已经安排好了下一次。明天见。",
+    "url": "https://x.com/thsottiaux/status/2138488687654748540",
+    "postedAt": "2026-12-31T04:13:28.992Z"
   },
-  "previousAnnouncement": {
+  "timingSource": {
     "source": "Tibo (@thsottiaux) / X reply",
-    "text": "@mgeorgi We will reset again tomorrow",
-    "translation": "@mgeorgi 我们明天还会再重置一次。",
-    "url": "https://x.com/thsottiaux/status/2137714741552595054",
-    "postedAt": "2026-12-29T00:58:05.862Z"
+    "text": "@Cowsep Tomorrow = Reset",
+    "translation": "@Cowsep 明天就重置。",
+    "url": "https://x.com/thsottiaux/status/2138509638547222619",
+    "postedAt": "2026-12-31T05:36:44.074Z"
   },
-  "updatedAt": "2026-12-30T03:51:33.000Z",
-  "note": "At 01:37 UTC on December 30, Tibo said the reset was underway and expected it to reach users by 02:00 UTC. The reset was observed on an account. The exact time it took effect is unknown."
+  "updatedAt": "2026-12-31T06:45:26.000Z",
+  "note": "The post and reply were both published on December 30 PST. Interpreting “tomorrow” in Pacific time gives December 31. No reset hour was announced."
 }

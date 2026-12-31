@@ -1,5 +1,33 @@
 [
   {
+    "id": "reset-2026-12-31-sixth-announced",
+    "targetAt": "2026-12-31T04:13:28.992Z",
+    "precision": "confirmed",
+    "originalTimezone": "Relative date from X post",
+    "originalTimeText": "Tomorrow = Reset",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "sourceExcerpt": "I had already scheduled another one. See you tomorrow.",
+      "translation": "宣布今年最后一次重置时，我就已经安排好了下一次。明天见。",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postedAt": "2026-12-31T04:13:28.992Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "@Cowsep Tomorrow = Reset",
+      "translation": "@Cowsep 明天就重置。",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "postedAt": "2026-12-31T05:36:44.074Z"
+    },
+    "outcome": "unverified",
+    "note": "The time shown is when Tibo posted the announcement. The post and reply were both published on December 30 PST. Interpreting “tomorrow” in Pacific time gives December 31. No reset hour was announced.",
+    "recordedAt": "2026-12-31T06:45:26.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "announcement"
+  },
+  {
     "id": "reset-2026-12-30-fifth-observed",
     "targetAt": "2026-12-30T03:51:33.000Z",
     "precision": "confirmed",
