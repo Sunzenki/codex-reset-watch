@@ -33,7 +33,7 @@ export const ui = {
     rolloutTimingBody: 'Check Settings → Usage for your remaining allowance and next reset time.',
     ownerResetTitle: 'Verified in practice', ownerResetBody: 'The exact reset time is unknown. This observation does not confirm completion across every account.', resetConfirmedTitle: 'This reset has been publicly confirmed', resetConfirmedBody: 'The timestamp above is the public confirmation time. The exact completion time was not provided.',
     factOriginal: 'Original wording', factZone: 'Source time zone', factAnnouncementPacific: 'Announcement time · Pacific', factTiming: 'Timing basis', factConfirmation: 'Confirmation basis', confirmationPostTime: 'Post published', factObservation: 'Verification basis', factUpdated: 'Site updated',
-    sourceLabel: 'Source & context', sourceExcerptLabel: 'Post excerpt', evidenceTitle: 'What this is based on', source: 'Source', viewPost: 'View announcement', viewTimingPost: 'View timing reply', postedAt: 'Posted',
+    sourceLabel: 'Source & context', sourceExcerptLabel: 'Post excerpt', evidenceTitle: 'What this is based on', source: 'Source', viewPost: 'View announcement', viewTimingPost: 'View timing post', postedAt: 'Posted',
     methodLabel: 'Methodology', methodTitle: 'How this tracker works', methodIntro: 'A small, source-first tracker designed to keep estimates, conversions, and confirmed outcomes clearly separated.',
     methodSourceTitle: 'Source-first records', methodSourceBody: 'Each record links to its public source. Quotes keep their original language; later corrections are recorded separately.',
     methodTimeTitle: 'Consistent time conversion', methodTimeBody: 'Chinese pages show UTC+8, while English pages show UTC, making timestamps easier to compare.',
@@ -69,7 +69,7 @@ export const ui = {
     rolloutTimingBody: '请在「设置 → 用量」查看剩余额度和下次恢复时间。',
     ownerResetTitle: '已实测验证', ownerResetBody: '具体重置时刻未知；此观察不代表所有账号均已完成。', resetConfirmedTitle: '本轮重置已公开确认', resetConfirmedBody: '上方时间为公开确认帖的发布时间，实际完成时刻未单独公布。',
     factOriginal: '原帖措辞', factZone: '原始时区', factAnnouncementPacific: '公告发布时间 · 太平洋时间', factTiming: '时间依据', factConfirmation: '确认依据', confirmationPostTime: '原帖发布', factObservation: '到账依据', factUpdated: '本站更新',
-    sourceLabel: 'Source & context', sourceExcerptLabel: '原帖节选', evidenceTitle: '信息依据', source: '来源', viewPost: '查看公告原帖', viewTimingPost: '查看时间回复', postedAt: '发布于',
+    sourceLabel: 'Source & context', sourceExcerptLabel: '原帖节选', evidenceTitle: '信息依据', source: '来源', viewPost: '查看公告原帖', viewTimingPost: '查看时间预告', postedAt: '发布于',
     methodLabel: 'Methodology', methodTitle: '本站如何整理信息', methodIntro: '这是一个以来源为先的小型记录站，明确区分预估时间、时区换算和已经确认的结果。',
     methodSourceTitle: '保留公开来源', methodSourceBody: '每条记录附公开原帖，引文保留原语言；后续更正另行记录。',
     methodTimeTitle: '统一换算时间', methodTimeBody: '中文页面统一显示 UTC+8，英文页面显示 UTC，方便核对时间。',
@@ -105,7 +105,7 @@ export const ui = {
     rolloutTimingBody: '請在「設定 → 用量」查看剩餘額度和下次恢復時間。',
     ownerResetTitle: '已實測驗證', ownerResetBody: '具體重置時間未知；此觀察不代表所有帳戶均已完成。', resetConfirmedTitle: '本輪重置已公開確認', resetConfirmedBody: '上方時間為公開確認帖的發佈時間，實際完成時間未單獨公佈。',
     factOriginal: '原帖措辭', factZone: '原始時區', factAnnouncementPacific: '公告發佈時間 · 太平洋時間', factTiming: '時間依據', factConfirmation: '確認依據', confirmationPostTime: '原帖發佈', factObservation: '到帳依據', factUpdated: '本站更新',
-    sourceLabel: 'Source & context', sourceExcerptLabel: '原帖節錄', evidenceTitle: '資訊依據', source: '來源', viewPost: '查看公告原帖', viewTimingPost: '查看時間回覆', postedAt: '發佈於',
+    sourceLabel: 'Source & context', sourceExcerptLabel: '原帖節錄', evidenceTitle: '資訊依據', source: '來源', viewPost: '查看公告原帖', viewTimingPost: '查看時間預告', postedAt: '發佈於',
     methodLabel: 'Methodology', methodTitle: '本站如何整理資訊', methodIntro: '這是一個以來源為先的小型記錄站，明確區分預估時間、時區換算與已確認的結果。',
     methodSourceTitle: '保留公開來源', methodSourceBody: '每筆記錄附公開原帖，引文保留原語言；後續更正另行記錄。',
     methodTimeTitle: '統一換算時間', methodTimeBody: '中文頁面統一顯示 UTC+8，英文頁面顯示 UTC，方便核對時間。',
@@ -128,31 +128,32 @@ export const ui = {
 
 export const currentCopy: Record<Locale, { headline: string; scope: string; context: string; note: string; sourceExcerpt?: string; sourceTranslation?: string }> = {
   "en": {
-    "headline": "Sixth holiday reset announced",
-    "scope": "Tibo has scheduled another Codex reset for December 31, Pacific time.",
-    "context": "Tibo said he had already scheduled another reset when he announced the “last” one of the year. At 05:36 UTC, he replied “Tomorrow = Reset” to Cowsep.",
-    "note": "It was still December 30 in Pacific time. His “tomorrow” runs from 08:00 UTC on December 31, 2026 to 08:00 UTC on January 1, 2027."
+    "headline": "Sixth holiday reset has landed",
+    "scope": "Happy New Year! Your Codex usage limits have been fully reset.",
+    "context": "Tibo scheduled the reset for 01:00 UTC on January 1, 2027 and confirmed it in his New Year’s post at 01:10 UTC.",
+    "note": "Check Settings → Usage to see your remaining allowance."
   },
   "zh-CN": {
-    "headline": "假期第六轮重置预告",
-    "scope": "Tibo 预告将再次重置，预计在北京时间 12 月 31 日下午至 1 月 1 日下午之间。",
-    "context": "Tibo 说，宣布“今年最后一次重置”时，他就已经安排好了下一次。北京时间 12 月 31 日 13:36，他又回复了 Cowsep 一句“Tomorrow = Reset”。",
-    "note": "按发帖时的美西日期换算，“明天”对应北京时间 2026 年 12 月 31 日 16:00 至 2027 年 1 月 1 日 16:00。",
-    "sourceTranslation": "我已经安排好了下一次。明天见。"
+    "headline": "第六轮重置已到账",
+    "scope": "新年快乐！Codex 使用额度已全部恢复。",
+    "context": "Tibo 预告的重置时间是北京时间 2027 年 1 月 1 日 09:00。09:10，他在新年贺帖中确认额度已重置。",
+    "note": "打开「设置 → 用量」，查看你的剩余额度。",
+    "sourceTranslation": "额度全部重置，祝大家新年开个好头！"
   },
   "zh-TW": {
-    "headline": "假期第六輪重置預告",
-    "scope": "Tibo 預告將再次重置，預計在台北時間 12 月 31 日下午至 1 月 1 日下午之間。",
-    "context": "Tibo 說，宣布「今年最後一次重置」時，他就已經安排好了下一次。台北時間 12 月 31 日 13:36，他又回覆 Cowsep「Tomorrow = Reset」。",
-    "note": "按發文時的美西日期換算，「明天」對應台北時間 2026 年 12 月 31 日 16:00 至 2027 年 1 月 1 日 16:00。",
-    "sourceTranslation": "我已經安排好了下一次。明天見。"
+    "headline": "第六輪重置已到帳",
+    "scope": "新年快樂！Codex 使用額度已全部恢復。",
+    "context": "Tibo 預告的重置時間是台北時間 2027 年 1 月 1 日 09:00。09:10，他在新年賀文中確認額度已重置。",
+    "note": "開啟「設定 → 用量」，查看你的剩餘額度。",
+    "sourceTranslation": "額度全部重置，祝大家新年有個好開始！"
   }
 };
 
 type RecordCopy = { context: string; note: string };
 export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
   en: {
-    'reset-2026-12-31-sixth-announced': {"context":"Tibo announced another reset and later replied “Tomorrow = Reset” at 05:36 UTC.","note":"The sixth holiday reset is expected on December 31, Pacific time. The exact time is unknown."},
+    'reset-2027-01-01-sixth-confirmed': {"context":"Tibo had scheduled the reset for 01:00 UTC on January 1.","note":"The sixth reset has landed. The time shown is when Tibo posted the confirmation."},
+    'reset-2026-12-31-sixth-announced': {"context":"Tibo announced another reset and later replied “Tomorrow = Reset” at 05:36 UTC.","note":"Tibo confirmed the sixth reset on January 1, 2027 at 01:10 UTC."},
     'reset-2026-12-30-fifth-observed': {"context":"At 01:37 UTC on December 30, Tibo said the reset was underway and expected it to reach users by 02:00 UTC.","note":"The fifth reset has landed. The time shown is when we recorded it."},
     'reset-2026-12-29-global-observed': {"context":"The fourth holiday reset has landed. Tibo had announced it for 00:00 UTC on December 29 at the latest.","note":"The time shown is when the fourth reset was recorded. The exact reset time is unknown."},
     'reset-2026-12-29-fifth-announced': {"context":"Tibo announced a fifth holiday reset in a reply.","note":"The fifth reset has since landed. Tibo posted the rollout update on December 30 at 01:37 UTC."},
@@ -211,7 +212,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: 'A banked reset had been added to every account.', note: 'Users needed to claim this banked reset on desktop or web to restore weekly usage. The post timestamp is used.' },
   },
   'zh-CN': {
-    'reset-2026-12-31-sixth-announced': {"context":"Tibo 发帖说已安排下一次重置，随后在北京时间 13:36 回复“Tomorrow = Reset”。","note":"第六轮预计在北京时间 12 月 31 日下午至 1 月 1 日下午之间，具体时间尚未公布。"},
+    'reset-2027-01-01-sixth-confirmed': {"context":"Tibo 此前预告的重置时间是北京时间 1 月 1 日 09:00。","note":"第六轮已到账。上方时间为 Tibo 发布确认帖的时间。"},
+    'reset-2026-12-31-sixth-announced': {"context":"Tibo 发帖说已安排下一次重置，随后在北京时间 13:36 回复“Tomorrow = Reset”。","note":"第六轮已到账。Tibo 于北京时间 2027 年 1 月 1 日 09:10 发帖确认。"},
     'reset-2026-12-30-fifth-observed': {"context":"北京时间 12 月 30 日 09:37，Tibo 发帖说重置已经开始，预计 10:00 前生效。","note":"第五轮已到账。上方时间为本站记录时间。"},
     'reset-2026-12-29-global-observed': {"context":"Tibo 预告第四轮最晚于北京时间 12 月 29 日 08:00 生效。","note":"第四轮已到账。上方时间为记录时间，实际到账时刻未知。"},
     'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回复中预告了第五轮重置。","note":"第五轮已到账。Tibo 于北京时间 12 月 30 日 09:37 发帖说明重置进度。"},
@@ -270,7 +272,8 @@ export const historyCopy: Record<Locale, Record<string, RecordCopy>> = {
     'reset-2026-07-14-banked': { context: '为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。', note: '这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。' },
   },
   'zh-TW': {
-    'reset-2026-12-31-sixth-announced': {"context":"Tibo 發文表示已安排下一次重置，隨後在台北時間 13:36 回覆「Tomorrow = Reset」。","note":"第六輪預計在台北時間 12 月 31 日下午至 1 月 1 日下午之間，具體時間尚未公布。"},
+    'reset-2027-01-01-sixth-confirmed': {"context":"Tibo 先前預告的重置時間是台北時間 1 月 1 日 09:00。","note":"第六輪已到帳。上方時間為 Tibo 發文確認的時間。"},
+    'reset-2026-12-31-sixth-announced': {"context":"Tibo 發文表示已安排下一次重置，隨後在台北時間 13:36 回覆「Tomorrow = Reset」。","note":"第六輪已到帳。Tibo 於台北時間 2027 年 1 月 1 日 09:10 發文確認。"},
     'reset-2026-12-30-fifth-observed': {"context":"台北時間 12 月 30 日 09:37，Tibo 發文說重置已經開始，預計 10:00 前生效。","note":"第五輪已到帳。上方時間為本站記錄時間。"},
     'reset-2026-12-29-global-observed': {"context":"Tibo 預告第四輪最晚於台北時間 12 月 29 日 08:00 生效。","note":"第四輪已到帳。上方時間為記錄時間，實際到帳時刻未知。"},
     'reset-2026-12-29-fifth-announced': {"context":"Tibo 在回覆中預告了第五輪重置。","note":"第五輪已到帳。Tibo 於台北時間 12 月 30 日 09:37 發文說明重置進度。"},

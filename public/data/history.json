@@ -1,5 +1,34 @@
 [
   {
+    "id": "reset-2027-01-01-sixth-confirmed",
+    "targetAt": "2027-01-01T01:10:43.266Z",
+    "announcedTargetAt": "2027-01-01T01:00:00.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "PST (UTC-8)",
+    "originalTimeText": "5pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "sourceExcerpt": "Enjoy a full usage reset to start the year in style.",
+      "translation": "欧洲和亚洲的朋友们，新年快乐！世界其他地方也快跨年了。祝大家的 2027 年精彩纷呈！额度全部重置，祝大家新年开个好头！",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "postedAt": "2027-01-01T01:10:43.266Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "5pm PST",
+      "translation": "太平洋标准时间下午 5 点。",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "postedAt": "2026-12-31T22:10:14.680Z"
+    },
+    "outcome": "as_announced",
+    "note": "Tibo quoted his 5pm PST announcement (01:00 UTC on January 1) and confirmed a full usage reset at 01:10 UTC. The exact time the reset took effect is unknown.",
+    "recordedAt": "2027-01-01T03:28:53.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
     "id": "reset-2026-12-31-sixth-announced",
     "targetAt": "2026-12-31T04:13:28.992Z",
     "precision": "confirmed",
@@ -20,8 +49,8 @@
       "url": "https://x.com/thsottiaux/status/2138509638547222619",
       "postedAt": "2026-12-31T05:36:44.074Z"
     },
-    "outcome": "unverified",
-    "note": "The time shown is when Tibo posted the announcement. The post and reply were both published on December 30 PST. Interpreting “tomorrow” in Pacific time gives December 31. No reset hour was announced.",
+    "outcome": "as_announced",
+    "note": "The time shown is when Tibo announced the sixth holiday reset. He confirmed a full usage reset on January 1, 2027 at 01:10 UTC.",
     "recordedAt": "2026-12-31T06:45:26.000Z",
     "eventType": "announcement",
     "resetType": "reset",

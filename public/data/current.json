@@ -1,12 +1,27 @@
 {
-  "kind": "reset",
-  "status": "monitoring",
-  "headline": "Sixth holiday reset announced",
+  "kind": "reset_confirmed",
+  "status": "confirmed",
+  "headline": "Sixth holiday reset has landed",
   "resetAt": null,
-  "sourceTimezone": "Relative date from X post",
-  "originalTimeText": "Tomorrow = Reset",
-  "scope": "Tibo has scheduled another Codex reset for December 31, Pacific time.",
+  "sourceTimezone": "PST (UTC-8)",
+  "originalTimeText": "5pm PST",
+  "scope": "Happy New Year! Your Codex usage limits have been fully reset.",
   "announcement": {
+    "source": "Tibo (@thsottiaux) / X post",
+    "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+    "sourceExcerpt": "Enjoy a full usage reset to start the year in style.",
+    "translation": "欧洲和亚洲的朋友们，新年快乐！世界其他地方也快跨年了。祝大家的 2027 年精彩纷呈！额度全部重置，祝大家新年开个好头！",
+    "url": "https://x.com/thsottiaux/status/2138805081932001443",
+    "postedAt": "2027-01-01T01:10:43.266Z"
+  },
+  "timingSource": {
+    "source": "Tibo (@thsottiaux) / X post",
+    "text": "5pm PST",
+    "translation": "太平洋标准时间下午 5 点。",
+    "url": "https://x.com/thsottiaux/status/2138759663550452084",
+    "postedAt": "2026-12-31T22:10:14.680Z"
+  },
+  "previousAnnouncement": {
     "source": "Tibo (@thsottiaux) / X post",
     "text": "at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
     "sourceExcerpt": "I had already scheduled another one. See you tomorrow.",
@@ -14,13 +29,6 @@
     "url": "https://x.com/thsottiaux/status/2138488687654748540",
     "postedAt": "2026-12-31T04:13:28.992Z"
   },
-  "timingSource": {
-    "source": "Tibo (@thsottiaux) / X reply",
-    "text": "@Cowsep Tomorrow = Reset",
-    "translation": "@Cowsep 明天就重置。",
-    "url": "https://x.com/thsottiaux/status/2138509638547222619",
-    "postedAt": "2026-12-31T05:36:44.074Z"
-  },
-  "updatedAt": "2026-12-31T06:45:26.000Z",
-  "note": "The post and reply were both published on December 30 PST. Interpreting “tomorrow” in Pacific time gives December 31. No reset hour was announced."
+  "updatedAt": "2027-01-01T03:28:53.000Z",
+  "note": "Tibo quoted his 5pm PST announcement (01:00 UTC on January 1) and confirmed a full usage reset at 01:10 UTC. The exact time the reset took effect is unknown."
 }
